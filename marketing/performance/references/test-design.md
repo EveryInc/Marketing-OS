@@ -47,14 +47,32 @@ case: split the list at random, show ads to half, send everyone the same email, 
 compare payments on the deciding day. State in advance how big a gap is within chance.
 Never compare people who opted in with everyone else; they were already the keenest.
 
+- Compare everyone assigned to ads, reached or not, with everyone held out. Comparing
+  only the people the platform reached favors the platform, which shows ads to its most
+  active users.
+- Compare rates, not counts. With an uneven split the bigger group always wins on counts.
+- An even split reads fastest. An uneven split needs a bigger gap to clear chance.
+- Work out the bar before launch: extra buyers needed = spend / ceiling. Set it next to
+  the buyers the held-out group should produce over the window. If that gap is within
+  chance at this size, say so, then widen the window, raise the budget or narrow the claim.
+- Keep the held-out group out of every paid channel in the test, not only the main one.
+- Save each person's random assignment on the customer record so payments can be joined.
+
 ## Feasibility check
 
 For each rule, ask: can it be applied in the time the plan allows? A measure that
 matures after the budget must be spent cannot gate that budget. Give it an early proxy
 or move the date.
 
+A sale with a hard end date: write the spend rules before any result can arrive, read
+once at the decision date, and read again after the last buyers settle. Put the ceiling
+decision, the tracker going live and the test purchase on the calendar before the first
+spend, each with an owner.
+
 ## Offer effects to watch
 
 - A new cheaper plan can move buyers down instead of adding buyers. Track plan mix.
 - Discount cohorts may renew worse. Follow them past the first period.
 - Count overlapping free offers before launch; several at once blur the read.
+- A placement judged on free signups gets its own cap: ceiling x share of free signups who
+  pay by the deciding day. Without it, a placement can win on signups and sell nothing.

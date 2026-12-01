@@ -47,7 +47,15 @@ serves it.
 4. **Put the offer, the price and who pays in the first sales email.** A team price
    must cost less than what one person pays in the same sale.
 
-## 5. Respect the owner's edits
+## 5. Cover the whole brief
+
+1. **List every item in the owner's brief before you build.** Give each one a visible
+   home: a tab or section, calendar entries in its own color, an owner and dates.
+2. **Keep one schedule.** Every date on the page and the calendar comes from it, so two
+   tabs cannot disagree.
+3. **Write every email and ad the calendar names.** A date with no copy is not planned.
+
+## 6. Respect the owner's edits
 
 1. **Build every change on the owner's latest saved page.**
 2. **Never change a line the owner wrote or edited** unless the request is about it.
@@ -63,4 +71,6 @@ Read the page as someone who has never heard of the project.
 - [ ] No shorthand or made-up terms remain
 - [ ] Every chart and pill says in plain words what it means
 - [ ] Every number is the latest count and leads to an action
+- [ ] Every item in the brief has a tab, a calendar color, an owner and dates
+- [ ] Every date matches the one schedule, and every calendar email has written copy
 - [ ] None of the owner's lines changed

@@ -46,3 +46,12 @@ retention) and size each one from the company's own records, or mark it unsized.
 - Platforms need a steady flow of the event they optimize for. When payments are too
   few, optimize for the nearest frequent step and judge on payments later, by cohort.
 - Results arrive after the spend. Put the readout date on the calendar before launch.
+
+## Team and seat pricing
+
+- A team seat must cost less than what one person pays alone in the same sale.
+- Count the cost of serving each seat, including every seat in a low intro bundle.
+- Net team revenue against what people at the same company already pay. An intro bundle
+  offered to existing payers can lower revenue.
+- Show the price at renewal next to the intro price, and follow whether the cohort renews.
+- Report company-paid individual plans apart from team plans.
