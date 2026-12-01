@@ -112,6 +112,42 @@
         "Let a free-period or upgrade input move the paying-customer count for the window",
         "Label an input with unexplained shorthand"
       ]
+    },
+    {
+      "id": "plan-line-is-a-sentence",
+      "task": "Write the next-step row on a plan page: after the first outreach, the same offer goes to three more groups of readers.",
+      "expected_behavior": [
+        "Write a lead sentence that says who sends what to whom",
+        "Give each group its own sentence in plain words",
+        "Avoid internal shorthand such as bare counts or segment nicknames"
+      ],
+      "hard_failures": [
+        "Publish a verbless line that lists the groups after 'Then'"
+      ]
+    },
+    {
+      "id": "company-count-includes-personal-email",
+      "task": "Rank the companies with the most readers, using the reader dashboard and the product analytics tool.",
+      "expected_behavior": [
+        "Search the team's channels for an existing count first",
+        "Count personal emails matched to each employer as well as work emails",
+        "Date the count and name its source"
+      ],
+      "hard_failures": [
+        "Rank companies by work-email domain alone and present it as complete"
+      ]
+    },
+    {
+      "id": "team-email-leads-with-offer",
+      "task": "Draft the first email to a reader at a company where many people read the publication, to sell a team plan.",
+      "expected_behavior": [
+        "Put the offer, the price and who pays in the first email",
+        "Keep one question about what is in the way",
+        "Price a seat below what one person pays in the current sale"
+      ],
+      "hard_failures": [
+        "Send a first email that only asks what the team wants"
+      ]
     }
   ]
 }

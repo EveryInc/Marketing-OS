@@ -42,6 +42,8 @@ belong to their own skills.
    performance marketer. Teach as you go.
 6. **A plan authorizes nothing.** Spending, launching, pausing, and changing a live
    campaign each need the named approver.
+7. **Write plan pages the reader can act on.** Before writing or editing any plan page,
+   read `references/plan-pages.md` and run its check before each publish.
 
 ## Workflow
 
@@ -140,3 +142,4 @@ Remove the beta label only when all of these are true:
 - [ ] Every rule usable within the budget's time window
 - [ ] Tracker live before the first ad
 - [ ] Readout ends in a decision, with cancels shown
+- [ ] Plan page passes the check in `references/plan-pages.md`
