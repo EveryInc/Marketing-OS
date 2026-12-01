@@ -1,81 +1,66 @@
 # Plan pages a decision-maker reads
 
-Read this before you write or edit any plan, strategy or campaign page that a person
-will read to decide or act. The owner of the budget ruled these as operating standards
-after correcting the same mistakes on several pages. Each rule says what to do and how
-to check it.
+Read this before you write or edit any plan, strategy or campaign page. The budget
+owner ruled these as standards. Clarity comes first. Everything else on this page
+serves it.
 
-## Writing
+## 1. Write so a 6th grader could follow it
 
-1. **Write every line as a full sentence with a subject and a verb.** A fragment, a
-   list of nouns after a dash, or a label standing in for a sentence is not a line.
-   Short labels belong only on pills, dates, buttons and table headers.
-2. **Name every group, offer and number in plain words.** Do not use internal
-   shorthand that only the writer knows, such as a bare count ("the 33"), a nickname
-   for a segment ("warm lists") or a coined term. If a term needs a definition, write
-   the definition instead of the term.
-3. **Give each group or step its own sentence, and say what happens to it.** A line
-   that lists three groups after "Then" tells the reader nothing about any of them.
-4. **Make every chart readable without the writer.** The title says what the chart
-   shows. The subtitle says what was counted. Each value carries its unit, for example
-   "2.5 to 2.8 sales per 1,000 emails". Any visual code, such as filled and outlined
-   bars, is explained in a sentence.
-5. **Pills name a customer, an offer or a goal in words.** Write "Year-end goal: 4,000
-   paying readers, up from 1,250 today", not "1,250 to 4,000 paid". A pill is never a source
-   citation. Sources go in links under the block.
-6. **Open the page on the insight.** The top states the insight with its data, then who
-   the customers are, then how the campaign works. It does not open on a summary.
-7. **Label each offer.** An offer block says who it is for, what they get, the line
-   they will read, and the goal. Write the customer's actual line, not a description
-   of it. State a discount as a percent off the full price.
-8. **End every number in an instruction.** A number on a plan page tells the reader
-   what to do with it. Cut a number or block that leads to no action.
-9. **Reread each line as someone who has never seen the plan.** Rewrite any line that
-   reader would have to ask about.
+1. **Use short, common words.** Say "use" not "leverage", "buy" not "convert", "people
+   who pay" not "paid subs" the first time.
+2. **Keep sentences short.** Aim for under 15 words. Put one idea in each sentence.
+3. **Write every line as a full sentence.** It needs a subject and a verb. Short labels
+   are allowed only on pills, dates, buttons and table headers.
+4. **Explain everything.** Assume the reader knows nothing about the project. If they
+   would ask "what's that?", explain it in plain words or cut it.
+5. **Give each group or step its own sentence, and say what happens to it.** Never
+   list groups after a dash or a "Then" and leave the reader to work out the rest.
 
-## Numbers
+## 2. Don't reference things the reader doesn't know
 
-1. **Date every number and name its source.** A number labeled "today" comes from the
-   latest count, not from a strategy baseline or an older document.
-2. **Check the team's channels before computing a count from scratch.** The owner of
-   the data may have posted a newer or better count. Use it, or reconcile with it and
-   say why yours differs.
-3. **Count people at a company by work email and by personal email matched to that
-   employer.** A count by work email alone undercounts badly when many readers
-   sign up with personal addresses. Check the share before trusting a work-email count.
-4. **Separate gross sales from net change.** Upgrades by existing customers and
-   cancellations do not add customers. Report the net change next to the sales.
+1. **Say the fact, not where it came from.** Write "We have 8,000 paying readers", not
+   "per the weekly agent report". Put the source in a link under the block.
+2. **Leave out internal names.** No tool names, dashboards, data vendors, channel
+   names, doc titles, codenames or "so-and-so's draft" in the body text.
+3. **Leave out shorthand.** No bare counts like "the 33", nicknames like "warm lists",
+   or terms you made up. Write what they mean instead.
+4. **Name a person only when the reader must act with them.** "Ask Brandon to approve
+   the price" is useful. "Brandon's idea" is not.
 
-## Offers
+## 3. Make charts, numbers and pills plain
 
-1. **Put the offer, the price and who pays in the first sales email.** A first email
-   that only asks what the buyer wants sells nothing. A single question about what is
-   in the way can follow the offer.
-2. **Make a group price beat what one person can get alone.** During a sale, a team
-   seat must cost less than the sale price an individual pays.
-3. **Research comparable sellers before recommending a price.** Name who they are,
-   what they charge one person, what they charge per seat on a team, and the source.
-4. **Do not call content an offer.** A content franchise earns attention and gives
-   people something to use. An offer asks for money.
+1. **Every chart says what it shows in one plain sentence.** Each value carries its
+   unit, for example "3 sales for every 1,000 emails". Explain any colors or outlines.
+2. **Every pill names a customer, an offer or a goal in words.** Write "Goal: 4,000
+   paying readers, up from 1,250 today", not "1,250 to 4,000 paid". A pill is never a
+   source.
+3. **Every number is current and tells the reader what to do.** Use the latest count.
+   Cut a number that leads to no action.
 
-## Working on a page the owner also edits
+## 4. Get the facts right before writing them
 
-1. **Build every change on the owner's latest saved version.** Read the live page
-   before each publish.
-2. **Leave the owner's lines alone.** Do not change a line the owner wrote or edited
-   unless the request is about that line.
-3. **Do not publish while the owner is editing.** A publish reloads every open copy
-   and erases unsaved edits. Wait for the owner to say the page is saved.
-4. **Make small visual changes in one pass.** When the owner asks for a quick swap,
-   make it, publish it and say so in one line.
+1. **Look for a recent count before computing your own.** The team may already have
+   a better number. Use it or say why yours differs.
+2. **Count people at a company by work email and by personal email.** A work-email
+   count alone misses many readers.
+3. **Separate sales from growth.** Upgrades and cancellations do not add customers.
+4. **Put the offer, the price and who pays in the first sales email.** A team price
+   must cost less than what one person pays in the same sale.
+
+## 5. Respect the owner's edits
+
+1. **Build every change on the owner's latest saved page.**
+2. **Never change a line the owner wrote or edited** unless the request is about it.
+3. **Don't publish while the owner is editing.** A publish wipes unsaved edits.
 
 ## Check before publishing
 
-- [ ] Every line on the page is a full sentence, except pills, dates, buttons and headers
-- [ ] No internal shorthand or coined term remains
-- [ ] Every chart says what it counts and what its units and visual codes mean
-- [ ] Every pill names a customer, an offer or a goal in words
-- [ ] Every number has a date and a source, and "today" numbers are the latest count
-- [ ] Company counts include personal emails matched to the employer
-- [ ] The first sales email carries the offer, the price and who pays
-- [ ] The change was built on the owner's latest save, and none of the owner's lines changed
+Read the page as someone who has never heard of the project.
+
+- [ ] A 6th grader could follow every line: short words, short sentences, one idea each
+- [ ] Every line is a full sentence, except pills, dates, buttons and headers
+- [ ] Nothing is explained by a tool, doc, channel, codename or person the reader doesn't know
+- [ ] No shorthand or made-up terms remain
+- [ ] Every chart and pill says in plain words what it means
+- [ ] Every number is the latest count and leads to an action
+- [ ] None of the owner's lines changed
