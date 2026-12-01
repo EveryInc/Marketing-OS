@@ -61,6 +61,11 @@ serves it.
 2. **Never change a line the owner wrote or edited** unless the request is about it.
 3. **Don't publish while the owner is editing.** A publish wipes unsaved edits.
 
+## 7. Keep every part visible
+
+1. **Never name a class or id after ads.** Ad blockers hide anything called `ad`, `ads`,
+   `c-ad`, `sponsor`, `banner` or `promo`. A reader with a blocker sees a plan with no ads in it.
+
 ## Check before publishing
 
 Read the page as someone who has never heard of the project.
@@ -73,4 +78,5 @@ Read the page as someone who has never heard of the project.
 - [ ] Every number is the latest count and leads to an action
 - [ ] Every item in the brief has a tab, a calendar color, an owner and dates
 - [ ] Every date matches the one schedule, and every calendar email has written copy
+- [ ] `scripts/check_plan_page.py` passes with zero errors
 - [ ] None of the owner's lines changed
