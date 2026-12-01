@@ -20,8 +20,8 @@ to check it.
    shows. The subtitle says what was counted. Each value carries its unit, for example
    "2.5 to 2.8 sales per 1,000 emails". Any visual code, such as filled and outlined
    bars, is explained in a sentence.
-5. **Pills name a customer, an offer or a goal in words.** Write "2027 goal: 400K free
-   readers, up from 125K today", not "125K to 400K list". A pill is never a source
+5. **Pills name a customer, an offer or a goal in words.** Write "Year-end goal: 4,000
+   paying readers, up from 1,250 today", not "1,250 to 4,000 paid". A pill is never a source
    citation. Sources go in links under the block.
 6. **Open the page on the insight.** The top states the insight with its data, then who
    the customers are, then how the campaign works. It does not open on a summary.
@@ -41,8 +41,8 @@ to check it.
    the data may have posted a newer or better count. Use it, or reconcile with it and
    say why yours differs.
 3. **Count people at a company by work email and by personal email matched to that
-   employer.** A count by work email alone undercounts badly, because most readers
-   sign up with personal addresses.
+   employer.** A count by work email alone undercounts badly when many readers
+   sign up with personal addresses. Check the share before trusting a work-email count.
 4. **Separate gross sales from net change.** Upgrades by existing customers and
    cancellations do not add customers. Report the net change next to the sales.
 
