@@ -4,7 +4,17 @@ Marketing OS is a reusable operating system, not a project archive. Work on a la
 campaign, channel, event, or product can improve the system, but the project itself does
 not become the system.
 
-## The three layers
+## The layers
+
+### 0. Operator standards
+
+Live outside this repository, in the operator's private profile (see
+`operator-context.md`).
+
+A ruling from the operator about how they want work done lands here first. It is loaded
+in every session, so it takes effect at once without changing public doctrine. It
+enters the layers below only when it passes the promotion rule and the extraction test,
+rewritten without the operator's name, people, tools, or data.
 
 ### 1. Durable operating doctrine
 
@@ -37,7 +47,8 @@ perform the workflow.
 
 A project learning changes durable doctrine only when one of these is true:
 
-1. Douglas explicitly rules it as an operating standard.
+1. The operator explicitly rules it as an operating standard and it passes the
+   extraction test below. A ruling that fails the test stays in the operator profile.
 2. The same pattern succeeds across more than one relevant project.
 3. The result supplies unusually strong evidence and the new rule states its limits.
 

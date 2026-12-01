@@ -49,7 +49,7 @@ examples.
   propagate the decision through the authorized scope.
 - Preserve the owner's own parentheticals, fragments, jokes, and rough one-two-punch
   language when they carry the idea or make it producible. Lines you write on a plan page
-  follow `plan-pages.md`: full sentences, no shorthand, no coined segment names.
+  follow `../../../foundation/marketing-os/references/decision-pages.md`: full sentences, no shorthand, no coined segment names.
 - Distinguish an approval-level film concept from a shootable treatment. The latter needs
   timed beats, exact spoken copy, visible action, production notes, and an honest runtime.
 - Give a hero film one story or comic engine. Put product proof inside the character beat
@@ -128,7 +128,8 @@ any plan that sets out offers by audience.
   low-cost probe as optional.
 - Put the approver's name on price, naming, and plan-level questions. Name collaborators
   on owner rows.
-- Cut any block that is not an offer.
+- In an offers section, cut any block that is not an offer. Content franchises and pieces
+  the brief names get their own section; they are never dropped.
 - Leave meeting details out of a plan: no attendee lists, call times, "draft for
   sign-off" lines, or "what we agreed" framing. The plan states the plan.
 - When the owner renames a plan or product in one place, carry the name through every

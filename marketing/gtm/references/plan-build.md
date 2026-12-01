@@ -4,7 +4,7 @@ Use this to build any plan, strategy or campaign page that a budget owner reads 
 act. The goal is a first published version the owner does not have to fix. A plan that needs
 dozens of republishes to reach the basics failed this procedure, not the owner's patience.
 
-`plan-pages.md` says what a good page looks like. This file says how to build one.
+`../../../foundation/marketing-os/references/decision-pages.md` says what a good page looks like. This file says how to build one.
 
 ## 1. Before the first draft
 
@@ -46,7 +46,7 @@ Engineering, use `ce-doc-review`. Without it, run each lens yourself, one at a t
 - **Research:** the page uses what the research found, and does not contradict it.
 - **Last campaign:** what worked last time shapes this plan.
 - **This skill:** test design, tracking readiness and unit economics are met before money moves.
-- **Writing:** the page passes `plan-pages.md`.
+- **Writing:** the page passes `../../../foundation/marketing-os/references/decision-pages.md`.
 
 Fix what the review finds, then publish. A review run after the owner finds the gaps is too late.
 
@@ -54,7 +54,7 @@ Fix what the review finds, then publish. A review run after the owner finds the 
 
 1. Run `python3 scripts/check_plan_page.py <page> --brief <inventory> --terms <internal names>`.
    Publish only with zero errors.
-2. Run the checklist at the end of `plan-pages.md`.
+2. Run the checklist at the end of `../../../foundation/marketing-os/references/decision-pages.md`.
 3. Read the live page first and build on the owner's latest save. Do not publish while the
    owner is editing.
 4. Make one publish per request. Batch the changes; every publish reloads the owner's page.
@@ -62,7 +62,7 @@ Fix what the review finds, then publish. A review run after the owner finds the 
 ## 5. After the owner edits
 
 1. Diff their save against your last version. List each change and the pattern behind it.
-2. Add each new pattern to the rules: here or in `plan-pages.md` if it holds for any company,
+2. Add each new pattern to the rules: here or in `../../../foundation/marketing-os/references/decision-pages.md` if it holds for any company,
    in the project's own rules if it does not, kept in a file the host loads at the start of
    every session, never in a document someone must remember to open.
 3. Treat the owner's lines as fixed unless a request is about them.

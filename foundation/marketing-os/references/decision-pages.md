@@ -1,8 +1,13 @@
-# Plan pages a decision-maker reads
+# Pages a decision-maker reads
 
-Read this before you write or edit any plan, strategy or campaign page. The budget
-owner ruled these as standards. Clarity comes first. Everything else on this page
-serves it.
+Read this before you write or edit anything a person reads to decide or act: a plan,
+strategy or campaign page, a one-pager, a brief, a deck, a calendar, a dashboard, or an
+email sent for approval. Clarity comes first. Everything else on this page serves it.
+
+These rules govern the lines you write. Lines and terms the owner wrote or ruled, and
+campaign and franchise names, stay exactly as ruled (see
+`../../../craft/editing/references/compound-from-edits.md`). When the operator profile
+(`operator-context.md`) sets a reading level or a stricter rule, it wins.
 
 ## 0. Open on the insight, and label every offer
 
@@ -12,7 +17,7 @@ serves it.
    goal.** Write the customer's actual line, not a description of it. State a discount as
    a percent off the full price.
 
-## 1. Write so a 6th grader could follow it
+## 1. Write so a newcomer can follow it on the first read
 
 1. **Use short, common words.** Say "use" not "leverage", "buy" not "convert", "people
    who pay" not "paid subs" the first time.
@@ -26,8 +31,9 @@ serves it.
 
 ## 2. Don't reference things the reader doesn't know
 
-1. **Say the fact, not where it came from.** Write "We have N paying customers", not
-   "per the weekly agent report". Put the source in a link under the block.
+1. **Say the fact, date it, and link its source.** Write "We had N paying customers on
+   [date]", not "per the weekly report". Put the source in a link under the block, never
+   in the body or in a pill.
 2. **Leave out internal names.** No tool names, dashboards, data vendors, channel
    names, doc titles, codenames or "so-and-so's draft" in the body text.
 3. **Leave out shorthand.** No bare counts like "the 33", nicknames like "warm lists",
@@ -45,6 +51,9 @@ serves it.
    Cut a number that leads to no action.
 
 ## 4. Get the facts right before writing them
+
+0. **Use the latest dated count.** A number labeled "today" comes from the latest count,
+   not from a strategy baseline or an older document.
 
 1. **Look for a recent count before computing your own.** The team may already have
    a better number. Use it or say why yours differs.
@@ -66,7 +75,9 @@ serves it.
 
 1. **Build every change on the owner's latest saved page.**
 2. **Never change a line the owner wrote or edited** unless the request is about it.
-3. **Don't publish while the owner is editing.** A publish wipes unsaved edits.
+3. **Don't publish while the owner is editing.** A publish wipes unsaved edits. Wait for
+   the owner to say the page is saved.
+4. **Make a requested visual swap in one pass,** publish it once and report it in one line.
 
 ## 7. Keep every part visible
 
@@ -77,7 +88,7 @@ serves it.
 
 Read the page as someone who has never heard of the project.
 
-- [ ] A 6th grader could follow every line: short words, short sentences, one idea each
+- [ ] A newcomer could follow every line (or the operator profile's reading level): short words, short sentences, one idea each
 - [ ] Every line is a full sentence, except pills, dates, buttons and headers
 - [ ] Nothing is explained by a tool, doc, channel, codename or person the reader doesn't know
 - [ ] No shorthand or made-up terms remain
@@ -85,5 +96,5 @@ Read the page as someone who has never heard of the project.
 - [ ] Every number is the latest count and leads to an action
 - [ ] Every item in the brief has a tab, a calendar color, an owner and dates
 - [ ] Every date matches the one schedule, and every calendar email has written copy
-- [ ] `scripts/check_plan_page.py` passes with zero errors
+- [ ] For a plan page, `marketing/gtm/scripts/check_plan_page.py` passes with zero errors
 - [ ] None of the owner's lines changed

@@ -155,7 +155,8 @@ If the evidence is incomplete, mark the gap instead of inventing intrigue.
 
 When the output is a page a decision-maker reads to approve or act on (a GTM plan, launch
 plan, campaign plan or strategy page, in any format), build it with
-`references/plan-build.md`, judge it against `references/plan-pages.md`, and run
+`references/plan-build.md`, judge it against
+`../../foundation/marketing-os/references/decision-pages.md`, and run
 `scripts/check_plan_page.py` with the brief inventory before every publish. Publish only
 with zero errors. This applies whether or not the plan spends money. A gap the owner finds
 means the procedure failed: add the check that would have caught it.
@@ -247,7 +248,7 @@ Treat the user's edited version as canonical. Learn from the delta before drafti
 When the user rejects an edit, restore their wording immediately and carry that decision
 through the authorized scope. Preserve the owner's own parentheticals, fragments,
 provocations, and rough one-two-punch rhythms when they carry the idea or voice; tighten
-the connective prose around them. Lines you write follow `references/plan-pages.md`: full
+the connective prose around them. Lines you write follow `../../foundation/marketing-os/references/decision-pages.md`: full
 sentences, no shorthand, no coined segment names.
 
 Compress only after the strategy and canonical language are stable. Cut repetition,
