@@ -43,20 +43,13 @@ payments) and say plainly that it is a proxy.
 ## Holdout
 
 Use one only where it can be read. Ads aimed at the company's own list are the usual
-case: split the list at random, show ads to half, send everyone the same email, and
-compare payments on the deciding day. State in advance how big a gap is within chance.
-Never compare people who opted in with everyone else; they were already the keenest.
+case: split the list at random, show ads to some of it, send everyone the same email, and
+compare payments on the deciding day. The general holdout rules live in
+`marketing-science/measurement/references/experiments-and-decision-gates.md`. For paid
+spend, also:
 
-- Compare everyone assigned to ads, reached or not, with everyone held out. Comparing
-  only the people the platform reached favors the platform, which shows ads to its most
-  active users.
-- Compare rates, not counts. With an uneven split the bigger group always wins on counts.
-- An even split reads fastest. An uneven split needs a bigger gap to clear chance.
-- Work out the bar before launch: extra buyers needed = spend / ceiling. Set it next to
-  the buyers the held-out group should produce over the window. If that gap is within
-  chance at this size, say so, then widen the window, raise the budget or narrow the claim.
-- Keep the held-out group out of every paid channel in the test, not only the main one.
-- Save each person's random assignment on the customer record so payments can be joined.
+- Work out the bar as extra buyers needed = spend / ceiling.
+- Keep the held-out group out of every paid channel in the test, including retargeting.
 
 ## Feasibility check
 

@@ -2,15 +2,19 @@
 """Check a plan page before it is published. See references/plan-build.md.
 
 Usage:
-  python3 check_plan_page.py PAGE.html [--brief BRIEF.txt] [--terms TERMS.txt] [--year 2026]
+  python3 check_plan_page.py PAGE [--start 2026-12-01] [--brief BRIEF.txt] [--terms TERMS.txt]
 
-PAGE.html   The page as published. If it keeps its content as JSON in
+PAGE        The page as published (HTML, Markdown or plain text). If it keeps its content as JSON in
             <script type="application/json" id="state"> with "body", "ev" (calendar:
             {"YYYY-MM-DD": [[class, label], ...]}) and "off" (no-email days), that is read too.
-BRIEF.txt   One brief item per line: "item | word one, word two". The item passes when
-            every listed word appears on the page. Lines starting with # are ignored.
-TERMS.txt   Internal names the reader would not know (tools, channels, codenames),
-            one per line. Each one found in body text is an error.
+--start     The plan's first day. Each month and day gets the year that puts it on or
+            after this date, within twelve months. Defaults to today.
+BRIEF.txt   One brief item per line: "item | phrase one, phrase two | section-id". The item
+            passes when every phrase appears as whole words, inside the element with that
+            id when one is given. Lines starting with # are ignored.
+TERMS.txt   Internal names the reader would not know (tools, channels, people), one per
+            line. Defaults to the file in MARKETING_OS_PRIVATE_TERMS. Each one found in
+            body text is an error. Keep the list private; never commit it.
 
 Exit code 1 when any error is found. Warnings do not fail the check.
 """
@@ -21,6 +25,7 @@ import argparse
 import datetime as dt
 import html
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -28,12 +33,13 @@ from pathlib import Path
 # Words ad blockers hide when they appear in a class or id. A hidden element is a missing
 # part of the plan to anyone running a blocker.
 BLOCKED_CLASS = re.compile(
-    r"""(?:class(?:Name)?|id|classList\.(?:add|toggle))\s*[=(]?\s*["'`][^"'`]*?(?<![\w-])"""
-    r"""(?:[\w]+[-_])?(?:ad|ads|advert\w*|sponsor\w*|banner|promo\w*)(?:[-_][\w-]*)?(?![\w-])[^"'`]*["'`]""")
-RESEARCH_NOTES = re.compile(r"\b(I did not|I didn't|I could not|I couldn't|I found|I checked|I was unable)\b")
+    r"""(?<![\w-])(?:class(?:Name)?|id|classList\.(?:add|toggle))\s*(?:=|\()\s*["'`][^"'`<>]*?(?<![\w-])"""
+    r"""(?:[\w]+[-_])?(?:ad|ads|advert\w*|sponsor\w*|banner|promo\w*)(?:[-_][\w-]*)?(?![\w-])[^"'`<>]*["'`]""")
+RESEARCH_NOTES = re.compile(r"\b(What I did not check|I did not check|I didn't check|I could not (?:read|open|confirm|check)|I was unable to)\b")
+FIRST_PERSON = re.compile(r"\b(I found|I checked|I could not|I couldn't|I did not|I didn't)\b")
 PLACEHOLDERS = re.compile(r"\[[^\]]*(?:number|fill|tbd|todo|add)[^\]]*\]|lorem ipsum", re.I)
 OPEN_ITEMS = re.compile(r"\b(TBD|TK|TODO)\b")
-DATE = re.compile(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun), (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{1,2})\b")
+DATE = re.compile(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\.?,? (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? (\d{1,2})\b")
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 
@@ -59,11 +65,14 @@ def main() -> int:
     ap.add_argument("page", type=Path)
     ap.add_argument("--brief", type=Path)
     ap.add_argument("--terms", type=Path)
-    ap.add_argument("--year", type=int, default=dt.date.today().year,
-                    help="year of the plan's first month; later months that wrap to January use the next year")
-    ap.add_argument("--start-month", type=int, default=1,
-                    help="first month of the plan when the page has no calendar data")
+    ap.add_argument("--start", type=dt.date.fromisoformat, default=None,
+                    help="the plan's first day, YYYY-MM-DD (default: today)")
+    ap.add_argument("--year", type=int, default=None, help="deprecated: same as --start YEAR-01-01")
     a = ap.parse_args()
+    if a.start is None:
+        a.start = dt.date(a.year, 1, 1) if a.year else dt.date.today()
+    if a.terms is None and os.environ.get("MARKETING_OS_PRIVATE_TERMS"):
+        a.terms = Path(os.environ["MARKETING_OS_PRIVATE_TERMS"])
 
     markup, state = load(a.page)
     raw = a.page.read_text()
@@ -83,6 +92,8 @@ def main() -> int:
     # 2. Research notes, placeholders and internal names in body text.
     for m in sorted(set(RESEARCH_NOTES.findall(body))):
         errors.append(f"research note on the page ('{m}'); move it to the research record")
+    for m in sorted(set(FIRST_PERSON.findall(body)) - set(RESEARCH_NOTES.findall(body))):
+        warnings.append(f"first-person line on the page ('{m}'); check it is not a working note")
     for m in sorted({m.group(0) for m in PLACEHOLDERS.finditer(body)}):
         errors.append(f"placeholder on the page: {m}")
     for m in sorted({m.group(0) for m in OPEN_ITEMS.finditer(body)}):
@@ -94,20 +105,25 @@ def main() -> int:
             if re.search(r"(?<!\w)" + re.escape(term) + r"(?!\w)", prose):
                 errors.append(f"internal name in body text: {term}")
 
-    # 3. Weekdays that do not match their date. The plan starts in --year; months before
-    # the plan's first month (taken from the calendar when there is one) fall in the next year.
-    ev_months = sorted(dt.date.fromisoformat(d) for d in state.get("ev", {}))
-    first_month = ev_months[0].month if ev_months else a.start_month
+    # 3. Weekdays that do not match their date. Each date takes the year that puts it on or
+    # after --start, within twelve months.
+    def resolve(mi: int, day_num: int) -> dt.date:
+        for y in (a.start.year, a.start.year + 1):
+            d = dt.date(y, mi, day_num)
+            if a.start <= d < a.start.replace(year=a.start.year + 1):
+                return d
+        return dt.date(a.start.year, mi, day_num)
+
     for day, mon, num in DATE.findall(body + " " + " ".join(t for v in state.get("ev", {}).values() for _, t in v)):
         mi = MONTHS.index(mon) + 1
-        year = a.year + (1 if mi < first_month else 0)
         try:
-            real = DAYS[dt.date(year, mi, int(num)).weekday()]
+            d = resolve(mi, int(num))
         except ValueError:
             errors.append(f"no such date: {day}, {mon} {num}")
             continue
-        if real != day:
-            errors.append(f"wrong weekday: '{day}, {mon} {num}' is a {real} in {year}")
+        real = DAYS[d.weekday()]
+        if real != day[:3]:
+            errors.append(f"wrong weekday: '{day}, {mon} {num}' is a {real} ({d.isoformat()})")
 
     # 4. Calendar against itself and the page.
     off = set(state.get("off", []))
@@ -125,15 +141,11 @@ def main() -> int:
     if state.get("ev"):
         cal_days = {dt.date.fromisoformat(d) for d in state["ev"]}
         for day, mon, num in set(DATE.findall(body)):
-            mi = MONTHS.index(mon) + 1
-            for y in (a.year, a.year + 1):
-                try:
-                    if dt.date(y, mi, int(num)) in cal_days:
-                        break
-                except ValueError:
-                    pass
-            else:
-                warnings.append(f"date on the page with nothing on the calendar: {day}, {mon} {num}")
+            try:
+                if resolve(MONTHS.index(mon) + 1, int(num)) not in cal_days:
+                    warnings.append(f"date on the page with nothing on the calendar: {day}, {mon} {num}")
+            except ValueError:
+                pass
 
     # 5. Long sentences.
     sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", re.sub(r"\s+", " ", body)) if len(s.split()) > 3]
@@ -145,16 +157,25 @@ def main() -> int:
     for s in long[:10]:
         warnings.append(f"long sentence ({len(s.split())} words): {s[:90]}...")
 
-    # 6. Brief coverage.
+    # 6. Brief coverage: whole-word phrases, inside the named section when one is given.
     if a.brief:
-        low = body.lower()
         for line in a.brief.read_text().splitlines():
             if not line.strip() or line.startswith("#"):
                 continue
-            item, _, words = line.partition("|")
-            missing = [w.strip() for w in words.split(",") if w.strip() and w.strip().lower() not in low]
+            parts = [x.strip() for x in line.split("|")]
+            item, phrases = parts[0], parts[1] if len(parts) > 1 else ""
+            section = parts[2] if len(parts) > 2 else ""
+            scope = body
+            if section:
+                sec = re.search(r'<(\w+)[^>]*\bid="%s"[^>]*>.*?</\1>' % re.escape(section), markup, re.S)
+                if not sec:
+                    errors.append(f"brief item has no section '{section}': {item}")
+                    continue
+                scope = text_of(sec.group(0))
+            missing = [w.strip() for w in phrases.split(",") if w.strip()
+                       and not re.search(r"(?<!\w)" + re.escape(w.strip()) + r"(?!\w)", scope, re.I)]
             if missing:
-                errors.append(f"brief item not on the page: {item.strip()} (missing: {', '.join(missing)})")
+                errors.append(f"brief item not on the page: {item} (missing: {', '.join(missing)})")
 
     for w in warnings:
         print("WARN ", w)

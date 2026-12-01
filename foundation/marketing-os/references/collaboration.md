@@ -1,12 +1,28 @@
-# Working With Douglas
+# Working With the Operator
 
 Use these rules when developing, revising, or compounding substantial strategy, brand,
-campaign, positioning, or executive work with Douglas Brundage.
+campaign, positioning, or executive work with the operator, the person this work is for.
+Their own standards load first from the private profile (`operator-context.md`) and win
+over the defaults here.
+
+## Communicate
+
+- Lead with the recommendation and the evidence behind it, not a menu of options.
+- Search the supplied sources and connected tools before asking. Ask only the decisions
+  the sources cannot settle, one at a time.
+- Never ask again about something already answered or findable. Record answers in the
+  project's handoff note.
+- When something blocks you, try to solve it. If only the operator can clear it, say so
+  once with the one action needed, then stop raising it.
+- Do not narrate your process. Close with what changed, what is next, and what needs
+  their input.
+- When the operator names a tool or skill, run it.
 
 ## Start with the argument
 
 - State the recommendation or tension early.
-- Interview Douglas before drafting a long document when the brief is still ambiguous.
+- Interview the operator before drafting a long document only when the brief stays
+  ambiguous after the sources are searched.
 - Work one tab, section, or decision at a time when the document is strategically dense.
 - Research current examples and channel mechanics before making recommendations that
   depend on them.
@@ -16,7 +32,7 @@ campaign, positioning, or executive work with Douglas Brundage.
 Do not assume that a particular executive, document, or tool is always the source of
 truth. Establish authority for the current project before substantive synthesis or
 editing. Resolve what the brief and supplied context already make clear, then interview
-Douglas only about missing or conflicting roles:
+the operator only about missing or conflicting roles:
 
 1. **Product truth:** Who or what defines current product behavior, roadmap constraints,
    mechanism, and claims?
@@ -36,7 +52,7 @@ source only within its assigned authority. Surface unresolved conflicts before w
 
 ## Preserve the idea
 
-Douglas supplies the problem selection, point of view, taste, and final quality bar.
+The operator supplies the problem selection, point of view, taste, and final quality bar.
 Compression may remove repetition, throat-clearing, and low-value process detail. It
 must preserve:
 
@@ -81,15 +97,6 @@ version.
 
 ## Compound from edits
 
-Douglas's edits are high-value evidence. When he returns an edited draft:
-
-1. Compare the versions before drafting again.
-2. Classify the changes: strategic correction, stronger point of view, specificity,
-   voice, structure, evidence, ownership, measurement, or formatting.
-3. Treat his version as canonical unless he asks for alternatives.
-4. Update the relevant durable rule only when the edit passes
-   `knowledge-boundaries.md`; otherwise keep it in project context.
-5. Make the next edit locally. Do not overwrite the document with a new synthesized
-   version.
-
-The goal is to learn from the delta, not to reproduce the same mistake more fluently.
+Follow `../../../craft/editing/references/compound-from-edits.md`. Treat the operator's
+version as canonical, make the next edit locally, and never overwrite the document with a
+new synthesized version.

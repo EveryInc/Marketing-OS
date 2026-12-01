@@ -161,6 +161,8 @@ plan, campaign plan or strategy page, in any format), build it with
 with zero errors. This applies whether or not the plan spends money. A gap the owner finds
 means the procedure failed: add the check that would have caught it.
 
+Any offer block, price or first sales message follows `references/offers.md`.
+
 When the plan spends money on ads or paid placements, run `../performance/SKILL.md`
 steps 2, 4 and 5 (ceiling, tracking readiness, test design) before writing the paid
 section. No paid item goes on the calendar before tracking readiness passes and the scale,

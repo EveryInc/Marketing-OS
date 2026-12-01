@@ -9,9 +9,10 @@ Treat tab topology, section order, spacing, typography, lists, tables, links, co
 inline objects, and local formatting as authored content. Visible text alone is not the
 document.
 
-## Douglas's annotation policy: explicit permission only
+## Annotation policy: explicit permission only
 
-Do not add notes to Douglas's documents or decks unless he explicitly requests them.
+The operator profile (`operator-context.md`) sets this policy. The default is none: do
+not add notes to the operator's documents or decks unless they explicitly request them.
 This includes speaker notes, comments, footnotes, source appendices, production caveats,
 editorial instructions, and visible or hidden process annotations. Moving a note to a
 different surface does not satisfy a no-notes instruction. Research and citation habits,
@@ -21,6 +22,10 @@ Keep research provenance and production records in local working files. Put mate
 qualifications inside the substantive claim, or omit the unsupported claim. Do not add a
 source section as a workaround. A later explicit request for comments or citations
 authorizes only that requested surface and scope; it does not lift this standing policy.
+Exception: when the operator profile or the brief asks that each claim carry a clickable
+source, a source link under the block is allowed on pages built under
+`decision-pages.md`. Process notes, caveats and "what was not checked" lines are never
+allowed.
 Preserve existing user-authored notes unless their removal is requested.
 
 Before every write, including a one-cell edit:
@@ -142,3 +147,19 @@ When the same strategy must appear in more than one tool:
 
 Two documents are synchronized only when the approved copy, section order, and intended
 formatting match. Similar meaning is insufficient.
+
+## Live pages the owner also edits
+
+A page the owner can edit in place and that republishes itself (an artifact with a save
+button, a shared web page) needs its own protocol, because every publish reloads every
+open copy.
+
+- Read the live page before every publish and build on the owner's latest save. Merge
+  any saved overrides; never publish from an older local copy.
+- When the owner says they are editing, do not publish until they say the page is saved.
+- Make one publish per request. Batch the changes.
+- A requested visual swap is one pass: make it, publish it, report it in one line.
+- Before saying it is done, open the published page as the owner will see it.
+- Tell the owner once that a republish reloads open views and drops unsaved edits.
+- Check who the page is shared with before promising a republish.
+

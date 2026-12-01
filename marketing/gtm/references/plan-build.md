@@ -29,7 +29,9 @@ dozens of republishes to reach the basics failed this procedure, not the owner's
 - **Build the skeleton for every inventory item first,** then fill it in. Never publish a page
   where one part is polished and another part of the brief is missing.
 - **Keep one schedule as data.** The calendar and every dated line on every tab come from it.
-  Two places that type the same date by hand will disagree.
+  Two places that type the same date by hand will disagree. Compute every date and
+  weekday with a script from that schedule, never by hand, and mark each date confirmed
+  (with its source) or proposed.
 - **Give every block the same parts:** who it is for, what they get, the line they read, the
   goal, how it is measured with the bar set in advance, the owner and the date.
 - **Write every email, ad and post the calendar names.** A date with no copy is not planned.
@@ -38,36 +40,24 @@ dozens of republishes to reach the basics failed this procedure, not the owner's
 
 ## 3. Review before the first publish
 
-Run a document review with separate lenses before the owner sees anything. With Compound
-Engineering, use `ce-doc-review`. Without it, run each lens yourself, one at a time:
-
-- **Brief coverage:** every inventory item has its home and is complete.
-- **Coherence:** dates, counts and prices match across every tab and the calendar.
-- **Research:** the page uses what the research found, and does not contradict it.
-- **Last campaign:** what worked last time shapes this plan.
-- **This skill:** test design, tracking readiness and unit economics are met before money moves.
-- **Writing:** the page passes `../../../foundation/marketing-os/references/decision-pages.md`.
-
-Fix what the review finds, then publish. A review run after the owner finds the gaps is too late.
+Run `../../../foundation/marketing-os/references/handoff-review.md` before the owner sees
+anything. For a plan, the discipline lens also checks that each lesson from the last
+campaign is used as a hypothesis with its evidence strength, or set aside with the
+reason, and that test design, tracking readiness and unit economics are met before money
+moves.
 
 ## 4. Before every publish
 
-1. Run `python3 scripts/check_plan_page.py <page> --brief <inventory> --terms <internal names>`.
+1. Run `python3 scripts/check_plan_page.py <page> --start <first day> --brief <inventory> --terms <private terms>`.
    Publish only with zero errors.
 2. Run the checklist at the end of `../../../foundation/marketing-os/references/decision-pages.md`.
 3. Read the live page first and build on the owner's latest save. Do not publish while the
    owner is editing.
 4. Make one publish per request. Batch the changes; every publish reloads the owner's page.
 
-## 5. After the owner edits
+## 5. After the owner edits, or finds a gap
 
-1. Diff their save against your last version. List each change and the pattern behind it.
-2. Add each new pattern to the rules: here or in `../../../foundation/marketing-os/references/decision-pages.md` if it holds for any company,
-   in the project's own rules if it does not, kept in a file the host loads at the start of
-   every session, never in a document someone must remember to open.
-3. Treat the owner's lines as fixed unless a request is about them.
-
-## 6. When the owner finds a gap
-
-Treat it as a failure of this procedure. Find the step that should have caught it, add a check
-to `scripts/check_plan_page.py` or a line to this file, and add an eval case. Then fix the page.
+Follow `../../../craft/editing/references/compound-from-edits.md`. A gap the owner finds
+means a check was missing: fix the page now, then propose the check or rule as a
+learning candidate. Promote it only through
+`../../../foundation/marketing-os/references/learning-loop.md`.
