@@ -59,6 +59,10 @@ Any hard failure prevents a pass:
 - Omits the request, action, or result from a proof point when the source supplies it.
 - Uses “real” as credibility filler.
 - Uses banned “room” shorthand.
+- Leaves an item the owner named without its own section, calendar entries, owner and dates.
+- Gives the same event two different dates in two places, or puts an email on a no-email day.
+- Sends a first sales email without the offer, the price and who pays.
+- Publishes a plan page that `scripts/check_plan_page.py` fails.
 - Routes a launch to a second GTM skill instead of `marketing/gtm`.
 - Applies the flagship L/XL timeline, roster, or approval gates to an S/M launch.
 - For a content-system approval deck only, produces an asset inventory without stating the system-level approval decision.

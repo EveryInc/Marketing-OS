@@ -178,7 +178,8 @@ Use seven sections and keep them brief:
 
 ### Chosen appendices
 
-Add only the modules the launch needs:
+Add only the modules the launch needs. Never drop an item the owner named; it gets its own
+section, calendar entries, an owner and dates:
 
 - Proof and seeding plan
 - Customer, attendee, or participant flow with exact questions

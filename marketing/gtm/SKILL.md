@@ -151,12 +151,26 @@ Do not use “real” as a credibility word. Replace it with the exact claim: sh
 published, corrected, approved, customer-facing, live, verified, or another concrete fact.
 If the evidence is incomplete, mark the gap instead of inventing intrigue.
 
+## Plan pages
+
+When the output is a page a decision-maker reads to approve or act on (a GTM plan, launch
+plan, campaign plan or strategy page, in any format), build it with
+`references/plan-build.md`, judge it against `references/plan-pages.md`, and run
+`scripts/check_plan_page.py` with the brief inventory before every publish. Publish only
+with zero errors. This applies whether or not the plan spends money. A gap the owner finds
+means the procedure failed: add the check that would have caught it.
+
+When the plan spends money on ads or paid placements, run `../performance/SKILL.md`
+steps 2, 4 and 5 (ceiling, tracking readiness, test design) before writing the paid
+section. No paid item goes on the calendar before tracking readiness passes and the scale,
+change and stop lines are written.
+
 ## Build the master GTM plan
 
 Use the relevant parts of this order:
 
-1. Decision-record version and inherited decision IDs, when supplied.
-2. Launch tier, confirmation state, facts, and primary action.
+1. The insight with its data, then who the customers are, then how the campaign works.
+2. Facts and the primary action.
 3. The seven-section decision core from `references/strategy-standard.md`.
 4. Goal, story, campaign concept, and launch backbone.
 5. The chosen proof, seeding, editorial, PR, event, video, or evidence modules.
@@ -164,14 +178,20 @@ Use the relevant parts of this order:
 7. Launch sequence and, when required, the dated drumbeat.
 8. Social brief link and copy, design, build, and QA surfaces.
 9. Scorecard, decision date, open questions, and sources.
+10. Decisions and sources: decision-record version, inherited decision IDs, launch tier and
+    confirmation state, when supplied. Internal labels go here, never at the top.
 
-Right-size the document. Use one primary decision metric, a small diagnostic set, and
-guardrails. Use the fuller business, conversion, proof, and brand scorecard when the
+Right-size the document, but never drop an item the owner named. Write the brief inventory
+first; every named item gets its own section, its calendar entries, an owner and dates.
+Right-sizing applies only to modules nobody asked for. Use one primary decision metric, a
+small diagnostic set, and guardrails. Use the fuller business, conversion, proof, and brand scorecard when the
 launch has targets, capacity, revenue, or lifecycle decisions. Do not invent baselines
 or targets.
 
 For a dated drumbeat:
 
+- Keep one schedule as data. Generate the calendar and every dated line in every section
+  from it. Compute weekdays and date arithmetic with a script, never by hand.
 - Use calendar days, including weekends.
 - Distinguish confirmed dates from proposed workback dates. Label derived dates as proposed.
 - Run strategic lanes simultaneously when the campaign requires it.
@@ -225,9 +245,10 @@ When the user identifies a section boundary:
 
 Treat the user's edited version as canonical. Learn from the delta before drafting again.
 When the user rejects an edit, restore their wording immediately and carry that decision
-through the authorized scope. Preserve parentheticals, fragments, provocations, and rough
-one-two-punch rhythms when they carry the idea or voice; tighten the connective prose
-around them.
+through the authorized scope. Preserve the owner's own parentheticals, fragments,
+provocations, and rough one-two-punch rhythms when they carry the idea or voice; tighten
+the connective prose around them. Lines you write follow `references/plan-pages.md`: full
+sentences, no shorthand, no coined segment names.
 
 Compress only after the strategy and canonical language are stable. Cut repetition,
 throat-clearing, and process detail. Do not cut a unique idea, mechanism, proof point,
@@ -237,6 +258,7 @@ owner, creative detail, or unresolved decision.
 
 Use `evals/cases.json` and `evals/rubric.md`. Run `scripts/check_output.py` for
 deterministic checks, using `--mode approval-deck` for a content-system approval deck.
+For any plan page, also run `scripts/check_plan_page.py` and publish only with zero errors.
 The deterministic check covers structure and prohibited approval behavior; source
 fidelity, invention, and strategic quality still require rubric review against the
 governing sources. The skill passes only when it clears the score threshold with zero

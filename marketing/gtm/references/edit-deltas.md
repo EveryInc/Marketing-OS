@@ -47,8 +47,9 @@ examples.
 - Name the customer and first champion separately when they differ.
 - Treat Douglas's edited language as canonical. When he rejects an edit, restore it and
   propagate the decision through the authorized scope.
-- Preserve parentheticals, fragments, jokes, and rough one-two-punch language when they
-  carry the idea or make it producible.
+- Preserve the owner's own parentheticals, fragments, jokes, and rough one-two-punch
+  language when they carry the idea or make it producible. Lines you write on a plan page
+  follow `plan-pages.md`: full sentences, no shorthand, no coined segment names.
 - Distinguish an approval-level film concept from a shootable treatment. The latter needs
   timed beats, exact spoken copy, visible action, production notes, and an honest runtime.
 - Give a hero film one story or comic engine. Put product proof inside the character beat

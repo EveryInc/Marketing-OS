@@ -27,7 +27,9 @@ from pathlib import Path
 
 # Words ad blockers hide when they appear in a class or id. A hidden element is a missing
 # part of the plan to anyone running a blocker.
-BLOCKED_CLASS = re.compile(r'(?:class|id)="[^"]*\b(?:c-ad|ad|ads|advert\w*|sponsor\w*|banner|promo\w*|ad-[\w-]+|[\w-]+-ad)\b[^"]*"')
+BLOCKED_CLASS = re.compile(
+    r"""(?:class(?:Name)?|id|classList\.(?:add|toggle))\s*[=(]?\s*["'`][^"'`]*?(?<![\w-])"""
+    r"""(?:[\w]+[-_])?(?:ad|ads|advert\w*|sponsor\w*|banner|promo\w*)(?:[-_][\w-]*)?(?![\w-])[^"'`]*["'`]""")
 RESEARCH_NOTES = re.compile(r"\b(I did not|I didn't|I could not|I couldn't|I found|I checked|I was unable)\b")
 PLACEHOLDERS = re.compile(r"\[[^\]]*(?:number|fill|tbd|todo|add)[^\]]*\]|lorem ipsum", re.I)
 OPEN_ITEMS = re.compile(r"\b(TBD|TK|TODO)\b")
@@ -59,6 +61,8 @@ def main() -> int:
     ap.add_argument("--terms", type=Path)
     ap.add_argument("--year", type=int, default=dt.date.today().year,
                     help="year of the plan's first month; later months that wrap to January use the next year")
+    ap.add_argument("--start-month", type=int, default=1,
+                    help="first month of the plan when the page has no calendar data")
     a = ap.parse_args()
 
     markup, state = load(a.page)
@@ -90,12 +94,13 @@ def main() -> int:
             if re.search(r"(?<!\w)" + re.escape(term) + r"(?!\w)", prose):
                 errors.append(f"internal name in body text: {term}")
 
-    # 3. Weekdays that do not match their date.
-    first_month = None
+    # 3. Weekdays that do not match their date. The plan starts in --year; months before
+    # the plan's first month (taken from the calendar when there is one) fall in the next year.
+    ev_months = sorted(dt.date.fromisoformat(d) for d in state.get("ev", {}))
+    first_month = ev_months[0].month if ev_months else a.start_month
     for day, mon, num in DATE.findall(body + " " + " ".join(t for v in state.get("ev", {}).values() for _, t in v)):
         mi = MONTHS.index(mon) + 1
-        first_month = first_month or mi
-        year = a.year + (1 if first_month and mi < first_month else 0)
+        year = a.year + (1 if mi < first_month else 0)
         try:
             real = DAYS[dt.date(year, mi, int(num)).weekday()]
         except ValueError:
@@ -110,6 +115,13 @@ def main() -> int:
         for _, label in items:
             if d in off and re.search(r"\bemail\b", label, re.I):
                 errors.append(f"calendar {d}: an email on a no-email day ({label})")
+    seen: dict[str, str] = {}
+    for d, items in sorted(state.get("ev", {}).items()):
+        for _, label in items:
+            key = re.sub(r"\W+", " ", label.lower()).strip()
+            if key in seen and seen[key] != d and not re.search(r"again|follow|reminder|message 2", key):
+                warnings.append(f"same calendar label on two dates ({seen[key]} and {d}): {label}")
+            seen.setdefault(key, d)
     if state.get("ev"):
         cal_days = {dt.date.fromisoformat(d) for d in state["ev"]}
         for day, mon, num in set(DATE.findall(body)):

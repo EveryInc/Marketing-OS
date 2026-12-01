@@ -63,7 +63,8 @@ Fix what the review finds, then publish. A review run after the owner finds the 
 
 1. Diff their save against your last version. List each change and the pattern behind it.
 2. Add each new pattern to the rules: here or in `plan-pages.md` if it holds for any company,
-   in the project's own rules if it does not.
+   in the project's own rules if it does not, kept in a file the host loads at the start of
+   every session, never in a document someone must remember to open.
 3. Treat the owner's lines as fixed unless a request is about them.
 
 ## 6. When the owner finds a gap

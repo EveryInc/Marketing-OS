@@ -42,11 +42,10 @@ belong to their own skills.
    performance marketer. Teach as you go.
 6. **A plan authorizes nothing.** Spending, launching, pausing, and changing a live
    campaign each need the named approver.
-7. **Write plan pages the reader can act on.** Build any plan page with
-   `references/plan-build.md`, judge it against `references/plan-pages.md`, and run
-   `scripts/check_plan_page.py` with the brief inventory before each publish. Publish only
-   with zero errors. A gap the owner finds means the procedure failed: add the check that
-   would have caught it.
+7. **Write plan pages the reader can act on.** Plan pages belong to GTM. Build any plan
+   page with `../gtm/references/plan-build.md`, judge it against
+   `../gtm/references/plan-pages.md`, and run `../gtm/scripts/check_plan_page.py` before
+   each publish.
 
 ## Workflow
 
@@ -145,7 +144,4 @@ Remove the beta label only when all of these are true:
 - [ ] Every rule usable within the budget's time window
 - [ ] Tracker live before the first ad
 - [ ] Readout ends in a decision, with cancels shown
-- [ ] Brief inventory written, and every item has a section, calendar color, owner and dates
-- [ ] Review run before the first publish, not after the owner finds gaps
-- [ ] Plan page passes the check in `references/plan-pages.md`
-- [ ] `scripts/check_plan_page.py` shows zero errors
+- [ ] Plan page passes `../gtm/references/plan-pages.md` and `../gtm/scripts/check_plan_page.py`

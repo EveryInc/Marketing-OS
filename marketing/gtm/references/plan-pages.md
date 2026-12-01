@@ -4,6 +4,14 @@ Read this before you write or edit any plan, strategy or campaign page. The budg
 owner ruled these as standards. Clarity comes first. Everything else on this page
 serves it.
 
+## 0. Open on the insight, and label every offer
+
+1. **The top of the page states the insight with its data,** then who the customers are,
+   then how the campaign works. It never opens on a summary or on internal labels.
+2. **Every offer block says who it is for, what they get, the line they read, and the
+   goal.** Write the customer's actual line, not a description of it. State a discount as
+   a percent off the full price.
+
 ## 1. Write so a 6th grader could follow it
 
 1. **Use short, common words.** Say "use" not "leverage", "buy" not "convert", "people
@@ -18,22 +26,21 @@ serves it.
 
 ## 2. Don't reference things the reader doesn't know
 
-1. **Say the fact, not where it came from.** Write "We have 8,000 paying readers", not
+1. **Say the fact, not where it came from.** Write "We have N paying customers", not
    "per the weekly agent report". Put the source in a link under the block.
 2. **Leave out internal names.** No tool names, dashboards, data vendors, channel
    names, doc titles, codenames or "so-and-so's draft" in the body text.
 3. **Leave out shorthand.** No bare counts like "the 33", nicknames like "warm lists",
    or terms you made up. Write what they mean instead.
-4. **Name a person only when the reader must act with them.** "Ask Brandon to approve
-   the price" is useful. "Brandon's idea" is not.
+4. **Name a person only when the reader must act with them.** "Ask the approver to
+   approve the price" is useful. "The approver's idea" is not.
 
 ## 3. Make charts, numbers and pills plain
 
 1. **Every chart says what it shows in one plain sentence.** Each value carries its
    unit, for example "3 sales for every 1,000 emails". Explain any colors or outlines.
-2. **Every pill names a customer, an offer or a goal in words.** Write "Goal: 4,000
-   paying readers, up from 1,250 today", not "1,250 to 4,000 paid". A pill is never a
-   source.
+2. **Every pill names a customer, an offer or a goal in words.** Write "Goal: X paying
+   customers by [date], up from Y today", not "Y to X paid". A pill is never a source.
 3. **Every number is current and tells the reader what to do.** Use the latest count.
    Cut a number that leads to no action.
 
