@@ -148,7 +148,21 @@ def main() -> int:
                 pass
 
     # 5. Long sentences.
-    sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", re.sub(r"\s+", " ", body)) if len(s.split()) > 3]
+    # Markdown headings, table rows and rules end a line without a full stop. Treat each as a
+    # break so a table or heading is not read as one long sentence. Other line breaks stay
+    # joined, so a sentence wrapped across source lines is still counted whole.
+    structural = re.compile(r"\s*(#{1,6}\s|\||[-*_]{3,}\s*$)")
+    chunks, current = [], []
+    for ln in body.splitlines():
+        if structural.match(ln):
+            chunks.append(" ".join(current))
+            current = []
+        else:
+            current.append(re.sub(r"^\s*(?:[-*+]|\d+\.)\s+", "", ln))
+    chunks.append(" ".join(current))
+    sentences = [s.strip() for chunk in chunks
+                 for s in re.split(r"(?<=[.!?])[*_\"')\]]*\s+", re.sub(r"\s+", " ", chunk))
+                 if len(s.split()) > 3]
     long = [s for s in sentences if len(s.split()) > 25]
     if sentences:
         avg = sum(len(s.split()) for s in sentences) / len(sentences)
