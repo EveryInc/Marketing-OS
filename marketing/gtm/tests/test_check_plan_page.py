@@ -75,7 +75,7 @@ class PlanPageChecks(unittest.TestCase):
     def test_brief_section_anchor(self) -> None:
         page = '<section id="paid"><h2>Paid tests</h2><p>Meta ads run.</p></section><p>Other ads.</p>'
         self.assertEqual(self.run_check(page, brief="Paid ads | Meta | paid\n").returncode, 0)
-        missing = self.run_check(page, brief="Search | Yash | search\n")
+        missing = self.run_check(page, brief="Search | Sam | search\n")
         self.assertEqual(missing.returncode, 1)
         self.assertIn("has no section", missing.stdout)
 

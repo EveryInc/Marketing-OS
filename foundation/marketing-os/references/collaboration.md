@@ -83,6 +83,19 @@ back.
 - Never use "real" as a credibility word or intensifier. Replace it with the exact quality being claimed, such as live, shipped, verified, customer-facing, or consequential.
 - When the evidence is incomplete, retrieve the missing facts or mark the gap. Never invent intrigue or certainty to make incomplete evidence sound marketable.
 
+## Write messages to the operator like the page
+
+A status message, a review or an answer in conversation follows the same writing rules as
+a page.
+
+- Every sentence makes sense read alone.
+- Never group things under a label you made up. If you write "the six decisions" or "the
+  final plan," the operator has to ask what you mean. Name each thing, or quote the
+  operator's own line.
+- Before reporting where the work stands, read the team's channels for what changed since
+  you last looked. Do not report a status from yesterday's read.
+- Say first what was done, then what is next, then what you need.
+
 ## Build two layers
 
 Long strategies and executive summaries serve different purposes:

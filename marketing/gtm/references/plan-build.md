@@ -23,6 +23,16 @@ dozens of republishes to reach the basics failed this procedure, not the owner's
    each. Their edited lines are the target voice.
 5. **Read the last campaign and the research.** List what each says to do. Every lesson either
    shapes a section or is named as set aside, with the reason.
+6. **Find out what already exists.** Before planning a part, check what the company already
+   sells in that area, what has already been sent or launched, and what the people who own
+   the decision have already said about it. A plan that proposes a new product where one
+   exists, or re-announces an offer that is already out, reads as a plan for a different
+   company.
+7. **Mark what depends on someone else.** For each part, write down whether it needs a
+   decision the owner cannot make alone, or a change to the product. Say so on the page, next
+   to that part, and raise it with the owner before the page is shared. A cheap test should
+   need neither: prefer the version that uses what already exists, such as a discount code on
+   a current plan instead of a new plan.
 
 ## 2. Draft the whole plan at once
 
