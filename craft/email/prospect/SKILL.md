@@ -37,8 +37,11 @@ relationship. For personal outreach on behalf of Every, also use the installed
   body. The subject cannot establish success by itself.
 - Give the proposition one concrete proof point, with enough context to understand what
   happened and why it matters. Identify internal demonstrations as internal.
-- Choose the smallest useful next action for the relationship and offer: a reply,
-  introduction, demonstration, or trial. Do not force every prospect into the same ask.
+- Decide first whether this is a sales email or a relationship email. A sales email
+  follows `../../../marketing/gtm/references/offers.md`: it states the offer, the price
+  and who pays, and one question about what is in the way may follow the offer, never
+  replace it. A relationship email (an introduction or a request for a demonstration)
+  chooses the smallest useful next action and does not pretend to sell.
 - Personalize using relevant, sourced context. Avoid invented familiarity, false reply
   subjects, decorative flattery, and a list of facts about the recipient with no bearing
   on the proposition.

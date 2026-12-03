@@ -39,6 +39,9 @@ Choose exactly one:
 - **Regression test:** A failure mode the system should catch in future runs.
 - **Temporary fact:** A dated product, people, price, launch, or portfolio fact.
 - **One-off taste decision:** A local choice that should remain with the project.
+- **Operator standard:** How this operator wants work done. It goes to the operator's
+  private profile (see `operator-context.md`), never into this repository, unless it
+  later passes the promotion gate in neutral wording.
 
 Temporary facts and one-off taste decisions stay project-only. Good examples and
 regression tests remain candidates until they are sanitized and placed in the narrowest

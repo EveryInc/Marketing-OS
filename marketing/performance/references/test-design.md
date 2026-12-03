@@ -43,9 +43,13 @@ payments) and say plainly that it is a proxy.
 ## Holdout
 
 Use one only where it can be read. Ads aimed at the company's own list are the usual
-case: split the list at random, show ads to half, send everyone the same email, and
-compare payments on the deciding day. State in advance how big a gap is within chance.
-Never compare people who opted in with everyone else; they were already the keenest.
+case: split the list at random, show ads to some of it, send everyone the same email, and
+compare payments on the deciding day. The general holdout rules live in
+`marketing-science/measurement/references/experiments-and-decision-gates.md`. For paid
+spend, also:
+
+- Work out the bar as extra buyers needed = spend / ceiling.
+- Keep the held-out group out of every paid channel in the test, including retargeting.
 
 ## Feasibility check
 
@@ -53,8 +57,15 @@ For each rule, ask: can it be applied in the time the plan allows? A measure tha
 matures after the budget must be spent cannot gate that budget. Give it an early proxy
 or move the date.
 
+A sale with a hard end date: write the spend rules before any result can arrive, read
+once at the decision date, and read again after the last buyers settle. Put the ceiling
+decision, the tracker going live and the test purchase on the calendar before the first
+spend, each with an owner.
+
 ## Offer effects to watch
 
 - A new cheaper plan can move buyers down instead of adding buyers. Track plan mix.
 - Discount cohorts may renew worse. Follow them past the first period.
 - Count overlapping free offers before launch; several at once blur the read.
+- A placement judged on free signups gets its own cap: ceiling x share of free signups who
+  pay by the deciding day. Without it, a placement can win on signups and sell nothing.

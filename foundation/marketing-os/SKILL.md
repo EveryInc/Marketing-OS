@@ -5,6 +5,17 @@ description: Coordinate brand and marketing work through Compound Strategy, Comp
 
 # Marketing OS
 
+## Start
+
+1. Load the operator profile, following `references/operator-context.md`, before any
+   other work. Its standards apply to every workflow below.
+2. Load the project's own rules when the host or the profile names them.
+3. Then choose the workflow.
+
+Anything a person reads to decide or act (a plan, one-pager, brief, deck, calendar,
+dashboard, or an email sent for approval) follows `references/decision-pages.md` and
+passes `references/handoff-review.md` before the owner sees it.
+
 ## Choose the workflow
 
 For a direct Marketing OS request, choose the smallest workflow that produces the requested
@@ -125,10 +136,13 @@ When this skill is loaded, route to the appropriate reference file based on the 
 | Need the point of view or argumentative position | `references/method.md` |
 | Need to evaluate an AI-native control point or design repeated agent output for human supervision | `references/ai-native-control-points.md` |
 | Need to operationalize a framework (Binet/Field, Sharp, Aaker, etc.) | `references/frameworks.md` |
-| Need to develop or revise substantial work with Douglas | `references/collaboration.md` |
+| Need to develop or revise substantial work with the operator | `references/collaboration.md` |
 | Need to edit an existing formatted document | `references/native-document-editing.md` |
 | Build, restructure, or review a substantive brand or marketing strategy pitch deck | `references/strategy-decks.md` |
 | Need to add or compound repository guidance | `references/knowledge-boundaries.md` |
+| Start any task: load the operator's private standards | `references/operator-context.md` |
+| Before the owner sees any output, or a substantial republish | `references/handoff-review.md` |
+| Write, edit or publish anything a person reads to decide or act | `references/decision-pages.md`; for a plan page also `../../marketing/gtm/references/plan-build.md` and `../../marketing/gtm/scripts/check_plan_page.py` |
 | Meaningful feedback or a result should improve future work | `references/learning-loop.md` |
 | Substantial strategy, recurring marketing, or GTM work | `references/golden-path.md` |
 | 10- to 15-minute GTM approval deck for a launch content ecosystem | `../../marketing/gtm/SKILL.md` and `../../marketing/gtm/references/content-system-approval-deck.md` |

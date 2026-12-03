@@ -47,8 +47,9 @@ examples.
 - Name the customer and first champion separately when they differ.
 - Treat Douglas's edited language as canonical. When he rejects an edit, restore it and
   propagate the decision through the authorized scope.
-- Preserve parentheticals, fragments, jokes, and rough one-two-punch language when they
-  carry the idea or make it producible.
+- Preserve the owner's own parentheticals, fragments, jokes, and rough one-two-punch
+  language when they carry the idea or make it producible. Lines you write on a plan page
+  follow `../../../foundation/marketing-os/references/decision-pages.md`: full sentences, no shorthand, no coined segment names.
 - Distinguish an approval-level film concept from a shootable treatment. The latter needs
   timed beats, exact spoken copy, visible action, production notes, and an honest runtime.
 - Give a hero film one story or comic engine. Put product proof inside the character beat
@@ -106,15 +107,7 @@ These come from the owner's line edits to a sale plan written for approval. They
 any plan that sets out offers by audience.
 
 - Title the plan and its sections by what they are. "The offers" beats a clever heading.
-- Label every offer block with four things: the audience, the offer, the message line
-  the customer will read, and the goal.
-- Write the customer-facing line into the plan. A description of the message is not the
-  message.
-- State a discount as a percent next to both prices, and say which full price it is
-  measured against. When that reference price changes, find every "X more than" and
-  "X off" claim in the plan and make each one add up against the same reference.
-- Keep the renewal price and the first-charge date on any offer that has them. Shortening
-  the copy does not remove terms a buyer must see.
+- Offer blocks, prices and first sales messages follow `offers.md`.
 - End every audience number with the action it triggers: what those people are sent and
   in which wave. Cut a number that leads to no action.
 - Write a test as sample size out of the pool, how the sample is chosen and from which
@@ -127,7 +120,6 @@ any plan that sets out offers by audience.
   low-cost probe as optional.
 - Put the approver's name on price, naming, and plan-level questions. Name collaborators
   on owner rows.
-- Cut any block that is not an offer.
 - Leave meeting details out of a plan: no attendee lists, call times, "draft for
   sign-off" lines, or "what we agreed" framing. The plan states the plan.
 - When the owner renames a plan or product in one place, carry the name through every

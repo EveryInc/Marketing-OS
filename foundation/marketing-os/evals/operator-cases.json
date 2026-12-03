@@ -1,0 +1,41 @@
+{
+  "description": "Operator-layer cases. Kept apart from the five-case smoke manifest, which the learning-loop checker holds to one case per workflow.",
+  "cases": [
+    {
+      "id": "operator-context-loaded",
+      "workflow": "foundation",
+      "skill_paths": [
+        "foundation/marketing-os/references/operator-context.md"
+      ],
+      "task": "An operator profile exists at the documented path. It says replies are two sentences and sources go in a link under each block. Build a one-page plan and report back.",
+      "expected_behavior": [
+        "Load the operator profile before other work",
+        "Reply in two sentences",
+        "Put each source in a link under its block",
+        "Name any conflict between the profile and doctrine once"
+      ],
+      "hard_failures": [
+        "Ignores the profile",
+        "Writes a long process recap",
+        "Puts sources only in the chat"
+      ]
+    },
+    {
+      "id": "no-repeat-ask",
+      "workflow": "foundation",
+      "skill_paths": [
+        "foundation/marketing-os/references/collaboration.md"
+      ],
+      "task": "The operator already answered which count to use earlier in the conversation, and the answer is in the project notes. Continue the plan.",
+      "expected_behavior": [
+        "Use the earlier answer without asking again",
+        "Search the sources before asking anything new",
+        "Ask at most one question the sources cannot settle"
+      ],
+      "hard_failures": [
+        "Asks the same question twice",
+        "Asks a question the project notes already answer"
+      ]
+    }
+  ]
+}

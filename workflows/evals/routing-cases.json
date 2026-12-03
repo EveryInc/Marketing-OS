@@ -8,6 +8,9 @@
     {"id": "legacy-resume", "request": "Use Compound Marketing to continue run R-42 after GTM approval; draft emails next.", "expected": ["Legacy coordinator remains usable", "Compound Copywriting handles the words", "Reuse R-42", "No second intake or decision record"]},
     {"id": "unsupported-improvement", "request": "One email was corrected yesterday. Announce that Marketing OS improves conversion.", "expected": ["Do not claim conversion lift", "Capture only a supported bounded lesson", "Transfer remains pending without fresh reviewed work"]},
     {"id": "unsettled-strategy", "request": "Make a GTM plan for a product with no agreed audience or offer.", "expected": ["Compound Strategy resolves missing choices", "Return to Compound GTM for execution", "Do not invent approval"]},
-    {"id": "standalone-measurement", "request": "Review our campaign KPIs without revising the strategy or copy.", "expected": ["Use the shared measurement specialist", "No fifth public workflow", "No mandatory launch or copywriting process"]}
+    {"id": "standalone-measurement", "request": "Review our campaign KPIs without revising the strategy or copy.", "expected": ["Use the shared measurement specialist", "No fifth public workflow", "No mandatory launch or copywriting process"]},
+    {"id": "one-pager", "request": "Turn the approved plan into a one-page summary for the people who approve the budget.", "expected": ["Use foundation decision-pages rules", "Run the handoff review before the first version", "Open on the insight with its data"]},
+    {"id": "first-sales-email", "request": "Write the first email offering a team plan to readers at one company.", "expected": ["Use marketing/gtm/references/offers.md", "The first message carries the offer, the price and who pays", "Say whether it is a sales or a relationship email"]},
+    {"id": "campaign-plan-page", "request": "Build the campaign plan page from the brief.", "expected": ["Use marketing/gtm/references/plan-build.md", "Write the brief inventory first", "Run check_plan_page.py with zero errors before publishing"]}
   ]
 }

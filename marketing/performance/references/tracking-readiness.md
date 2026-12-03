@@ -18,6 +18,12 @@ confirmed it.
 - [ ] Ads to new people exclude existing customers and the existing list.
 - [ ] A "how did you hear about us" answer exists for paths tracking will miss.
 - [ ] Data is current. A snapshot is labeled with its date and never read as today's.
+- [ ] The ad account can spend: approved, with a spend limit that fits the plan. A new
+      account's review time is on the calendar. Check for an older account with history first.
+- [ ] Customer-list terms are accepted, and the expected match count is written down
+      against the platform's minimum. Name the fallback audience if the list is not approved.
+- [ ] List uploads exclude paying customers and every held-out group.
+- [ ] Checkout charges at purchase, or the readout date allows for the trial length.
 
 ## If a line fails
 

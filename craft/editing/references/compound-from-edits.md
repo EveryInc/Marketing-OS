@@ -37,6 +37,20 @@ Human edits are evidence about the system, not cleanup to be absorbed silently.
     affected decision IDs, durable destination or project-only status, and human review
     time before closeout.
 
+## Where each step lives
+
+This is the one procedure for learning from an owner's edits. Other files point here.
+
+| Step | What happens | Where it lives |
+|---|---|---|
+| Capture | After the owner saves, diff your last version against their save. Keep both, dated. | A private edit ledger in the project, never in this repository |
+| Pattern | Classify each change with the classes above and group repeats. | The same ledger |
+| Candidate | Write the candidate rule with its evidence count and one before-and-after example. | The operator's private candidates note |
+| Promote to the operator | When the owner rules it, or it recurs in two projects. | The operator profile (`../../../foundation/marketing-os/references/operator-context.md`) |
+| Promote to Marketing OS | Only when it passes the extraction test, in neutral wording. | The narrowest durable file in this repository |
+| Regression | Add an eval case in the narrowest suite, or a scripted check if a script can catch it. | Repository evals or checkers |
+| Prune | Each operator standard names the check that enforces it. Adding a rule means merging or replacing one. | The operator profile |
+
 ## Protect canonical language
 
 Identify language the author has defended, restored, repeated, or designated as

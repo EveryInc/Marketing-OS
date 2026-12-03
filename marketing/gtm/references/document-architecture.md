@@ -34,7 +34,7 @@ Organize prelaunch work by date. Separate locking the plan, locking the experien
 
 ### Drumbeat
 
-Use one row per calendar day. For each day, show the strategic lanes, the specific beat, and any dependency. Avoid filler posts and forced editorial connections.
+Keep one schedule as data and generate every dated row from it; compute weekdays with a script. Use one row per calendar day. For each day, show the strategic lanes, the specific beat, and any dependency. Avoid filler posts and forced editorial connections.
 
 ### Copy and design surfaces
 

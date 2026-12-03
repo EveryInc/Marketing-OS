@@ -6,6 +6,7 @@ walk the checkout, so private notes, credentials and generated output cannot ent
 Static checks are not a secrets audit or proof of agent behavior.
 """
 import argparse
+import os
 import json
 from pathlib import Path
 import re
@@ -87,12 +88,42 @@ def validate(root, paths):
     return errors
 
 
+def private_term_errors(root, terms_path, base='origin/main'):
+    """Fail on private terms in lines added or changed since `base`.
+
+    The term list stays outside the repository (for example in the operator's private
+    profile). Only new or changed lines are checked, so older text can be cleaned up as
+    files are touched.
+    """
+    import subprocess
+    terms = [t.strip() for t in Path(terms_path).read_text(encoding='utf-8').splitlines()
+             if t.strip() and not t.startswith('#')]
+    if not terms:
+        return []
+    diff = subprocess.run(['git', '-C', str(root), 'diff', '--unified=0', base, '--', '.'],
+                          capture_output=True, text=True, check=False).stdout
+    errors, current = [], None
+    for line in diff.splitlines():
+        if line.startswith('+++ b/'):
+            current = line[6:]
+        elif line.startswith('+') and not line.startswith('+++') and current:
+            for term in terms:
+                if re.search(r'(?<![\w#])' + re.escape(term) + r'(?![\w])', line[1:]):
+                    errors.append(f'{current}: private term "{term}" in an added line')
+    return errors
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--zip', type=Path, help='Write a complete every-marketing-os skill ZIP after validation')
+    parser.add_argument('--private-terms', type=Path,
+                        default=Path(os.environ['MARKETING_OS_PRIVATE_TERMS']) if os.environ.get('MARKETING_OS_PRIVATE_TERMS') else None,
+                        help='A private list of names that must not enter the repository; checks lines added since origin/main')
     args = parser.parse_args()
     paths = candidates(ROOT)
     errors = validate(ROOT, paths)
+    if args.private_terms:
+        errors += private_term_errors(ROOT, args.private_terms)
     if errors:
         print('\n'.join(errors), file=sys.stderr)
         return 1

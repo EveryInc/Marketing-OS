@@ -19,6 +19,21 @@ PR, podcasts, and small campaigns usually rely on attribution and cohort compari
 
 Growth confirms control design and minimum sample size before launch.
 
+## Holdouts
+
+- Split at random, before launch. Never compare people who opted in with everyone else;
+  they were already the keenest.
+- Compare everyone assigned to the campaign, reached or not, with everyone held out.
+  Comparing only the people a platform reached favors the platform.
+- Compare rates, not counts. With an uneven split the bigger group always wins on counts.
+- An even split reads fastest. An uneven split needs a bigger gap to clear chance.
+- Set the bar before launch: the extra conversions needed, next to what the held-out group
+  should produce over the window. If that gap is within chance at this size, say so, then
+  widen the window, raise the budget or narrow the claim. Raising the budget needs the
+  named budget approver.
+- Keep the held-out group out of every channel in the test, not only the main one.
+- Save each person's assignment on the customer record so results can be joined.
+
 ## Decision gates
 
 ### Scale

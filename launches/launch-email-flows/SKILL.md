@@ -17,7 +17,7 @@ GTM plan.
 
 1. **Paid subscribers** — insiders. They already pay; the job is pride of membership plus
    the new capability. Bundle framing, not a sales pitch.
-2. **Free subscribers** — the conversion flow. The job is the offer: what changed, why it
+2. **Free subscribers** — the conversion flow (offer rules: `../../marketing/gtm/references/offers.md`). The job is the offer: what changed, why it
    matters to them, and the single CTA. Sequence it relative to the paid send in the GTM
    plan.
 3. **Churned product users** — the win-back. Leads with what specifically changed since

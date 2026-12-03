@@ -8,8 +8,9 @@ description: Plan and improve marketing strategy, launches, copy, and art direct
 This folder is the complete skill. Keep its directory structure intact; paths described
 as repository-relative resolve from this folder, regardless of the current working directory.
 
-Read [the foundation](foundation/marketing-os/SKILL.md), then load only the workflow
-needed for the task. The four workflow entries and their specialist references are
+Read [the foundation](foundation/marketing-os/SKILL.md) and follow its Start steps,
+which load the operator's private profile first. Then load only the workflow needed for
+the task. The four workflow entries and their specialist references are
 bundled here; they do not require separate installation.
 
 Follow the user's brand and current approved sources. Every's brand modules are context
