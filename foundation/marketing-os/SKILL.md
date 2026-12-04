@@ -29,7 +29,8 @@ do not route back to the specialist or restart the task.
 | Write or revise the words | `workflows/compound-copywriting/SKILL.md` |
 | Direct or produce the visual system and assets | `workflows/compound-art-direction/SKILL.md` |
 
-These paths resolve from the repository root. A mixed assignment uses one brief and only
+These paths resolve from the top MarketingOS folder, two levels above this file's folder,
+not from the user's project. A mixed assignment uses one brief and only
 the relevant workflows. Read `references/compound-workflows.md` for boundaries, handoffs,
 and the shared learning protocol. A narrow edit skips upstream stages already settled.
 Research, measurement, voice, positioning, reviewers, and production tools remain

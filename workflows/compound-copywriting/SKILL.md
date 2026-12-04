@@ -10,6 +10,12 @@ Make the approved idea work in words. Read and execute
 interview, concept, drafting, reviewer, and copy-learning workflow; this entry does not
 replace its rules or evaluations.
 
+Read `../../foundation/marketing-os/SKILL.md` first and follow its Start steps, which load
+the operator's private profile. Treat it as foundation, not as a request to restart work.
+
+Paths written from the repository root, such as `craft/copywriting/SKILL.md`, resolve
+from the MarketingOS folder two levels above this file, not from the user's project.
+
 Use only the necessary channel, editing, voice, and review specialists. Channel and
 format specialists that are easy to miss: `craft/email/transactional/SKILL.md`,
 `craft/social/substack-note/SKILL.md`, `craft/web/blog-post/SKILL.md`,

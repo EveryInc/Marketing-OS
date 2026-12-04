@@ -1,0 +1,21 @@
+{
+  "name": "every-marketing-os",
+  "owner": {
+    "name": "Every"
+  },
+  "metadata": {
+    "description": "MarketingOS, a Claude Code plugin from Every",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "marketing-os",
+      "description": "Marketing skills for AI agents: strategy, go-to-market, copywriting and art direction that keep the lessons from your edits.",
+      "author": {
+        "name": "Every"
+      },
+      "homepage": "https://github.com/EveryInc/Marketing-OS",
+      "source": "./"
+    }
+  ]
+}

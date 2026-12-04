@@ -9,6 +9,12 @@ Turn approved strategy into a coherent visual system and finished applications. 
 `../../craft/art-direction/SKILL.md` and use its relevant references. It remains the
 authoritative visual-method and production implementation.
 
+Read `../../foundation/marketing-os/SKILL.md` first and follow its Start steps, which load
+the operator's private profile. Treat it as foundation, not as a request to restart work.
+
+Paths written from the repository root, such as `craft/copywriting/SKILL.md`, resolve
+from the MarketingOS folder two levels above this file, not from the user's project.
+
 ## Enter at the right stage
 
 Use `../../foundation/marketing-os/references/task-context.md` for substantive briefs,

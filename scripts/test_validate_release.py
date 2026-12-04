@@ -1,3 +1,4 @@
+import json
 import re
 import tempfile
 import unittest
@@ -64,6 +65,29 @@ class ReleaseValidationTests(unittest.TestCase):
         named = [p for p in candidates(ROOT) if p.name == 'SKILL.md'
                  and re.match(r'\A---\n(?:.*\n)*?name:', (ROOT / p).read_text(encoding='utf-8'))]
         self.assertLessEqual(len(named), 5, named)
+
+    def test_plugin_lists_exactly_the_four_workflows(self):
+        manifest = json.loads((ROOT / '.claude-plugin' / 'plugin.json').read_text(encoding='utf-8'))
+        workflows = ['compound-strategy', 'compound-gtm', 'compound-copywriting', 'compound-art-direction']
+        self.assertEqual(manifest['skills'], [f'./workflows/{w}' for w in workflows])
+        self.assertFalse((ROOT / 'skills').exists(), 'a skills/ folder would add more plugin skills')
+        # A pinned version keeps every user on their cached copy until someone bumps it.
+        # Without one, Claude Code uses the commit, so users get each change on update.
+        self.assertNotIn('version', manifest, 'remove version from plugin.json, or bump it on every release')
+        market = json.loads((ROOT / '.claude-plugin' / 'marketplace.json').read_text(encoding='utf-8'))
+        self.assertEqual([p['name'] for p in market['plugins']], [manifest['name']])
+
+    def test_plugin_workflows_do_the_front_doors_job(self):
+        # A plugin install lists only the manifest's skills and never loads the root SKILL.md.
+        # Each listed workflow must load the foundation's Start steps (the operator profile)
+        # and say where repository paths resolve from, or that work is silently skipped.
+        manifest = json.loads((ROOT / '.claude-plugin' / 'plugin.json').read_text(encoding='utf-8'))
+        for entry in manifest['skills']:
+            text = (ROOT / entry / 'SKILL.md').read_text(encoding='utf-8')
+            with self.subTest(workflow=entry):
+                self.assertIn('../../foundation/marketing-os/SKILL.md', text)
+                self.assertIn('follow its Start steps', text)
+                self.assertRegex(text, r'MarketingOS folder two levels above this file')
 
     def test_every_skill_file_reachable_from_the_front_door(self):
         files = set(candidates(ROOT))

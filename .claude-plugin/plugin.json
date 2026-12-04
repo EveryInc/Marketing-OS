@@ -1,0 +1,22 @@
+{
+  "name": "marketing-os",
+  "description": "Marketing skills for AI agents: strategy, go-to-market, copywriting and art direction that keep the lessons from your edits.",
+  "author": {
+    "name": "Every"
+  },
+  "homepage": "https://github.com/EveryInc/Marketing-OS",
+  "repository": "https://github.com/EveryInc/Marketing-OS",
+  "keywords": [
+    "marketing",
+    "strategy",
+    "go-to-market",
+    "copywriting",
+    "art-direction"
+  ],
+  "skills": [
+    "./workflows/compound-strategy",
+    "./workflows/compound-gtm",
+    "./workflows/compound-copywriting",
+    "./workflows/compound-art-direction"
+  ]
+}
