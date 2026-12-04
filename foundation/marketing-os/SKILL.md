@@ -10,6 +10,9 @@ description: Coordinate brand and marketing work through Compound Strategy, Comp
 1. Load the operator profile, following `references/operator-context.md`, before any
    other work. Its standards apply to every workflow below.
 2. Load the project's own rules when the host or the profile names them.
+3. Read `positioning/{brand}` and `brand-voice/{brand}` in any file as the brand profile the
+   operator profile names. They are not folders in this repository. Without a brand
+   profile, use the sources the user supplies and say which brand facts are missing.
 3. Then choose the workflow.
 
 Anything a person reads to decide or act (a plan, one-pager, brief, deck, calendar,

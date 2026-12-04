@@ -77,6 +77,13 @@ class ReleaseValidationTests(unittest.TestCase):
         self.write('references/other.md', 'Pat approves the brief.\n')
         self.assertEqual(len(private_term_hits(self.root, self.files, ['Pat'], ['Pat Holt'])), 1)
 
+    def test_file_name_form_of_a_private_name_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'a.md').write_text('See cases/pat-example-brief.md.\nThen pat_example.json.\n', encoding='utf-8')
+            hits = private_term_hits(root, [Path('a.md')], ['Pat Example'])
+            self.assertEqual(len(hits), 2, hits)
+
     def test_channel_terms_match_with_their_hash(self):
         self.write('notes.md', 'Post it in #growth today.\n')
         self.assertEqual(len(private_term_hits(self.root, self.files, ['#growth'])), 1)
@@ -89,7 +96,9 @@ class ReleaseValidationTests(unittest.TestCase):
             self.skipTest('MARKETING_OS_PRIVATE_TERMS is not set')
         # Worked examples and test fixtures still name people until the owner decides
         # whether they ship. Every other release file must be clean.
-        held = ('docs/cases/', 'docs/plans/', '/evals/fixtures/', '/evals/runs/')
+        held = ('docs/cases/', 'docs/plans/', '/evals/fixtures/', '/evals/runs/',
+                'strategy/compound-marketing/evals/cases.json',
+                'strategy/compound-marketing/tests/test_check_run.py')
         paths = [p for p in candidates(ROOT) if not any(h in '/' + p.as_posix() for h in held)]
         hits = private_term_hits(ROOT, paths, load_terms(terms_path), load_terms(PUBLIC_NAMES))
         self.assertEqual(hits, [], '\n'.join(hits[:20]))

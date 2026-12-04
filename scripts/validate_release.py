@@ -100,7 +100,15 @@ PUBLIC_NAMES = ROOT / 'scripts' / 'public-names.txt'
 
 
 def term_patterns(terms):
-    return [(t, re.compile(r'(?<![\w#])' + re.escape(t) + r'(?![\w])')) for t in terms]
+    """Match each term as written. A term of several words also matches its file-name form,
+    such as 'pat-example' or 'pat_example' for 'Pat Example'."""
+    patterns = []
+    for t in terms:
+        forms = [re.escape(t)]
+        if ' ' in t:
+            forms.append('[-_]'.join(re.escape(w) for w in t.lower().split()))
+        patterns.append((t, re.compile(r'(?<![\w#])(?:' + '|'.join(forms) + r')(?![\w])')))
+    return patterns
 
 
 def strip_public(text, public):
