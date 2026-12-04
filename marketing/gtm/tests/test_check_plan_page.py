@@ -87,5 +87,22 @@ class PlanPageChecks(unittest.TestCase):
         self.assertIn("WARN", quote.stdout)
 
 
+    def test_markdown_tables_and_headings_are_not_long_sentences(self) -> None:
+        page = (
+            "## Who the launch is for\n\n"
+            "Paid members come first. They upgrade the most.\n\n"
+            "| Date | What happens | Owner | Status |\n|---|---|---|---|\n"
+            + "".join(f"| Mon, Dec {d} | Send the reminder email to members | Dana | Proposed |\n" for d in (7, 14, 21, 28))
+            + "\n**Does the new email beat the old one?** We read it in March.\n"
+        )
+        result = self.run_check(page)
+        self.assertNotIn("long sentence", result.stdout)
+
+    def test_sentence_wrapped_across_lines_still_counts(self) -> None:
+        words = " ".join(["word"] * 15)
+        result = self.run_check(f"<p>{words}\n{words}.</p>")
+        self.assertIn("long sentence (30 words)", result.stdout)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -31,6 +31,13 @@ Growth confirms control design and minimum sample size before launch.
   should produce over the window. If that gap is within chance at this size, say so, then
   widen the window, raise the budget or narrow the claim. Raising the budget needs the
   named budget approver.
+- Size the test before you promise anyone a result, a partner or a show included. Run
+  `scripts/size_test.py` with the eligible count and the expected rate. If the smallest lift
+  it can show is bigger than the lift you expect, change the design first. At low
+  conversion rates a small holdout often needs the campaign to nearly double the rate.
+- When the two groups differ only in targeting or copy, both still get the launch. Call it
+  a split test, not a holdout, so no one reads it as people left out of the launch.
+- Judge by paid conversions, not opens or clicks.
 - Keep the held-out group out of every channel in the test, not only the main one.
 - Save each person's assignment on the customer record so results can be joined.
 
