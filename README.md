@@ -219,7 +219,7 @@ Still in development:
 - A prospective comparable second run and independent teammate rerun required for a
   publishable compounding claim
 
-The Brand Book and Thesis GTM cases are recorded retrospective baselines. They pass the
+The two recorded cases, a brand book and a GTM plan, are retrospective baselines. They pass the
 structural record checks and intentionally report `proof_ready: false`; neither recorded
 enough prospective evidence to prove compounding.
 
@@ -251,7 +251,7 @@ Files marked `## To do` are scaffolding, not authoritative product or channel gu
 - Added one entry skill for strategy, recurring programs, GTM, and learning closeout
 - Added shared decision and run records that preserve human rulings across stages
 - Added deterministic validation for decision fidelity and comparable-run proof
-- Added honest Brand Book and Thesis GTM baselines without upgrading them into claims
+- Added honest brand book and GTM baselines without upgrading them into claims
 - Kept design, asset production, and agent-count claims outside V1
 
 ### Aug. 19, 2026: Compound Copywriting
