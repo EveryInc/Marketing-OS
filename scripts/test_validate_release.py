@@ -1,7 +1,7 @@
 import tempfile
 import unittest
 from pathlib import Path
-from validate_release import validate
+from validate_release import validate, candidates, ROOT
 
 
 class ReleaseValidationTests(unittest.TestCase):
@@ -64,6 +64,10 @@ class ReleaseValidationTests(unittest.TestCase):
         self.write('craft/example/references/one.md', '`references/two.md`')
         self.write('craft/example/references/two.md', '# Second reference')
         self.assertEqual(self.errors(), [])
+
+
+    def test_repo_claude_settings_never_released(self):
+        self.assertNotIn(Path('.claude/settings.json'), candidates(ROOT))
 
 
 if __name__ == '__main__':
