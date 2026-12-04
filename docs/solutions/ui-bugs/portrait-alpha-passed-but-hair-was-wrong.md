@@ -2,7 +2,7 @@
 title: Portrait alpha passed while the visible hair treatment was still wrong
 date: 2026-08-27
 category: ui-bugs
-module: Every Asset Generator
+module: Event asset generator
 problem_type: ui_bug
 component: development_workflow
 symptoms:
@@ -24,7 +24,7 @@ tags:
 ## Problem
 
 The asset generator treated a technically valid alpha channel as evidence that a speaker
-portrait was production-ready. The portrait still failed visibly over the THESIS website
+portrait was production-ready. The portrait still failed visibly over the event website
 blue because natural hair highlights had become bright silver strands and the edge retained
 matte contamination.
 
@@ -33,7 +33,7 @@ matte contamination.
 - Fine hair looked white or metallic against the blue field even though the PNG had alpha.
 - The automated halo count passed after defringing, but the visible hairstyle remained wrong.
 - Rebuilding the plugin repeatedly embedded a technically different file without resolving
-  the defect Douglas was reviewing.
+  the defect the operator was reviewing.
 
 ## What Didn't Work
 
@@ -62,7 +62,7 @@ source portrait
   -> controlled grayscale hair
   -> genuine alpha extraction
   -> boundary defringe
-  -> exact #1C82FF composite at final crop
+  -> exact destination-blue composite at final crop
   -> visual approval
   -> embed and verify payload hash
 ```

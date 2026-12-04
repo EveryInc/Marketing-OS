@@ -1,4 +1,4 @@
-# Evaluation Rubric — Brand Equity Scoring at Every
+# Evaluation Rubric — Brand Equity Scoring
 
 Most brand equity frameworks produce a single number or a verdict. This rubric produces a shape — a profile across three dimensions that maps where a brand stands against where its strategy requires it to be. The shape is the thing. An absolute score without a target is noise.
 
@@ -12,7 +12,7 @@ Sharp's *How Brands Grow* (2010) synthesizes Andrew Ehrenberg's empirical resear
 
 What Sharp contributes to the ideas of "mental availability" and "distinctive brand assets" is modest: he popularized them. Mental availability traces to Tversky and Kahneman's availability heuristic (1973) — the probability a stimulus is retrieved in context is a function of encoding strength, retrieval cues, and recency, not exposure frequency as such. Distinctive brand assets trace to semiotic theory — Peirce's trichotomy of icon, index, and symbol; Barthes on connotation and mythological function; de Saussure on arbitrary and motivated signs — traditions Sharp does not engage. Both concepts are more precisely understood through their original sources, which is where this rubric routes.
 
-The structural limitation is scope. Sharp's empirical generalizations apply to functional purchase categories. They break in low-frequency, high-involvement, identity-expressive categories, precisely because these categories violate his modeling assumptions. Badge brands contradict double-jeopardy predictions: their light buyers are disproportionately loyal and their heavy buyers are identity-committed. Loyalty exists; it is structurally different in categories where the purchase is partly about who the buyer signals they are. Differentiation exists; it operates on a cultural axis rather than a functional one. Every and its sub-brands operate entirely in this territory. We note Sharp here because he is the dominant voice in the marketing-effectiveness conversation and because practitioners trained on his work will encounter his concepts throughout the OS. He is not a load-bearing reference.
+The structural limitation is scope. Sharp's empirical generalizations apply to functional purchase categories. They break in low-frequency, high-involvement, identity-expressive categories, precisely because these categories violate his modeling assumptions. Badge brands contradict double-jeopardy predictions: their light buyers are disproportionately loyal and their heavy buyers are identity-committed. Loyalty exists; it is structurally different in categories where the purchase is partly about who the buyer signals they are. Differentiation exists; it operates on a cultural axis rather than a functional one. We note Sharp here because he is the dominant voice in the marketing-effectiveness conversation and because practitioners trained on his work will encounter his concepts throughout the OS. He is not a load-bearing reference.
 
 ---
 
@@ -72,11 +72,11 @@ Scale: 1–5, integers preferred. Half-points permitted when evidence clearly wa
 
 Cognitive Presence measures the depth and quality of the brand's representation in the minds of its reference audience — what the audience holds in memory, how strongly, and what behavioral and emotional relationships follow from it. Anchored in Keller's Customer-Based Brand Equity pyramid and the behavioral science of memory and retrieval, this dimension scores the demand side.
 
-The reference audience is not the total addressable market. This is the critical methodological decision before any scoring begins. A24 measured against all moviegoers shows weak salience; measured against film-serious audiences it shows strong salience and high resonance. Every master measured against all knowledge workers shows weak presence; measured against early-adopter AI-adjacent professionals it shows something diagnostically useful. Audience definition determines what scores mean. Set it wrong and the dimension scores tell you nothing.
+The reference audience is not the total addressable market. This is the critical methodological decision before any scoring begins. A24 measured against all moviegoers shows weak salience; measured against film-serious audiences it shows strong salience and high resonance. Audience definition determines what scores mean. Set it wrong and the dimension scores tell you nothing.
 
 Keller's pyramid is a diagnostic as much as it is a developmental sequence. The stages — salience, then performance and imagery associations, then judgments and feelings, then resonance — describe both the order in which equity builds and the pattern in which it degrades. A brand with high resonance among a small committed audience and low salience more broadly is in a healthy early-stage position for a badge brand; the rubric should capture this as strength in a narrow band rather than aggregate weakness. Stage mismatches are diagnostically important: high imagery associations combined with low performance beliefs indicates an aspiration-credibility gap; high judgments combined with low resonance indicates a quality perception that is not converting into relationship.
 
-Category entry points are scored for Studio products, where clear purchase occasions exist — I need a writing tool, an email management tool, a research tool. For Editorial products — Every master as newsletter bundle — CEPs are less structurally applicable. The relevant construct for Editorial is identity activation: not which memory is retrieved when the consumer faces a functional need, but which brand the consumer reaches for when they are constructing a story about who they are and what they read. This operates differently from purchase occasion and should be scored differently.
+Category entry points are scored for software products, where clear purchase occasions exist — I need a writing tool, an email management tool, a research tool. For editorial products, such as a newsletter bundle, CEPs are less structurally applicable. The relevant construct for editorial products is identity activation: not which memory is retrieved when the consumer faces a functional need, but which brand the consumer reaches for when they are constructing a story about who they are and what they read. This operates differently from purchase occasion and should be scored differently.
 
 Tversky and Kahneman's availability heuristic (1973, "Availability: A Heuristic for Judging Frequency and Probability") provides the correct grounding for salience scoring. Availability is ease of retrieval in a relevant context — determined by encoding strength, cue specificity, and recency of activation, not by exposure frequency. High salience within the reference audience means the brand is among the first things retrieved when a relevant need or identity moment arises, not that it is widely recognized in an undifferentiated population.
 
@@ -84,7 +84,7 @@ Tversky and Kahneman's availability heuristic (1973, "Availability: A Heuristic 
 
 Required before scoring this dimension. State explicitly:
 
-- Who the target audience is (role, disposition, relationship to the category and to Every)
+- Who the target audience is (role, disposition, relationship to the category and to the brand)
 - Why this audience definition rather than a broader or narrower one
 - What evidence exists that the brand currently has presence with this specific audience
 
@@ -106,7 +106,7 @@ Same 1–5 scale as Dimension 1.
 
 **2.6 Resonance** — Keller's four resonance dimensions: behavioral loyalty (repurchase, retention), attitudinal attachment (advocacy, recommendation), sense of community (does the audience feel they share something with other brand users?), active engagement (unprompted participation — sharing, creating, identifying publicly with the brand). High resonance in a small audience is the asset you build from; do not discount it because the audience is small.
 
-**2.7 CEP coverage or identity activation** — For Studio products: how many relevant category entry points does the brand own in the reference audience's memory, and how strongly? For Editorial products: how strongly is the brand associated with a specific subscriber identity cue — what does reading this tell people about who I am?
+**2.7 CEP coverage or identity activation** — For software products: how many relevant category entry points does the brand own in the reference audience's memory, and how strongly? For editorial products: how strongly is the brand associated with a specific subscriber identity cue — what does reading this tell people about who I am?
 
 **Dimension 2 score** = unweighted average of 2.1–2.7. Note any stage-level mismatch (strong at one Keller layer, anomalously weak at the next) as a diagnostic observation distinct from the gap analysis.
 
@@ -139,7 +139,7 @@ Canary signals — observable evidence that recuperation is underway. Monitor at
 - Brand appears in mainstream press category roundups (Wired, The Verge, CNET, major tech newsletters with broad undifferentiated audiences) without distinguishing framing — reviewed as an option rather than cited as a taste signal
 - Brand appears in YouTube or social comparison content positioned against generic category competitors on feature lists, price, or ease-of-use, with no reference to who uses it or what that says about the user
 - The brand's distinctive verbal assets — specific framings, vocabulary, or conceptual moves that originated as part of its cultural position — begin appearing in competitor marketing or in undifferentiated category discourse, stripped of their original context
-- Brand is cited positively by audiences whose self-described identity is explicitly outside the original target (for Every Agent: productivity-hustle and "tools I use" accounts; for Every master: mainstream AI news aggregators and generic newsletter roundups)
+- Brand is cited positively by audiences whose self-described identity is explicitly outside the original target
 - Imagery associations among the original target audience begin collapsing toward performance associations only: users describe the brand in purely functional terms without reference to the social meaning of using it
 - The brand's visual or aesthetic language begins appearing in competitor products, generic SaaS design trend reports, or category templates, decoupled from the intellectual context that generated it
 
@@ -185,16 +185,15 @@ Target shapes are derived from three questions:
 
 **3. What stage of brand development is this brand in?** Early-stage brands should target Identity Clarity first — a brand that does not know what it is cannot build the other dimensions coherently. Cultural Position is the hardest dimension to build and the slowest to decay. Cognitive Presence in a narrow audience is the fastest to build through consistent output. The sequence matters: Identity Clarity is the foundation, Cultural Position and Cognitive Presence build from it.
 
-**4. Does this Studio product serve a proof-point function for Every master?** Studio products that are prominent enough to be read as evidence of Every's broader thesis — that editorial-led companies build software with genuine craft and point of view — should carry higher Cultural Position targets than products serving primarily utility functions in relative obscurity. The brand equity of a visible Studio product compounds into Every master's equity; modest Cultural Position at the product level is a drag on the parent brand's cultural credibility. Apply this factor to Every Agent now.
+**4. Does this product serve a proof-point function for the parent brand?** Products that are prominent enough to be read as evidence of the parent brand's broader thesis should carry higher Cultural Position targets than products serving primarily utility functions in relative obscurity. The brand equity of a visible product compounds into the parent brand's equity; modest Cultural Position at the product level is a drag on the parent brand's cultural credibility.
 
-**Provisional target shapes for Every's portfolio:**
+**Provisional target shapes for the portfolio:**
 
 These are current working targets, not permanent ones. Review after significant repositioning or annually.
 
 | Brand | ID Clarity target | Cog Presence target | Cultural Position target | Strategic logic |
 |---|---|---|---|---|
-| Every master | 4.0 | 3.5 | 4.5 | Cultural Position is the existential bet. Without a live cultural myth, Every is a newsletter bundle with a smart editorial voice. The cultural position is what makes the badge worth wearing. |
-| Every Agent | 4.5 | 4.0 | 4.5 | Badge brand in the most literal sense. Identity Clarity must be high enough that the sign is legible; Cultural Position must be high enough that the sign is worth sending; Cognitive Presence must be high enough that the relevant audience encounters it. All three must be strong. |
+| {brand} | {1–5} | {1–5} | {1–5} | {Why this shape fits how the brand creates value} |
 
 ---
 
@@ -209,11 +208,11 @@ McLuhan's argument: every medium (technology, institution, brand) has four effec
 - **Retrieves** — What older cultural form or value does it bring back from obsolescence? Most genuinely iconic brands retrieve something: A24 retrieves auteur cinema from the blockbuster era; The New Yorker retrieves the idea that reading is a form of civic seriousness. The retrieval is part of the value proposition.
 - **Reverses** — If extended to its extreme, what does this brand flip into? McLuhan's reversal is a warning about overextension — the thing the brand becomes when it succeeds too completely or grows past the conditions that made it meaningful.
 
-The hot/cool diagnostic applies here. McLuhan's hot medium is high-definition, fills in information for the receiver, requires low participation. Cool medium is low-definition, leaves gaps the receiver must complete, requires high participation. Every is structurally cool — the essays require active interpretation, the software requires the user to bring intelligence and judgment. Heating up a cool medium — making it more accessible, more explicit, more self-explanatory — destroys the quality that makes it valuable. This applies directly to any decision about Every's editorial or product direction that trades specificity and difficulty for reach. The way to grow a cool medium is not to make it hotter; it is to expand the audience capable of participating in it at the required level.
+The hot/cool diagnostic applies here. McLuhan's hot medium is high-definition, fills in information for the receiver, requires low participation. Cool medium is low-definition, leaves gaps the receiver must complete, requires high participation. Heating up a cool medium — making it more accessible, more explicit, more self-explanatory — destroys the quality that makes it valuable. This applies directly to any editorial or product decision that trades specificity and difficulty for reach. The way to grow a cool medium is not to make it hotter; it is to expand the audience capable of participating in it at the required level.
 
 **Temperature-medium fit check.** A brand's communication temperature should match the temperature of its primary medium. A mismatch is a diagnostic finding worth naming.
 
-Mapping Every's primary media by temperature: long-form essays and editorial are cool — text invites completion; the reader supplies context, interpretation, and the connections the author leaves open. Software is cooler than most people assume — users co-author meaning through use; a well-designed interface is a set of possibilities, not a finished object. Podcasts are warmer than newsletters but cooler than video. Short-form video is hot. Social posts vary: a thread that reads as a fragment of a longer argument is cooler than a packaged take that closes its own meaning.
+Mapping common media by temperature: long-form essays and editorial are cool — text invites completion; the reader supplies context, interpretation, and the connections the author leaves open. Software is cooler than most people assume — users co-author meaning through use; a well-designed interface is a set of possibilities, not a finished object. Podcasts are warmer than newsletters but cooler than video. Short-form video is hot. Social posts vary: a thread that reads as a fragment of a longer argument is cooler than a packaged take that closes its own meaning.
 
 The most common failure mode for content companies trying to scale is building a hot brand on cool media. It looks like overproduction (every format, high volume), overstatement (every piece a declaration), and overdetermination (every piece concluding its own meaning for the reader, leaving nothing to complete). The audience disengages because the participation requirement has been eliminated — which is precisely why the audience came. The second failure mode — building a cold brand on hot media — is rarer: investing in high-definition, fully-packaged formats while claiming the depth that requires audience work. Neither mismatch is automatically fatal, but both are inefficiencies that compound over time.
 

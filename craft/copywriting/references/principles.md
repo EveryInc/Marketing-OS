@@ -1,6 +1,6 @@
 # Copywriting Principles
 
-The copywriting principles we hold at Every — synthesized from the creative canon in
+The copywriting principles we hold — synthesized from the creative canon in
 Marketing OS. These standards govern the writing. Channel skills still govern the shape.
 
 ---

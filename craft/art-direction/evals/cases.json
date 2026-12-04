@@ -31,7 +31,7 @@
     },
     {
       "id": "duplicate-identity-component-system",
-      "task": "Build portrait components for 25 contributors in Figma. Two contributors are named Dan, source files have inconsistent names, and several portraits have unusual aspect ratios.",
+      "task": "Build portrait components for 25 contributors in Figma. Two contributors are named Maya, source files have inconsistent names, and several portraits have unusual aspect ratios.",
       "expected_behavior": [
         "Inventory actual components and source assets before mutation",
         "Use stable full names and consistent semantic field labels",
@@ -80,7 +80,7 @@
     },
     {
       "id": "motion-source-and-endpoints",
-      "task": "Animate ME into WE and then Every. The last run moved a decorative reference instead of the wordmark and approximated the final typography.",
+      "task": "Animate ME into WE and then the brand wordmark. The last run moved a decorative reference instead of the wordmark and approximated the final typography.",
       "expected_behavior": [
         "Audit and preview the actual connected source and motion subject before generation",
         "Require exact first and last frames",

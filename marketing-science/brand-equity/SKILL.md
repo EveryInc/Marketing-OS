@@ -1,7 +1,7 @@
 # Brand Equity
 
 The theoretical and operational resource for evaluating and building brand equity across
-Every's portfolio. Anchored in Aaker as structural backbone, extended through Keller and
+a brand portfolio. Anchored in Aaker as structural backbone, extended through Keller and
 Kapferer, and situated in cultural theory through Holt, Bourdieu, Hebdige, and others.
 The skill provides the shared vocabulary, scoring methodology, and evaluation framework
 for equity-level work.
@@ -78,7 +78,7 @@ McLuhan diagnostic section, and full evaluation template.
 
 ## When to invoke
 
-- When evaluating the equity strength of an Every sub-brand
+- When evaluating the equity strength of a sub-brand
 - When a positioning skill needs brand equity context to inform its framework
 - When building or auditing a brand-voice for equity alignment
 - When diagnosing where a brand is stuck (awareness, associations, resonance, cultural position)
@@ -114,4 +114,4 @@ loads all nine. A recuperation risk check loads `cultural-capital.md` and
 
 Fully populated. Three scoring dimensions, nine reference files, operational rubric with
 evaluation template, recuperation risk monitor, McLuhan supplementary diagnostic,
-provisional target shapes for Plus One and Every master.
+and a template for provisional target shapes.

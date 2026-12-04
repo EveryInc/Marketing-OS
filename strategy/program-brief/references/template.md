@@ -2,7 +2,7 @@
 
 ## [Program name]
 
-**Ambition:** Every becomes [specific future state].
+**Ambition:** [Company] becomes [specific future state].
 
 **Why:** [One or two sentences connecting the idea to the company story, audience need,
 and current Marketing plan.]
@@ -11,21 +11,21 @@ and current Marketing plan.]
 
 **Support:** [Only the people or teams required.]
 
-**Primary audience:** [Builder, Operator, Seeker, or Executive.]
+**Primary audience:** [One audience segment, named as the brand's audience files name it.]
 
 **Secondary audience:** [Optional.]
 
 ### The idea
 
 [Describe the creative premise and the operating mechanism. Include the details that
-make the idea recognizably Every.]
+make the idea recognizably the brand's own.]
 
 ### Pilot
 
 - Scope:
 - Cadence or duration:
 - Distribution:
-- Subscriber or Consulting path:
+- Subscriber or services path:
 - Direct cost:
 - Fully loaded cost:
 

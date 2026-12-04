@@ -34,7 +34,7 @@ team availability, and evidence rather than treating coverage volume as the goal
 
 ### Tentpole press
 
-Reserve the full launch machine for news that can change how the market sees Every.
+Reserve the full launch machine for news that can change how the market sees the brand.
 Choose an exclusive only when one reporter's depth, timing, and audience outweigh the
 reach sacrificed elsewhere. Define the exclusive's scope, deadline, access, evidence,
 spokesperson, fallback, and wider-release sequence before offering it.
@@ -69,9 +69,8 @@ Brand is resolved dynamically based on what invokes this skill.
   messaging
 - Subject line and opening sentence determine whether the pitch gets read
 - Impressions describe potential exposure; they do not prove impact
-- Every does not pay media companies for coverage
-- Paid partnerships are acceptable when the partner pays Every, the commercial
-  relationship is clear, and Every retains editorial and creative control
+- Follow the brand's own policy on paid media and partnerships; many brands do not pay
+  media companies for coverage
 
 ## Quick checklist
 

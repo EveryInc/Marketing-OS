@@ -1,6 +1,6 @@
 # Archetype Framework
 
-The archetype model we use at Every — the taxonomy, the logic behind it, and how
+The archetype model this system uses — the taxonomy, the logic behind it, and how
 archetypes relate to one another.
 
 ---

@@ -65,7 +65,6 @@ explicit evaluation. For a formatted collaborative artifact, also read
 | Audit competitors, category codes, and visual white space | `references/competitive-semiotic-audit.md` |
 | Define the full visual system and surface tests | `references/visual-identity-system.md` |
 | Build components, templates, Figma systems, generative branches, or automated assets | `references/agent-readable-production.md` |
-| Study a worked correction from concept to system | `references/thesis-2027-case-study.md` |
 
 For a fundamentals lesson, load only the relevant foundation sections and the supplied
 artifact or brief; no brand discovery is needed. For layout production or repair, inherit

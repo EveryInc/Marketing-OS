@@ -1,7 +1,7 @@
 # Canon
 
-Every's reference encyclopedia of the thinkers, practitioners, and researchers whose work
-underpins the Marketing OS. Organized by domain. Douglas's philosophical groundings
+The reference encyclopedia of the thinkers, practitioners, and researchers whose work
+underpins the Marketing OS. Organized by domain. The eight philosophical lenses
 (semiotics, ways of seeing, design as art, style, memetics, positioning, behavioral
 economics, the spectacle) come first in all work; `groundings.md` turns them into
 questions and tests. Each entry provides a name, role, core
@@ -26,13 +26,13 @@ Co-authored The Long and the Short of It with Les Binet, using decades of IPA Da
 ### Byron Sharp
 **Role**: Professor of marketing science; director of the Ehrenberg-Bass Institute.
 **Contribution**:
-Author of How Brands Grow (2010). Argues brands grow mainly by increasing penetration (more buyers) rather than loyalty, and that growth depends on mental availability (being easy to recall in buying situations) and physical availability (being easy to buy). Distinctiveness matters more than differentiation for memory; see `semiotics-heuristics.md` for where Every departs from his generalizations.
+Author of How Brands Grow (2010). Argues brands grow mainly by increasing penetration (more buyers) rather than loyalty, and that growth depends on mental availability (being easy to recall in buying situations) and physical availability (being easy to buy). Distinctiveness matters more than differentiation for memory; see `semiotics-heuristics.md` for where Marketing OS departs from his generalizations.
 **When to invoke**: When applying mental/physical availability, when challenging loyalty-first strategies, when designing for reach and penetration over frequency.
 
 ### Andrew Ehrenberg
 **Role**: Statistician and marketing scientist; founder of the Ehrenberg-Bass tradition.
 **Contribution**:
-Founded the empirical tradition behind the Ehrenberg-Bass Institute. Showed that repeat-buying follows stable statistical patterns (the NBD-Dirichlet), and that brands in a category share customers roughly in line with their size (duplication of purchase). His work is why Every treats loyalty as a result of reach and memory, not a separate lever.
+Founded the empirical tradition behind the Ehrenberg-Bass Institute. Showed that repeat-buying follows stable statistical patterns (the NBD-Dirichlet), and that brands in a category share customers roughly in line with their size (duplication of purchase). His work is why Marketing OS treats loyalty as a result of reach and memory, not a separate lever.
 **When to invoke**: When grounding claims in repeat-purchase patterns, when arguing against segmentation orthodoxy, when applying the NBD-Dirichlet model.
 
 ### Jenni Romaniuk
@@ -59,7 +59,7 @@ Co-founder of DDB, whose Volkswagen and Avis work led the Creative Revolution of
 
 ### George Lois
 **Role**: Art director and adman (1931–2022); Esquire covers 1962–1972; "I Want My MTV" in the 1980s; author of Damn Good Advice and other books.
-**Contribution**: Made the big idea the whole job: find a product's unique virtue and sear it into people's minds with one image or line. His Esquire covers, such as Muhammad Ali posed as Saint Sebastian, turned a magazine cover into a cultural argument. With Glenn O'Brien, Douglas's closest creative-style reference.
+**Contribution**: Made the big idea the whole job: find a product's unique virtue and sear it into people's minds with one image or line. His Esquire covers, such as Muhammad Ali posed as Saint Sebastian, turned a magazine cover into a cultural argument.
 **When to invoke**: When a concept needs one image or line that does the whole job; when judging whether a piece has a big idea or only an execution.
 
 ### Dan Wieden
@@ -105,7 +105,7 @@ Founder of COLLINS, the brand design firm (Spotify, Dropbox, Instacart identity 
 ### David Aaker
 **Role**: Professor emeritus at Haas School of Business; father of modern brand management.
 **Contribution**:
-Author of Managing Brand Equity (1991) and Building Strong Brands (1996). Defined brand equity as awareness, associations, perceived quality, loyalty, and proprietary assets, and the brand identity system of core and extended identity seen as product, organization, person, and symbol. Every's Brand Book uses his structure.
+Author of Managing Brand Equity (1991) and Building Strong Brands (1996). Defined brand equity as awareness, associations, perceived quality, loyalty, and proprietary assets, and the brand identity system of core and extended identity seen as product, organization, person, and symbol. A brand book can use his structure.
 **When to invoke**: When building a brand identity system, when evaluating brand equity dimensions, when structuring a brand architecture or portfolio strategy.
 
 ### Kevin Lane Keller
@@ -123,7 +123,7 @@ Created the brand identity prism: physique, personality, culture, relationship, 
 
 ### Douglas Holt
 **Role**: Brand strategist and former Harvard Business School and Oxford professor; author of How Brands Become Icons (2004) and, with Douglas Cameron, Cultural Strategy (2010).
-**Contribution**: Argues that icons are made by cultural branding: a brand earns iconic status by performing a myth that resolves a tension its audience lives with. Equity is a cultural achievement, not only a stock of associations. Grounds Every's Cultural Position dimension; see `marketing-science/brand-equity/references/holt.md`.
+**Contribution**: Argues that icons are made by cultural branding: a brand earns iconic status by performing a myth that resolves a tension its audience lives with. Equity is a cultural achievement, not only a stock of associations. Grounds the Cultural Position dimension of brand equity; see `marketing-science/brand-equity/references/holt.md`.
 **When to invoke**: When the brand needs a cultural tension to resolve; when a campaign should carry a myth rather than a claim.
 ### Wally Olins
 **Role**: Co-founder of Wolff Olins; pioneer of corporate identity and nation branding.
@@ -144,13 +144,13 @@ Author of The Brand Gap (2003) and Zag (2006). Defines a brand as a person's gut
 ### Rory Sutherland
 **Role**: Vice chairman of Ogilvy UK; practitioner of behavioral economics in marketing.
 **Contribution**:
-Vice chairman of Ogilvy UK and author of Alchemy (2019). Argues that psychological value can matter as much as material value, and that the logical answer is often not the most effective one. His rules, as his publisher lists them, include "the opposite of a good idea can be another good idea," "don't design for average," "it doesn't pay to be logical when everybody else is being logical," "a flower is simply a weed with an advertising budget," "test counterintuitive things, because nobody else will," and "dare to be trivial." See `method.md` for how Every uses them.
+Vice chairman of Ogilvy UK and author of Alchemy (2019). Argues that psychological value can matter as much as material value, and that the logical answer is often not the most effective one. His rules, as his publisher lists them, include "the opposite of a good idea can be another good idea," "don't design for average," "it doesn't pay to be logical when everybody else is being logical," "a flower is simply a weed with an advertising budget," "test counterintuitive things, because nobody else will," and "dare to be trivial." See `method.md` for how Marketing OS uses them.
 **When to invoke**: When reframing a problem through behavioral lenses, when psychological value can substitute for material value, when the work needs a counterintuitive insight.
 
 ### Daniel Kahneman
 **Role**: Nobel laureate in economics; co-discoverer of cognitive biases and dual-process theory.
 **Contribution**:
-Nobel laureate and author of Thinking, Fast and Slow (2011). With Amos Tversky, showed that people rely on fast intuitive judgments (System 1) prone to predictable biases, and developed prospect theory (losses loom larger than gains). The basis for framing and availability in Every's work.
+Nobel laureate and author of Thinking, Fast and Slow (2011). With Amos Tversky, showed that people rely on fast intuitive judgments (System 1) prone to predictable biases, and developed prospect theory (losses loom larger than gains). The basis for framing and availability in Marketing OS.
 **When to invoke**: When System 1 processing is the strategic lever, when framing effects matter, when the work needs to account for how people actually decide, not how they say they decide.
 
 ### Dan Ariely
@@ -162,7 +162,7 @@ Author of Predictably Irrational (2008). Studied anchoring, the zero-price effec
 ### Robert Cialdini
 **Role**: Regents' professor of psychology; codifier of the principles of persuasion.
 **Contribution**:
-Author of Influence (1984). Codified reciprocity, commitment and consistency, social proof, authority, liking, and scarcity, later adding unity. Every uses them only within the ethics line in `method.md`.
+Author of Influence (1984). Codified reciprocity, commitment and consistency, social proof, authority, liking, and scarcity, later adding unity. Use them only within the ethics line in `method.md`.
 **When to invoke**: When the work involves persuasion mechanics (social proof, scarcity, reciprocity, etc.), when writing CTAs or conversion copy, when designing influence architecture.
 
 ### Richard Thaler
@@ -195,8 +195,8 @@ Co-originated positioning with Al Ries, first in Advertising Age (1972). Develop
 
 ### April Dunford
 **Role**: Positioning consultant for technology companies; author of Obviously Awesome (2019) and Sales Pitch (2023).
-**Contribution**: Positioning defines how a product is the best in the world at delivering some value that a well-defined set of customers cares about. She works through five components in order: competitive alternatives (what the customer would do instead), differentiated capabilities, the value those capabilities deliver, the target customers who care most, and finally the market category that makes the value obvious. The most practical positioning method for software, and the closest to what Every sells.
-**When to invoke**: When positioning or repositioning a product (Every Agent, the Skills Library); when a launch can't explain why it beats the alternative.
+**Contribution**: Positioning defines how a product is the best in the world at delivering some value that a well-defined set of customers cares about. She works through five components in order: competitive alternatives (what the customer would do instead), differentiated capabilities, the value those capabilities deliver, the target customers who care most, and finally the market category that makes the value obvious. The most practical positioning method for software.
+**When to invoke**: When positioning or repositioning a product; when a launch can't explain why it beats the alternative.
 
 ### Richard Rumelt
 **Role**: Professor of strategy at UCLA Anderson; diagnostician of good vs. bad strategy.
@@ -217,7 +217,7 @@ Co-author of Playing to Win (2013) with A.G. Lafley. Frames strategy as an integ
 ### Edward Bernays
 **Role**: Pioneer of public relations; nephew of Freud; architect of consent engineering.
 **Contribution**:
-Author of Crystallizing Public Opinion (1923) and Propaganda (1928). Applied psychology to shape public opinion and founded modern public relations. A cautionary lineage: Every studies him for how narrative framing works, not as a model of practice.
+Author of Crystallizing Public Opinion (1923) and Propaganda (1928). Applied psychology to shape public opinion and founded modern public relations. A cautionary lineage: study him for how narrative framing works, not as a model of practice.
 **When to invoke**: When understanding the roots of PR and narrative framing, when the task involves shaping public perception at scale, when historical context on propaganda-to-marketing lineage matters.
 
 ### Claude Hopkins
@@ -265,7 +265,7 @@ Co-founder of Young & Rubicam. Insisted that advertising must resist the usual (
 
 ### Dick Hebdige
 **Role**: Cultural theorist; author of Subculture: The Meaning of Style (1979).
-**Contribution**: Read punk, mod, and other subcultures as signifying practices that build meaning through bricolage and refusal. Showed how the mainstream absorbs subcultural style by turning signs into products or explaining them away. The source of Every's recuperation risk monitor.
+**Contribution**: Read punk, mod, and other subcultures as signifying practices that build meaning through bricolage and refusal. Showed how the mainstream absorbs subcultural style by turning signs into products or explaining them away. The source of the recuperation risk monitor.
 **When to invoke**: When adopting any sign with edge; when building an in-group style; when judging whether a style is ours or borrowed.
 
 ### Pierre Bourdieu
@@ -275,13 +275,13 @@ Co-founder of Young & Rubicam. Insisted that advertising must resist the usual (
 
 ### Susan Sontag
 **Role**: Essayist and critic; author of "Notes on 'Camp'" (1964) and Against Interpretation (1966).
-**Contribution**: Described camp as a sensibility of artifice, exaggeration, and love of style over content. Showed that a knowing relationship with form can itself be the appeal. Gives Every language for deliberate excess and wit in form.
+**Contribution**: Described camp as a sensibility of artifice, exaggeration, and love of style over content. Showed that a knowing relationship with form can itself be the appeal. Gives language for deliberate excess and wit in form.
 **When to invoke**: When the work plays with artifice, irony, or excess; when testing whether humor in form is knowing or accidental.
 
 ### Glenn O'Brien
 **Role**: Writer, editor, and creative director; Interview editor, GQ's Style Guy, author of Like Art: Glenn O'Brien on Advertising (Karma, 2017; collects his Artforum advertising column, 1985–1990), How to Be a Man (2011), and other books.
 **Contribution**: Argued that advertising and art have converged until, ideally, the only difference is the logo, and that Pop Art's license to steal ran both ways. Valued ads that transcend their category and use commerce as a vehicle for art; came into advertising writing a Barneys New York spot. Wrote about cool and hipness as a discipline and moved across art, fashion, music, TV (TV Party), and advertising, a model for a creative director who works between culture and commerce. Excerpt read: The Paris Review, Feb. 27, 2017 (theparisreview.org/blog/2017/02/27/like-art/).
-**When to invoke**: When work must hold up as an object without its offer; when writing about style; when bridging art and commercial work. Every rejects his "no ethics in advertising" line (see `groundings.md`).
+**When to invoke**: When work must hold up as an object without its offer; when writing about style; when bridging art and commercial work. Marketing OS rejects his "no ethics in advertising" line (see `groundings.md`).
 
 ### Marshall McLuhan
 **Role**: Media theorist; author of Understanding Media (1964).
@@ -295,7 +295,7 @@ Co-founder of Young & Rubicam. Insisted that advertising must resist the usual (
 
 ### John Berger
 **Role**: Art critic, novelist, and painter; author of Ways of Seeing (1972 book and BBC series).
-**Contribution**: Showed that seeing comes before words and that ways of seeing are learned. Reproduction detaches images from their settings so meaning depends on context; publicity sells an envied future self; images encode who looks and who is looked at. Grounds Every's art direction in how images actually work on viewers.
+**Contribution**: Showed that seeing comes before words and that ways of seeing are learned. Reproduction detaches images from their settings so meaning depends on context; publicity sells an envied future self; images encode who looks and who is looked at. Grounds art direction in how images actually work on viewers.
 **When to invoke**: In any art direction, campaign image, or social visual; when cropping, reposting, or placing an image in a new context.
 
 ---
@@ -304,7 +304,7 @@ Co-founder of Young & Rubicam. Insisted that advertising must resist the usual (
 
 ### Richard Dawkins
 **Role**: Evolutionary biologist; author of The Selfish Gene (1976).
-**Contribution**: Coined "meme" for a unit of cultural transmission that spreads by imitation. Argued replicators succeed through fidelity, fecundity, and longevity. Gives Every a vocabulary for why some ideas copy themselves and others die.
+**Contribution**: Coined "meme" for a unit of cultural transmission that spreads by imitation. Argued replicators succeed through fidelity, fecundity, and longevity. Gives a vocabulary for why some ideas copy themselves and others die.
 **When to invoke**: When designing formats meant to be copied; when explaining why an idea spread.
 
 ### Susan Blackmore
@@ -315,7 +315,7 @@ Co-founder of Young & Rubicam. Insisted that advertising must resist the usual (
 ### Limor Shifman
 **Role**: Communication scholar; author of "Memes in a Digital World" (2013) and Memes in Digital Culture (2014).
 **Contribution**: Defined an internet meme as a group of items sharing content, form, or stance, created with awareness of each other and spread by many users. Distinguished memes, which invite people to make their own version, from single viral items. The most useful definition for social work.
-**When to invoke**: When designing participatory social formats and series; when deciding what content, form, or stance Every should own.
+**When to invoke**: When designing participatory social formats and series; when deciding what content, form, or stance the brand should own.
 
 ### Jonah Berger
 **Role**: Marketing professor at Wharton; author of Contagious (2013) and Invisible Influence (2016).
@@ -328,8 +328,8 @@ Co-founder of Young & Rubicam. Insisted that advertising must resist the usual (
 **When to invoke**: When choosing who appears in the work; when building aspiration through people rather than product.
 
 ### Mike Taylor
-**Role**: Every writer; author of Marketing Memetics (2023); co-founder of the agency Ladder.
-**Contribution**: Turns memetics into a working method: map a category's memes, copy where the audience expects familiarity and differ where the brand must stand out, and build each idea with bait, hook, reward, and payload. Prioritizes tests by concept, theme, and variant. In-house reference.
+**Role**: Author of Marketing Memetics (2023); co-founder of the agency Ladder.
+**Contribution**: Turns memetics into a working method: map a category's memes, copy where the audience expects familiarity and differ where the brand must stand out, and build each idea with bait, hook, reward, and payload. Prioritizes tests by concept, theme, and variant.
 **When to invoke**: When mapping a category's formats; when deciding what to copy and where to differ; when planning creative tests.
 
 ### Seth Godin
@@ -343,17 +343,17 @@ Co-founder of Young & Rubicam. Insisted that advertising must resist the usual (
 
 ### Bruno Munari
 **Role**: Artist and designer; author of Design as Art (1966) and Da cosa nasce cosa (1981).
-**Contribution**: Argued the designer is an artist who comes down off the pedestal to work inside everyday life, with no split between beautiful things to look at and ugly things to use. *Da cosa nasce cosa* (1981) set out his method: define the problem, break it into elements, collect and analyze data, then creativity, materials and technologies, experimentation, models, and verification. His useless machines, unreadable books, and children's books show rigor and play together; he is the spine of Every's art direction (`craft/art-direction/references/design-lineage.md`).
+**Contribution**: Argued the designer is an artist who comes down off the pedestal to work inside everyday life, with no split between beautiful things to look at and ugly things to use. *Da cosa nasce cosa* (1981) set out his method: define the problem, break it into elements, collect and analyze data, then creativity, materials and technologies, experimentation, models, and verification. His useless machines, unreadable books, and children's books show rigor and play together; he is the spine of Marketing OS art direction (`craft/art-direction/references/design-lineage.md`).
 **When to invoke**: In all art direction; as the order of operations for new identity or campaign visual work; when a design feels decorative rather than useful.
 
 ### Dieter Rams
 **Role**: Industrial designer at Braun (1955–1995) and Vitsoe.
-**Contribution**: Ten principles: good design is innovative, useful, aesthetic, understandable, unobtrusive, honest, long-lasting, thorough down to the last detail, environmentally friendly, and as little design as possible. "Less, but better." Every applies the principles, not the Braun look.
+**Contribution**: Ten principles: good design is innovative, useful, aesthetic, understandable, unobtrusive, honest, long-lasting, thorough down to the last detail, environmentally friendly, and as little design as possible. "Less, but better." Apply the principles, not the Braun look.
 **When to invoke**: In design review; when cutting elements; when checking honesty and usefulness of form.
 
 ### Paul Rand
 **Role**: Graphic designer; IBM identity and other corporate marks; author of Thoughts on Design (1947) and "Logos, Flags, and Escutcheons" (AIGA, 1991).
-**Contribution**: Held that a logo identifies rather than sells or describes, and that it gets its meaning from the quality of the thing it stands for. Described design as unifying, simplifying, and removing what is superfluous. Sets Every's rules for marks.
+**Contribution**: Held that a logo identifies rather than sells or describes, and that it gets its meaning from the quality of the thing it stands for. Described design as unifying, simplifying, and removing what is superfluous. Sets the rules for marks.
 **When to invoke**: When making or revising a mark, lockup, stamp, or icon system.
 
 ### Saul Bass
@@ -373,5 +373,5 @@ Co-founder of Young & Rubicam. Insisted that advertising must resist the usual (
 
 ### The Swiss school (International Typographic Style)
 **Role**: Ernst Keller (teaching from 1918), Armin Hofmann and Emil Ruder (Basel School of Design, from 1947), Josef Müller-Brockmann (grids; co-editor of Neue Grafik), Max Bill.
-**Contribution**: Built design on cleanliness, readability, objectivity, the mathematical grid, asymmetric layout, sans serif type (Akzidenz-Grotesk, Univers, Helvetica), and photography over illustration. Made the grid the standard way to structure information. Every's Founders Grotesk and Mono sit in this lineage.
-**When to invoke**: For information-heavy and system surfaces (Skills Library, docs, pricing, data, schedules, components), not for moments that need warmth or a hand.
+**Contribution**: Built design on cleanliness, readability, objectivity, the mathematical grid, asymmetric layout, sans serif type (Akzidenz-Grotesk, Univers, Helvetica), and photography over illustration. Made the grid the standard way to structure information.
+**When to invoke**: For information-heavy and system surfaces (skill libraries, docs, pricing, data, schedules, components), not for moments that need warmth or a hand.

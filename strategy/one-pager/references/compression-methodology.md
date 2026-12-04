@@ -10,7 +10,7 @@ Create an internal preservation list before editing:
 - Distinctive creative premise.
 - Target audience and desired movement.
 - Operating mechanism.
-- Subscriber, Consulting, fame, or authority path.
+- Subscriber, services, fame, or authority path.
 - Essential evidence or intellectual tension.
 - Owner, dependencies, cost, and decision gate.
 

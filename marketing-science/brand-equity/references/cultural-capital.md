@@ -52,7 +52,7 @@ always relational: things are high-quality or low-quality relative to a social f
 which positions of authority and distinction have been established.
 
 The practical implication for brand strategy: the value of a badge brand is always
-relational. Every's products do not carry cultural capital in the abstract —
+relational. A brand's products do not carry cultural capital in the abstract —
 they carry it *in relation to* a specific social field. The question "what cultural
 capital does this brand confer?" only makes sense with a reference field specified.
 
@@ -70,10 +70,7 @@ feel *right* to that audience without argument or explanation. A brand that misr
 habitus of its audience will feel off — too formal, too casual, too earnest, too ironic —
 in ways that are difficult for the audience to articulate but that they feel immediately.
 Voice, tone, visual language, and editorial selection all either align with or violate
-the habitus. Every's editorial sensibility — rigorous, curious, skeptical of hype,
-engaged with ideas rather than trends — is calibrated to the habitus of a specific
-audience: people who have high cultural and intellectual capital and for whom a certain
-kind of seriousness is a signal of quality.
+the habitus.
 
 ---
 
@@ -99,13 +96,6 @@ invent its cultural material from scratch — it recombines existing cultural el
 (intellectual traditions, aesthetic modes, social references) in configurations that
 produce a distinctive identity. The specificity of the combination, and the coherence of
 the recoding, is what makes the brand's cultural position legible and defensible.
-
-For Every: the bricolage includes drawing on intellectual magazine culture (The New
-Yorker, n+1), design culture (Teenage Engineering, IDEO), and software culture (the
-frontier of AI application), and recoding all three through the specific frame of
-AI-as-culturally-consequential. None of these elements is owned by Every; the
-combination, and the point of view the combination expresses, is the brand's cultural
-position.
 
 ### Recuperation
 
@@ -222,10 +212,7 @@ no cultural content cannot do identity work for its user.
 
 The implication is that badge brands must function visibly. A product that is used
 entirely in private — even one that users love — cannot operate as a prop and therefore
-cannot build the social dimension of its cultural position. Every's editorial output
-(essays, discussions, the newsletter itself) is structurally visible — sharing and
-referencing it is the natural behavior of its users. This visibility is not incidental;
-it is the mechanism by which the brand does its cultural work.
+cannot build the social dimension of its cultural position.
 
 The Goffman frame also clarifies what makes a badge brand feel authentic versus affected.
 A prop that is *appropriate* to the user's self-presentation — that fits the rest of

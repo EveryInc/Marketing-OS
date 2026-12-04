@@ -2,7 +2,7 @@
 
 A rigorous editing skill for marketing copy, adapted from a publishing-editor methodology
 and retuned for brand and campaign work. Where copywriting generates, editing refines —
-running existing drafts through structured filters to ensure they meet Every's standards
+running existing drafts through structured filters to ensure they meet the brand's standards
 for clarity, voice, effectiveness, and craft.
 
 This skill is opinionated: it doesn't just fix grammar. It evaluates whether the copy
@@ -34,8 +34,8 @@ copy does what it was written to do (convert, persuade, inform, engage) rather t
 just sounding good.
 
 ### references/compound-from-edits.md
-How to learn from Douglas's edits: compare versions, classify the delta, preserve his
-version as canonical, and update the relevant durable rule without overwriting the work.
+How to learn from the operator's edits: compare versions, classify the delta, preserve the
+operator's version as canonical, and update the relevant durable rule without overwriting the work.
 
 ## When to invoke
 
@@ -44,7 +44,7 @@ version as canonical, and update the relevant durable rule without overwriting t
 - When a piece needs a final pass before publication
 - When evaluating whether existing copy meets brand and effectiveness standards
 - When stripping AI tells from generated or co-written copy
-- When Douglas returns an edited draft and asks to compound or remember the changes
+- When the operator returns an edited draft and asks to compound or remember the changes
 
 ## Reference routing
 
@@ -65,6 +65,6 @@ version as canonical, and update the relevant durable rule without overwriting t
 
 - Did the edit preserve the argument and creative premise?
 - Did it remove repetition rather than unique information?
-- Is the language active, specific, and recognizably Every?
+- Is the language active, specific, and recognizably the brand's?
 - Does the piece still do its intended job?
-- If Douglas edited it, did the system learn from the delta?
+- If the operator edited it, did the system learn from the delta?

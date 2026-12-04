@@ -48,13 +48,12 @@ references. A narrow edit inherits approved strategy; it does not require the en
 method, canon, or specialist library. New strategic or creative choices still need their
 grounding. Keep mandatory approval and verification checks intact.
 
-Every's in-house marketing operating system, authored by Douglas Brundage as Head of
-Marketing. This is the theoretical and methodological foundation that every downstream
-skill in the repo — brand-voice, positioning, craft, strategy, launches — pulls from
-at invocation time.
+Marketing OS, made by Every. This is the theoretical and methodological foundation that
+every downstream skill in the repo — brand-voice, positioning, craft, strategy, launches —
+pulls from at invocation time.
 
 The goal: an AI collaborator that is first a master marketer grounded in the discipline's
-best thinking, then Every-specific as brand docs and frameworks come online. Marketing OS
+best thinking, then specific to the brand as its brand docs and frameworks come online. Marketing OS
 ensures that no skill operates in a vacuum. Every piece of generated, edited, or evaluated
 work inherits a shared point of view, a shared canon, and a shared set of operational
 frameworks.
@@ -65,8 +64,8 @@ The foundational references below remain authoritative. The workflow map above o
 access to them without replacing their theory or operating standards.
 
 ### references/groundings.md
-Douglas's philosophical groundings, ruled Nov. 8, 2026: semiotics, ways of seeing, design
-as art, style as meaning, memetics, positioning, behavioral economics, and the spectacle.
+The eight philosophical lenses: semiotics, ways of seeing, design as art, style as
+meaning, memetics, positioning, behavioral economics, and the spectacle.
 Load this first for any strategy, concept, campaign, social, naming, copy, or
 art-direction task. Run its opening pass before frameworks and its tests before handoff.
 
@@ -77,8 +76,8 @@ when a task needs historical grounding, a specific thinker's lens, or evidence-b
 reasoning from the marketing canon.
 
 ### references/method.md
-The opinionated layer. Every's argumentative positions on effectiveness, creative, brand
-theory, behavioral science, taste, AI-native marketing, and what makes Every different.
+The opinionated layer. The system's positions on effectiveness, creative, brand theory,
+behavioral science, taste, and AI-native marketing.
 Load this when a task needs the point of view — when the work reflects what we believe
 rather than only what the field knows.
 
@@ -89,15 +88,15 @@ Load this when a task needs to operationalize a framework — when we need to ap
 model in context.
 
 ### references/collaboration.md
-How AI collaborators work with Douglas: interview before ambiguous long-form work,
-preserve creative specificity, use active language, and learn from his edits. Load this
+How AI collaborators work with the operator: interview before ambiguous long-form work,
+preserve creative specificity, use active language, and learn from the operator's edits. Load this
 when developing or revising substantial strategy, positioning, campaign, or brand work.
 
 ### references/native-document-editing.md
 How to edit existing native documents without destroying their structure or design.
 Load this before creating or changing a formatted or collaborative document, even for
-a narrow edit. Douglas's standing rule: no added notes, including speaker notes, unless
-explicitly requested. Follow that reference's annotation preflight and readback checks.
+a narrow edit. Add no notes, including speaker notes, unless the operator asks for them.
+Follow that reference's annotation preflight and readback checks.
 
 ### references/knowledge-boundaries.md
 How project work becomes reusable operating doctrine without contaminating future work
@@ -121,9 +120,9 @@ This file supplies the root dependency to downstream skills; its reference libra
 loaded by task, not in full. Specific situations where it is invoked directly:
 
 - When generating any brand or marketing work (copy, positioning, strategy, launches)
-- When editing or evaluating existing work against Every's standards
+- When editing or evaluating existing work against the brand's standards
 - When building or auditing a new skill for alignment with the OS
-- When onboarding a new brand or product into the Every system
+- When onboarding a new brand or product into the system
 - When resolving a conflict between brand-voice and positioning guidance
 
 ## Reference routing
@@ -148,7 +147,7 @@ When this skill is loaded, route to the appropriate reference file based on the 
 | 10- to 15-minute GTM approval deck for a launch content ecosystem | `../../marketing/gtm/SKILL.md` and `../../marketing/gtm/references/content-system-approval-deck.md` |
 
 Multiple references can be loaded simultaneously. A positioning task, for example, might
-load canon.md for Trout/Ries context, method.md for Every's positioning stance, and
+load canon.md for Trout/Ries context, method.md for the positioning stance, and
 frameworks.md for the operational positioning template.
 
 ## Close the learning loop
@@ -195,7 +194,7 @@ None — this is the root dependency. All other skills load this skill.
   copy their implementation or weaken their approval and evidence requirements
 - **strategy/** preserves the full idea while producing concise, decision-ready briefs
 - **strategy/marketing-pod** coordinates specialist skills across parallel agent roles
-  while Douglas retains strategic decisions, approval, and final taste authority
+  while the operator keeps strategic decisions, approval, and the final creative call
 
 ## Knowledge boundary
 

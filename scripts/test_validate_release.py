@@ -1,7 +1,7 @@
 import tempfile
 import unittest
 from pathlib import Path
-from validate_release import validate, candidates, ROOT
+from validate_release import validate, candidates, ROOT, private_term_hits, load_terms, PUBLIC_NAMES
 
 
 class ReleaseValidationTests(unittest.TestCase):
@@ -65,6 +65,34 @@ class ReleaseValidationTests(unittest.TestCase):
         self.write('craft/example/references/two.md', '# Second reference')
         self.assertEqual(self.errors(), [])
 
+
+    def test_listed_private_name_fails(self):
+        self.write('craft/example/SKILL.md', '# Example\nAsk Pat Example before sending.\n')
+        hits = private_term_hits(self.root, self.files, ['Pat Example'])
+        self.assertEqual(hits, ['craft/example/SKILL.md:2: private term "Pat Example"'])
+
+    def test_published_person_with_shared_name_passes(self):
+        self.write('references/canon.md', 'Pat Holt on cultural branding.\n')
+        self.assertEqual(private_term_hits(self.root, self.files, ['Pat'], ['Pat Holt']), [])
+        self.write('references/other.md', 'Pat approves the brief.\n')
+        self.assertEqual(len(private_term_hits(self.root, self.files, ['Pat'], ['Pat Holt'])), 1)
+
+    def test_channel_terms_match_with_their_hash(self):
+        self.write('notes.md', 'Post it in #growth today.\n')
+        self.assertEqual(len(private_term_hits(self.root, self.files, ['#growth'])), 1)
+
+    def test_repo_has_no_name_from_private_list(self):
+        """Runs only where the operator's private list is set (MARKETING_OS_PRIVATE_TERMS)."""
+        import os
+        terms_path = os.environ.get('MARKETING_OS_PRIVATE_TERMS')
+        if not terms_path:
+            self.skipTest('MARKETING_OS_PRIVATE_TERMS is not set')
+        # Worked examples and test fixtures still name people until the owner decides
+        # whether they ship. Every other release file must be clean.
+        held = ('docs/cases/', 'docs/plans/', '/evals/fixtures/', '/evals/runs/')
+        paths = [p for p in candidates(ROOT) if not any(h in '/' + p.as_posix() for h in held)]
+        hits = private_term_hits(ROOT, paths, load_terms(terms_path), load_terms(PUBLIC_NAMES))
+        self.assertEqual(hits, [], '\n'.join(hits[:20]))
 
     def test_repo_claude_settings_never_released(self):
         self.assertNotIn(Path('.claude/settings.json'), candidates(ROOT))

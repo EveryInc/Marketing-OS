@@ -1,12 +1,12 @@
-# The Every Launch Process — Canonical Reference
+# The Flagship Launch Process — Canonical Reference
 
-**Version 1.5 · July 24, 2026 · Ruled by Douglas (Head of Marketing / ECD)**
+**Version 1.6 · December 4, 2026 · Owned by the head of marketing**
 
-This file is the single source of truth for Every's flagship launch process. Every skill
+This file is the single source of truth for the flagship launch process. Every skill
 in `launches/` that generates calendars, burn-downs, briefs, scaffolds, or gates derives
-from this file and only this file. The rendered Commons page and the Notion process doc
-are views of this canon; when they disagree with this file, this file wins and they get
-updated, not the other way around.
+from this file and only this file. A shared process page or a team wiki copy is only a
+view of this canon. When a copy disagrees with this file, this file wins and the copy
+gets updated.
 
 **v1.1 supersedes** the v1.0 reference embedded in the original launch-calendar skill.
 Material corrections are listed in the changelog at the bottom. Do not generate from v1.0.
@@ -17,7 +17,12 @@ This process covers **flagship (XL) and large (L) launches** — a new or majorl
 repositioned product needing new (or refreshed) branding and a new website. Smaller
 tiers are separate skills in this directory (`feature-launch`, `improvement-launch`)
 and do not use this spine. If asked to compress this process for a smaller launch,
-don't improvise: route to the right tier or ask Douglas.
+don't improvise: route to the right tier or ask the head of marketing.
+
+The roles named below are the head of marketing (who runs this process), the project
+owner, the product lead (GM), the CEO, the head of growth, the email reviewer, and the
+design lead. Fill each role from the current roster. The operator profile (see
+`foundation/marketing-os/references/operator-context.md`) names who holds each role.
 
 An **L launch** may enter the spine mid-flight with the brand refreshed rather than
 built or copy partially approved. The spine still applies; completed phases are marked
@@ -26,23 +31,24 @@ from launch day starting at the first incomplete phase.
 
 ## The rules
 
-1. **Gates for approval.** Douglas is a required yes at every gate (ruled Jul 4 2026).
-   **Brandon owns all studio projects, with the GM of that product as co-ruler** — the
+1. **Gates for approval.** The head of marketing is a required yes at every gate.
+   **The project owner owns the launch, with the GM of that product as co-ruler** — the
    two of them approve together at every gate, alongside the named product stakeholders.
-   **Dan approves at three gates: the foundation brief, the final website design, and
-   Launch Week.** Austin approves at the foundation brief and the final website design.
-   Dan and Austin checks are unchanged for L/XL; for S or M launches they may be
-   lightened — route those tiers to their own skills.
+   **The CEO approves at three gates: the foundation brief, the final website design, and
+   Launch Week.** The head of growth approves at the foundation brief and the final
+   website design. The CEO and head of growth checks are unchanged for L/XL; for S or M
+   launches they may be lightened — route those tiers to their own skills.
 2. **GTM runs in a separate workstream with check-ins.** Marketing and Growth stay read
    in and aligned. Two formal convergence points: kickoff (positioning/customer) and
    pre-build (site approach, launch video assets/brief). Never a marketing approval of
    the GTM plan.
 3. **A gate not met means the next phase does not start.** A red light at the brand book
    presentation buys one more round, then re-present.
-4. **The Notion Calendar and burn-down list exist from Week 1,** approved with the GMs,
-   Brandon, and Austin — never stood up in Launch Week.
+4. **The team's calendar entry and burn-down list exist from Week 1,** approved with
+   the GMs, the project owner, and the head of growth — never stood up in Launch Week.
 5. **Naming adds a week.** At least one week to finalize, realistically two; positioning
-   and customer work run in parallel. Douglas solo; GM/Brandon and Dan approve. Any live
+   and customer work run in parallel. The head of marketing leads naming alone; the GM,
+   the project owner, and the CEO approve. Any live
    AI product on a candidate name disqualifies it; every availability claim requires a
    live search cited inline; "unverified" is not a status.
 6. **GTM strategy precedes the channel plan.** The GTM plan must choose the primary
@@ -55,13 +61,13 @@ from launch day starting at the first incomplete phase.
 
 | Weeks | Phase | Gate at the end |
 |---|---|---|
-| (N1–N2) | Naming, only if needed | Name approved: GM/Brandon, Dan |
-| 1 | Foundation | Brief approved: Douglas, Brandon, stakeholders, **Dan**, Austin |
-| 2–4 | Brand build, three parallel tracks | Red / green: Douglas, Brandon, stakeholders |
-| 5 | Codex/Claude bridge → brainstorm → wireframes → motion | Wireframes signed (stakeholders + Douglas); Austin sign-off #2; pricing targeted here |
+| (N1–N2) | Naming, only if needed | Name approved: GM, project owner, CEO |
+| 1 | Foundation | Brief approved: head of marketing, project owner, stakeholders, **CEO**, head of growth |
+| 2–4 | Brand build, three parallel tracks | Red / green: head of marketing, project owner, stakeholders |
+| 5 | Codex/Claude bridge → brainstorm → wireframes → motion | Wireframes signed (stakeholders and head of marketing); head of growth sign-off #2; pricing targeted here |
 | 5–6 | Full site design | Ships to builder within two weeks of green light |
 | 6–7 | Build + QA; GTM plan locks one week before launch | Site staged |
-| 8 | Launch Week, all hands, daily standups | Final design approved: Douglas, Brandon, stakeholders, **Dan**, Austin; pricing hard-locked Monday |
+| 8 | Launch Week, all hands, daily standups | Final design approved: head of marketing, project owner, stakeholders, **CEO**, head of growth; pricing hard-locked Monday |
 | Post | Retro + sustain | — |
 
 ### Work-back math
@@ -79,15 +85,14 @@ spine allows, lead with that.
 If launch day falls on a **Monday or Tuesday**, the pricing hard lock and the
 daily-standup runway collapse into launch day. Default handling: shift the all-hands
 window to the **five business days ending on launch day**, with the pricing hard lock at
-its start (the Monday of the prior week). **Ruled by Douglas, Jul 4 2026** — apply
-without a pending flag.
+its start (the Monday of the prior week). Apply it without a pending flag.
 
 ## Phase checklists (the burn-down source)
 
 Every item becomes a burn-down task with an owner, a deadline from the work-back, and a
 note in the standard format (below).
 
-### Week 1 — Foundation (owner: Douglas unless noted)
+### Week 1 — Foundation (owner: head of marketing unless noted)
 
 - Confirm launch date and feature freeze with the product owner — the whole clock hangs on this. A soft date makes every artifact DRAFT.
 - Subscriber lens: can all our subscribers use it? A "no" requires a strategy decision,
@@ -99,39 +104,39 @@ note in the standard format (below).
 - Positioning and story: what we made, why we made it, who it's for
 - Deep competitive audit — messaging, positioning, colors, and pricing
   (`marketing-science/research`)
-- Name the pricing/offer owner — Brandon and the GM lock pricing, targeted for wireframe approval
+- Name the pricing/offer owner — the project owner and the GM lock pricing, targeted for wireframe approval
 - Naming phase if needed, per Rule 5
-- Assemble the brief → approval: Douglas, Brandon, stakeholders, Dan, Austin
-- Stand up the Notion Calendar entry and sectioned burn-down (`notion-launch-scaffold` skill); approve with the GMs, Brandon, and Austin
-- Place Dan's three calendar holds now (brief, final web design, Launch Week) — Dan is best in person when possible
-- Hand the approved brief to Austin — the GTM framework begins with
+- Assemble the brief for approval: head of marketing, project owner, stakeholders, CEO, head of growth
+- Stand up the team's calendar entry and sectioned burn-down (`notion-launch-scaffold` skill); approve with the GMs, the project owner, and the head of growth
+- Place the CEO's three calendar holds now (brief, final web design, Launch Week) — in person is best when possible
+- Hand the approved brief to the head of growth — the GTM framework begins with
   `marketing/gtm`, not a channel calendar
 
 ### Weeks 2–4 — Brand build (three parallel tracks)
 
-- Douglas + design lead write the Figma moodboard brief; hand off to the designer
+- The head of marketing and the design lead write the Figma moodboard brief; hand off to the designer
 - Designer builds the brand book: wordmark, brandmark, type hierarchy, colors, treatments, photography direction, illustration, logos, applications, systems
 - Marketing builds the full brand doc: fleshed strategy and positioning, messaging, sample web copy R1, tone of voice, influencer/culture if relevant
-- Austin builds the GTM framework and brief with `marketing/gtm` — the one-page
+- The head of growth builds the GTM framework and brief with `marketing/gtm` — the one-page
   strategy first, then the execution appendix (solo track)
-- Cadence: weekly team standup; Douglas's design standups; weekly stakeholder approval
+- Cadence: weekly team standup; the head of marketing's design standups; weekly stakeholder approval
 - Two GM/engineering touchpoints on the weekly update
-- End of Week 4: red light / green light presentation (Douglas, Brandon, stakeholders)
+- End of Week 4: red light / green light presentation (head of marketing, project owner, stakeholders)
 
 ### Week 5 — Codex/Claude bridge and website definition
 
-- Feed Codex/Claude the full strategy doc + Every master brand positioning and archetypes: gut-check positioning, inform high-conversion site copy, check customer alignment, brainstorm CTA and prompt copy against competitors (`codex-gut-check` skill)
-- Finalize web copy off the pass (ai-check + every-style gates, both mandatory)
+- Feed Codex/Claude the full strategy doc + the parent brand's positioning and archetypes: gut-check positioning, inform high-conversion site copy, check customer alignment, brainstorm CTA and prompt copy against competitors (`codex-gut-check` skill)
+- Finalize web copy off the pass (the AI-writing check and the house style check, both mandatory)
 - Team brainstorm on the website — the wireframe phase; a few section mockups
   (`wireframe-from-copy` produces the annotated wireframe; generative Figma or Flora
   branches follow `craft/art-direction/references/agent-readable-production.md`)
 - Motion and video needs surface from the brainstorm → motion brief + deliverables list;
   separate the branded launch film from the high-volume product-proof library and brief
   the motion lead earliest possible, maximum lead time
-- Team approves the list; Austin approves only launch assets (launch video yes, site-only motion no)
-- Austin sign-off #2: positioning in the copy, approach to site and brand, launch video assets/brief
-- Wireframe sign-off: stakeholders on product, Douglas on marketing
-- Pricing locked by Brandon and the GM — targeted here; if unlocked, the build continues with pricing as WIP
+- Team approves the list; the head of growth approves only launch assets (launch video yes, site-only motion no)
+- Head of growth sign-off #2: positioning in the copy, approach to site and brand, launch video assets/brief
+- Wireframe sign-off: stakeholders on product, the head of marketing on marketing
+- Pricing locked by the project owner and the GM — targeted here; if unlocked, the build continues with pricing as WIP
 - Brand locked → third GM/engineering touchpoint: hand the brand to the product designer and GM for in-product application (theirs, not marketing's)
 
 ### Weeks 5–7 — Design and build
@@ -140,26 +145,26 @@ note in the standard format (below).
 - Builder builds, one–two weeks; QA owner named, definition of done agreed at handoff
 - Product designer and GM apply the brand in the app, from the locked brand book
 - Measurement and KPIs locked in Growth's GTM plan, metrics included — Growth owns measurement
-- Austin locks the GTM plan one week before launch: customer, campaign hierarchy,
+- The head of growth locks the GTM plan one week before launch: customer, campaign hierarchy,
   proof/seeding system, starter behavior, editorial role, video suite, measures, and owners
-- Douglas builds the Marketing Launch Calendar — including retro and sustain — into the Notion Calendar
+- The head of marketing builds the Marketing Launch Calendar — including retro and sustain — into the team's calendar
 
 ### Week 8 — Launch Week
 
 - Pricing locked — hard deadline: the Monday of Launch Week (see collision rule)
-- Daily standups through launch day, set by Douglas — all hands
+- Daily standups through launch day, set by the head of marketing — all hands
 - Master burn-down is the single source of truth — if it's not on the list, it doesn't exist
 - Pre-launch influencer/affiliate plan live per the GTM plan (only if the launch has one);
   post-launch seeding is already scheduled so advocacy and use-case discovery do not end
   on launch day
-- Dan pulled in: tweet, video, whatever the launch needs — in person when possible
-- Final website design approved: Douglas, Brandon, stakeholders, Dan, Austin
+- The CEO is pulled in: tweet, video, whatever the launch needs — in person when possible
+- Final website design approved: head of marketing, project owner, stakeholders, CEO, head of growth
 - Claims clearance pass on every launch surface (`claims-clearance` skill): every stat sourced, every logo permissioned, every price consistent — before anything ships
 - Asset capture during launch — screenshots, product film, launch-day material; it's perishable
 - Launch day: assets ship in sequence; live monitoring in Slack
 - Reminder sends, Day 2–3: last-call/ICYMI email to non-openers and a Discord nudge,
   per the GTM plan. The second touch routinely performs on par with the first; it is a
-  task with an owner, not an afterthought. Kate's gate applies to the email.
+  task with an owner, not an afterthought. The email reviewer's gate applies to the email.
 
 ### Post-launch
 
@@ -174,10 +179,10 @@ note in the standard format (below).
 
 The `notion-launch-scaffold` skill implements this standard.
 
-- **One calendar entry** in the Every Calendar database per launch (Type: Product Launch,
+- **One calendar entry** in the team's calendar database per launch (Type: Product Launch,
   Date = launch day). The page body is: template buttons, then section headings, then one
   linked table view per section. No untitled duplicate views.
-- **Tasks live in the shared "Tasks: Launch, post, and project" database**, linked via
+- **Tasks live in the team's shared task database**, linked via
   the Launch relation. Rows are the tasks: deleting a row deletes the task everywhere.
   Views are windows; remove views, never rows, to change what a page shows.
 - **Sections** via the shared `Section` select: Brand + Strategy · Web Design + Build ·
@@ -193,16 +198,16 @@ The `notion-launch-scaffold` skill implements this standard.
   so the Launch filter is added manually in the UI per view and saved for everyone —
   the scaffold's final step is a checklist of exactly which views need it.
 - Retroactively added tasks for completed work are marked with real status and evidence
-  ("done per Douglas, [date]"), never fabricated as Not Started or silently Completed.
+  ("done per [name], [date]"), never fabricated as Not Started or silently Completed.
 
 ## Edge rules (rulings, not suggestions)
 
-1. **When the timeline is pushed.** The push is called by the GM or Brandon. Meaningful
+1. **When the timeline is pushed.** The push is called by the GM or the project owner. Meaningful
    product change: pause and hold a meeting on what's changing. Pure calendar slip: they
-   tell Douglas, who pushes the date in the Notion Calendar. Brand/positioning phase:
+   tell the head of marketing, who pushes the date in the team's calendar. Brand/positioning phase:
    work continues. Web or final GTM phase: work may pause and switch if something else
    took the timeline. Re-baselining regenerates dates; it never compresses gates away.
-2. **Pricing.** Brandon and the GM lock it. Target: the brainstorm/wireframe approval.
+2. **Pricing.** The project owner and the GM lock it. Target: the brainstorm/wireframe approval.
    If unlocked, the build continues with pricing as WIP. Hard deadline: the Monday of
    Launch Week, on the calendar unconditionally. Any price appearing on a launch surface
    before the lock is a claims-clearance flag.
@@ -220,19 +225,19 @@ The `notion-launch-scaffold` skill implements this standard.
 | Meeting | When | Attendees | Required output |
 |---|---|---|---|
 | Launch kickoff | Week 1, day 1 | Full launch team | Calendar + burn-down stood up |
-| Brief approval | End of Week 1 | Douglas, Brandon, stakeholders, Dan, Austin | Approved brief |
+| Brief approval | End of Week 1 | Head of marketing, project owner, stakeholders, CEO, head of growth | Approved brief |
 | Weekly team standup | Weeks 1–4 | Launch team | Updated burn-down |
-| Design standups | Weeks 1–4, as Douglas sets | Douglas, design lead, designer | Design decisions |
-| Stakeholder approval | Weeks 2–4, weekly | Douglas, project owner, stakeholders | Sign-off or notes |
-| GM/eng touchpoints 1 & 2 | During brand build | Douglas, GM, engineering | Shared context |
-| Red light / green light | End of Week 4 | Douglas, Brandon, stakeholders | Green, or scoped red round |
+| Design standups | Weeks 1–4, as the head of marketing sets | Head of marketing, design lead, designer | Design decisions |
+| Stakeholder approval | Weeks 2–4, weekly | Head of marketing, project owner, stakeholders | Sign-off or notes |
+| GM/eng touchpoints 1 & 2 | During brand build | Head of marketing, GM, engineering | Shared context |
+| Red light / green light | End of Week 4 | Head of marketing, project owner, stakeholders | Green, or scoped red round |
 | Website brainstorm | Week 5 | Full team | Wireframes + motion list |
-| Wireframe sign-off | Week 5 | Stakeholders, Douglas | Sign-off to design |
-| GM/eng touchpoint 3 | At brand lock | Douglas, GM, product designer | Brand handed off |
+| Wireframe sign-off | Week 5 | Stakeholders, head of marketing | Sign-off to design |
+| GM/eng touchpoint 3 | At brand lock | Head of marketing, GM, product designer | Brand handed off |
 | Twice-weekly standup | Weeks 5–7 | Launch team | Updated burn-down |
 | Daily standup | Week 8 through launch | All hands | Burn-down burned |
-| Final web design approval | Week 8 | Douglas, Brandon, stakeholders, Dan, Austin | Approved design |
-| Retro | Post-launch | Douglas, Austin, team | Learnings → this file |
+| Final web design approval | Week 8 | Head of marketing, project owner, stakeholders, CEO, head of growth | Approved design |
+| Retro | Post-launch | Head of marketing, head of growth, team | Learnings → this file |
 
 ## Roster rule
 
@@ -267,17 +272,21 @@ brief requires.
 | claims-clearance | Active | Pre-ship verification gate |
 | wireframe-from-copy | Active | Copy doc → annotated lo-fi wireframe |
 | launch-email-flows | Active | Four-flow launch email pattern |
-| ai-check, every-style, every-editor | Active | Mandatory copy gates, referenced not duplicated |
+| AI-writing check, house style guide, editorial review | Active | Mandatory copy gates kept outside this repo, referenced not duplicated |
 | marketing-outreach-emails | Active | If outreach is in the GTM plan |
 
 ## Changelog
+
+**v1.6 — December 4, 2026**
+- Replaced people's names with job titles.
+- Replaced internal tool names with plain words.
 
 **v1.5 — July 24, 2026**
 - Removed project names, rosters, offers, and dated examples from the canonical process.
 - Routed project results through knowledge-boundary review before they can change the
   reusable system.
 
-**v1.4 — July 18, 2026 (Douglas × Codex)**
+**v1.4 — July 18, 2026**
 - Added the full GTM strategy layer between the approved launch brief and channel
   execution. This doctrine now lives under the canonical `marketing/gtm` skill.
 - Ruled that GTM must choose a primary customer, belief shift, campaign hierarchy, proof
@@ -286,31 +295,31 @@ brief requires.
   receipts, and separate brand-film/product-proof video systems to the flagship process.
 - Added the dream-headline stress test and proof-led launch standard.
 
-**v1.3 — July 6, 2026 (Douglas × Claude)**
+**v1.3 — July 6, 2026**
 - Added reminder sends (Day 2–3 email last-call + Discord nudge) to the Week 8
-  checklist — adopted from Anukshi's event-launch pattern ("Launch + Reminder"),
+  checklist — adopted from an event-launch pattern ("Launch + Reminder"),
   which the product-launch canon previously lacked.
-- Scaffold standard implemented in the Every Calendar [Launch] template.
+- Scaffold standard implemented in the team calendar's launch template.
 
 
-**v1.2 — July 4, 2026 (Douglas ruling)**
-- Ratified: Douglas required yes at every gate; Dan at three gates; the six-section
-  structure; tier logic and mid-flight entry; the meeting set.
-- New ruling: Brandon owns all studio projects with the product GM as co-ruler for
-  approvals — replaces per-launch guessing at project ownership.
-- Collision rule formally ruled; pending flag removed.
-- Noted: Dan/Austin checks may lighten for S/M tiers (their own skills).
+**v1.2 — July 4, 2026**
+- Confirmed: the head of marketing is a required yes at every gate; the CEO approves at
+  three gates; the six-section structure; tier logic and mid-flight entry; the meeting set.
+- One standing project owner, with the product GM as co-ruler, now approves every launch.
+  This replaces guessing at project ownership for each launch.
+- Collision rule confirmed; pending flag removed.
+- Noted: the CEO and head of growth checks may lighten for S and M tiers (their own skills).
 
 
-**v1.1 — July 4, 2026 (Douglas × Claude)**
-- Corrected Dan's gates from two to three (foundation brief, final website design, Launch
-  Week) — v1.0 drift against Douglas's July ruling.
+**v1.1 — July 4, 2026**
+- Corrected the CEO's gates from two to three (foundation brief, final website design,
+  Launch Week).
 - Added the Notion scaffold standard (sections, task format, view rules, API limitation).
 - Added the early-week collision rule with its pending-ruling status.
 - Added L-tier mid-flight entry.
 - Added claims clearance to the Week 8 checklist.
-- Consolidated three diverged copies (Commons HTML, Notion doc, launch-calendar skill
-  reference) into this single file; corrected the contradictory skill-status tables.
+- Consolidated three diverged copies (a shared web page, a shared process doc, and the
+  launch-calendar skill reference) into this single file; corrected the contradictory skill-status tables.
 
-**v1.0 — July 2026.** Original process, ruled by Douglas, encoded in the launch-calendar
-skill and the Commons page.
+**v1.0 — July 2026.** Original process, set by the head of marketing, encoded in the
+launch-calendar skill and a shared process page.

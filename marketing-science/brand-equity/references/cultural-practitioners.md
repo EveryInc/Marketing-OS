@@ -152,7 +152,7 @@ each source world. The lesson: arbitrage only works if you are a credible partic
 the source worlds you are combining, not merely an observer.
 
 **Andy Warhol and The Factory (1962–1987)**: the studio model as brand, and the artist
-as institution. Warhol's practice is relevant to Every not as an aesthetic model but
+as institution. Warhol's practice is relevant to an editorial brand not as an aesthetic model but
 as an organizational one: a single point-of-view institution that functions as both
 cultural producer and cultural legitimation engine. The Factory generated work;
 Warhol's persona legitimated the work and the institution simultaneously. The studio
@@ -163,30 +163,29 @@ Warhol understood the logic well enough to operate against it deliberately.
 
 ---
 
-## Operational lessons for Every
+## Operational lessons
 
 1. **Curatorial credibility is the asset.** O'Brien's case demonstrates that the
    connoisseur's persona — the history of demonstrably good calls — is the brand's
-   primary cultural capital accumulation mechanism. Every's editorial voice accumulates
+   primary cultural capital accumulation mechanism. An editorial brand's voice accumulates
    this asset through the quality and distinctiveness of what it chooses to publish,
    investigate, and endorse.
 
 2. **Source world specificity matters more than source world prestige.** Supreme did not
    draw from prestigious cultural worlds — it drew from specific ones. The specificity
-   was the source of the cultural capital, not the prestige. Every's source worlds
-   (ideas, software, AI at its intellectual frontier, craft) are specific; the task is
-   to maintain that specificity as the audience grows.
+   was the source of the cultural capital, not the prestige. A brand's source worlds
+   must be specific; the task is to maintain that specificity as the audience grows.
 
 3. **Recuperation monitoring is standing work.** The canary signals (see
    `references/evaluation-rubric.md`) are not crisis indicators — they are early warnings
    that give the brand time to refresh its cultural material before the recuperation is
    complete. The Supreme case demonstrates that recuperation can be survived commercially;
    the question is whether the brand cares more about cultural position or commercial
-   scale. For Every's brands, cultural position is the strategic asset. Scale achieved by
+   scale. For a badge brand, cultural position is the strategic asset. Scale achieved by
    sacrificing cultural position is not growth — it is liquidation.
 
 4. **Bricolage requires genuine fluency.** The Beastie Boys could not have achieved
    their cultural arbitrage without genuine participation in both hip-hop and punk culture.
-   The combination was audacious; the fluency made it credible. Every's combination of
-   intellectual, design, and software cultures must rest on genuine competence and
-   seriousness in each, not on borrowed aesthetics.
+   The combination was audacious; the fluency made it credible. A brand's combination of
+   source cultures must rest on genuine competence and seriousness in each, not on
+   borrowed aesthetics.

@@ -63,9 +63,7 @@ specificity to land.
 
 **Complexity vs. simplicity**: the desire to understand an overwhelming world. Knowledge-
 and culture-forward brands can speak to this tension — not by simplifying, but by making
-complexity feel legible and worth engaging. Every's brands operate here. The thesis is
-not that AI is simple; it is that the people who understand it well are the interesting
-ones, and that understanding it deeply is worth the effort.
+complexity feel legible and worth engaging.
 
 **Institutional legitimacy vs. authentic subculture**: the tension between what has been
 validated by establishment institutions and what is felt to be genuine by communities of
@@ -106,9 +104,7 @@ different myth treatments; the treatment is where executional creativity lives.
 
 Treatment is also where tone is determined. A myth about individual vs. collective can be
 told with gravity (the solitary rebel), with humor (the misfit who wins), or with
-aspiration (the visionary ahead of their time). Every's myth treatment — whatever form
-it eventually takes — will be calibrated to the intellectual and editorial sensibility
-of its audience: rigorous, curious, a little dry, never earnest.
+aspiration (the visionary ahead of their time).
 
 ### Cultural contradictions
 
@@ -123,12 +119,6 @@ The implication for brand strategy: the most powerful positioning is not about t
 It is about the cultural moment the brand's audience is living in, and the contradiction
 that moment creates. The brand's role is to give the audience a way to navigate that
 contradiction with their identity intact.
-
-For Every: we are positioned at a genuine cultural contradiction — a moment when
-artificial intelligence is simultaneously obvious (the tools are everywhere) and illegible
-(what it actually means, culturally and intellectually, remains contested). Our audience
-is the audience that feels the weight of that illegibility and wants to resolve it through
-understanding rather than through either breathless enthusiasm or reflexive skepticism.
 
 ---
 

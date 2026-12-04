@@ -1,6 +1,6 @@
 # Frameworks
 
-Every's operational reference. Each framework below is a tool to be deployed in specific
+The operational reference. Each framework below is a tool to be deployed in specific
 contexts. Entries include the source, when to deploy, how to apply, and common
 misapplications to avoid.
 

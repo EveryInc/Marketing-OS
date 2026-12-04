@@ -7,7 +7,7 @@ makes the check worth running.
 
 ## Assembling the context (before any pass)
 
-Feed, in this order: (1) the launch's positioning/strategy doc, (2) Every master brand
+Feed, in this order: (1) the launch's positioning/strategy doc, (2) the parent brand's
 positioning + archetypes, (3) the competitive audit with its citations, (4) the current
 web copy draft with its round number. If any is missing, stop and report the gap —
 a gut-check on partial context produces confident nonsense.
@@ -64,5 +64,5 @@ CTA/prompt candidates: [threes, with reasons]
 Not checked: [anything skipped, named plainly]
 ```
 
-The verdict is advisory. Douglas rules. A CHALLENGE that gets overruled still did its
+The verdict is advisory. The operator rules. A CHALLENGE that gets overruled still did its
 job — it forced the strategy to defend itself before the website inherited it.

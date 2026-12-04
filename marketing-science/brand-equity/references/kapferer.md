@@ -47,7 +47,7 @@ not yet a brand; it is a product wearing different costumes.
 
 ### Culture
 
-The most structurally important facet for Every's brands. Culture is the set of values
+The most structurally important facet for brands built on ideas. Culture is the set of values
 and principles that constitute the brand's worldview — the values from which all brand
 expression flows. Culture is not the brand's country of origin or its corporate values
 statement; it is the deep logic that makes some expressions feel right and others feel
@@ -58,12 +58,6 @@ brand: culture is what gives the brand the capacity to generate identity rather 
 merely reflect it. A brand with strong culture generates expressions — in copy, in
 design, in product decisions — that feel surprising but inevitable. A brand without
 culture generates expressions that feel predictable or arbitrary.
-
-For Every's brands, culture is constituted by: the primacy of ideas over spectacle,
-editorial rigor as a value in itself, the belief that software can have a point of view,
-the conviction that the AI moment is culturally consequential rather than merely
-technologically interesting. These are not marketing positions — they are generative
-principles that constrain and enable all downstream expression.
 
 ### Relationship
 
@@ -76,8 +70,7 @@ as mentors (Harvard Business Review: let us guide you).
 Relationship is often where brand-building work most visibly fails: a brand can have
 strong physique, personality, and culture while holding the wrong relationship mode for
 its audience. A brand that wants to build community but relates as an authority will
-fail to build it. Every's default relationship mode is peer-to-peer — the tone of a
-brilliant colleague, not an institution lecturing down.
+fail to build it.
 
 ### Reflection
 
@@ -88,9 +81,7 @@ someone like this — is that you?"
 
 Reflection shapes who feels invited into the brand and who feels it is not for them.
 Getting reflection wrong is costly: if the reflection is too elite, audiences feel
-excluded; if too broad, the brand loses differentiation. Every's reflection is specific:
-the person who is intellectually serious about AI's implications, skeptical of hype,
-and oriented toward craft and judgment rather than speed and volume.
+excluded; if too broad, the brand loses differentiation.
 
 ### Self-image
 
@@ -103,9 +94,6 @@ For badge brands, self-image is the primary value proposition. The user of a bad
 is not primarily seeking product functionality — they are seeking confirmation and
 expression of an identity they hold or aspire to hold. Keller's attitudinal attachment
 and Goffman's self-presentation model are the complementary lenses here.
-
-For Every's brands: using Every (the newsletter and community), I am someone who takes
-ideas seriously. Using Plus One, I am at the frontier of what's possible with AI.
 
 ---
 
@@ -138,7 +126,7 @@ A healthy identity has coherent content on all six facets. The most common failu
 
 ---
 
-## When to use Kapferer at Every
+## When to use Kapferer
 
 The prism is the right diagnostic when:
 

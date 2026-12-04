@@ -1,6 +1,6 @@
 # Notion Launch Scaffold
 
-Builds the standard Notion launch structure for an Every launch: the calendar entry, the
+Builds the standard Notion launch structure for a launch: the calendar entry, the
 sectioned burn-down with owned, dated, annotated tasks and the per-section views, exactly
 to the scaffold standard in `launches/canonical-process.md`.
 
@@ -15,8 +15,8 @@ to the scaffold standard in `launches/canonical-process.md`.
 ## Inputs to collect before writing anything
 
 1. The launch calendar entry (URL) or permission to create one; the launch date and tier.
-2. The roster — collected, never inherited. Project owner is Brandon with the product GM
-   as co-ruler (canon ruling); everything else is asked.
+2. The roster — collected, never inherited. The project owner leads, with the product GM
+   as co-ruler (canon Rule 1); everything else is asked.
 3. The section subset. Default to the six canonical sections, then remove any track the
    approved launch brief does not require.
 4. Actual state of each track for mid-flight (L) entries — completed phases get marked

@@ -57,7 +57,7 @@ strategy.
   cutdowns in final production.
 - Internal operating receipt verified; customer-receipt format and permissions ready.
 - Press outreach materials (pitch, embargo release) drafted and reviewed.
-- Internal team briefed — anyone at Every who interacts with external audiences should
+- Internal team briefed — anyone at the company who interacts with external audiences should
   know the product is launching, what it does, and what the announcement says.
 - If a waitlist, beta, or pre-launch signal mechanism is in plan, it should be live
   by now.
@@ -107,15 +107,15 @@ strategy.
 A new-product launch has a choreographed sequence. The principle: lead with the audience
 that will do the most with the news first, then expand outward.
 
-Every's launch sequence (to be adapted based on product and context):
+A default launch sequence (adapt it to the product and context):
 
 - **Morning, before 9am ET**: press embargo lifts, if press is in plan. Press coverage
-  goes live before the Every-owned channels, so the external audience sees the product
+  goes live before the company's own channels, so the external audience sees the product
   first in third-party context.
 - **9–10am ET**: landing page goes live (if not already live in pre-launch form).
-- **9–10am ET**: email to Every subscribers and current users. This is the announcement
-  to the most engaged audience — the people who trust Every's editorial judgment and
-  will respond to the launch as a signal of what Every is building.
+- **9–10am ET**: email to the company's subscribers and current users. This is the
+  announcement to the most engaged audience. They trust the company's voice and read
+  the launch as a sign of what it is building.
 - **Within two hours of email**: social posts across all in-scope channels.
 - **Throughout launch day**: publish product-proof interactions and named receipts in a
   deliberate sequence; do not force the full proof library into one announcement.

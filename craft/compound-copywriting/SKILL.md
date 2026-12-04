@@ -220,7 +220,7 @@ default). Do not reload unchanged references on every line edit.
 
 ### Write in the author's voice
 
-Whenever copy ships under a person's name (Douglas, Dan, a writer, an employee repost)
+Whenever copy ships under a person's name (the operator, a founder, a writer, an employee repost)
 or must match an established voice, match it from samples: gather three or more approved
 samples by the author in the same channel; compare the draft to them on sentence length
 and rhythm, opening moves, vocabulary, punctuation, and how claims are hedged or stated;

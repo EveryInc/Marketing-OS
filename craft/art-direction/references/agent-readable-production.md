@@ -9,8 +9,8 @@ An agent reads a design file through names, hierarchy, properties, geometry, and
 evidence. Labels are part of the interface.
 
 - Use stable, descriptive component and frame names.
-- Use full names when short names collide. `Dan Shipper` and `Dan Frommer` are safer than
-  two layers named `Dan`.
+- Use full names when short names collide. `Maya Chen` and `Maya Ortiz` are safer than
+  two layers named `Maya`.
 - Name source portraits and images by identity, subject, and role, not `IMG_1042` or
   `Rectangle 87`.
 - Use consistent field labels such as `Name`, `Quote`, `Byline`, and `Portrait`.

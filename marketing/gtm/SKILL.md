@@ -21,7 +21,7 @@ loading additional references:
 
 - For a new or reopened GTM decision, read the foundation's method and collaboration,
   the parent brand's positioning (kept outside this repo),
-  `../../marketing-science/archetyping/references/every-audiences.md`, and
+  the brand's own audience file, named in the operator profile's private source map, and
   `references/strategy-standard.md`.
 - For scoped revisions, drumbeats, or social briefs, inherit the approved decision and
   retrieve only sources needed for the requested change. Do not rerun strategy discovery.
@@ -30,7 +30,7 @@ loading additional references:
 
 Conditional loading does not waive the selected tier's approval or verification gates.
 
-For an existing collaborative document, also read `../../foundation/marketing-os/references/native-document-editing.md`. Apply `every-style` and `ai-check` to final prose.
+For an existing collaborative document, also read `../../foundation/marketing-os/references/native-document-editing.md`. Run the house style check and an AI-writing check on final prose when the host has them.
 
 For a 10- to 15-minute leadership approval deck built around a launch content ecosystem,
 also read `references/content-system-approval-deck.md`. Treat the deck as the presentation
@@ -123,7 +123,7 @@ Before polishing the prose, separate the strategic jobs:
 - **Audience and tension:** Who needs this, and what is stopping them?
 - **Category and outcome:** What is the product, and what changes because it exists?
 - **Mechanism:** How does the product create that outcome?
-- **Reason to believe:** Why can Every credibly deliver it?
+- **Reason to believe:** Why can the company credibly deliver it?
 - **Proof:** What specific request, action, and result show it happening?
 
 Make each sentence and section do one job. Do not collapse the product promise,
