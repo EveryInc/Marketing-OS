@@ -25,6 +25,16 @@ workflow. Existing paths, private run directories, and stable decision IDs are p
 Load the root as context when called from a specialist; route only when the user asks the
 root to select work. This prevents root-to-workflow-to-root recursion.
 
+## What a host lists
+
+Five files declare a skill `name`, so a host lists five entries: the front door
+(`SKILL.md`) and the four workflows. Every other `SKILL.md` is a file those five load. It
+has no YAML metadata, and its first line under the title says what it is for. Paths do not
+change when a skill is listed or loaded, so saved links and run records keep working.
+`scripts/validate_release.py` fails if any other `SKILL.md` declares a name, and
+`scripts/test_validate_release.py` checks that every `SKILL.md` can be reached by links from
+the front door. A plugin manifest can expose the same five entries without moving folders.
+
 Every skill loads `foundation/marketing-os` as its root dependency.
 Additional dependencies are listed below, grouped by category.
 
@@ -32,14 +42,14 @@ Additional dependencies are listed below, grouped by category.
 
 ## Skill file structure
 
-Public entry skills use YAML `name` and `description` metadata for discovery. Existing
-legacy specialists may retain heading-first files until separately migrated. Both forms
-are supported; do not rewrite the whole corpus merely to normalize its format.
+Only the five public entries use YAML `name` and `description` metadata. Specialists are
+heading-first files with no YAML metadata. Do not add metadata to a specialist; route to it
+from a workflow instead.
 
 ```
 # [Title]
 
-[Concise purpose and scope; public skills have YAML metadata before this heading.]
+[Concise purpose and scope; only the five public entries have YAML metadata before this heading.]
 
 ## When to invoke
 

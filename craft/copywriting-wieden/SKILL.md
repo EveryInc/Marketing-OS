@@ -1,9 +1,6 @@
----
-name: copywriting-wieden
-description: Review brand campaigns, manifestos, and campaign platforms for cultural tension, emotional ambition, memorability, brand belief, and the ability to generate a coherent body of work.
----
-
 # Wieden Review
+
+*A MarketingOS workflow loads this file; it is not called on its own. Review brand campaigns, manifestos, and campaign platforms for cultural tension, emotional ambition, memorability, brand belief, and the ability to generate a coherent body of work.*
 
 Use the Wieden lens when the copy's primary job is to create cultural desire. This skill
 tests whether the work adds meaning to the brand and can sustain a campaign. It does not

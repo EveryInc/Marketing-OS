@@ -1,9 +1,6 @@
----
-name: copywriting-interview
-description: Establish a usable commercial copy brief through a short, adaptive interview when strategy, audience, offer, proof, channel, or approval decisions are missing.
----
-
 # Copywriting Interview
+
+*A MarketingOS workflow loads this file; it is not called on its own. Establish a usable commercial copy brief through a short, adaptive interview when strategy, audience, offer, proof, channel, or approval decisions are missing.*
 
 Draw out the decisions and evidence a copywriter needs before choosing a concept or writing
 copy. Infer what the supplied material already settles, then ask one consequential question

@@ -1,3 +1,4 @@
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -54,6 +55,53 @@ class ReleaseValidationTests(unittest.TestCase):
     def test_missing_entry_metadata_rejected(self):
         (self.root / 'SKILL.md').write_text('# Missing metadata')
         self.assertTrue(any('name/description' in e for e in self.errors()))
+
+    def test_specialist_with_skill_name_rejected(self):
+        self.write('craft/example/SKILL.md', '---\nname: example-two\ndescription: x\n---\n# Example\n')
+        self.assertTrue(any('only the five public entries' in e for e in self.errors()))
+
+    def test_repo_lists_five_skills_at_most(self):
+        named = [p for p in candidates(ROOT) if p.name == 'SKILL.md'
+                 and re.match(r'\A---\n(?:.*\n)*?name:', (ROOT / p).read_text(encoding='utf-8'))]
+        self.assertLessEqual(len(named), 5, named)
+
+    def test_every_skill_file_reachable_from_the_front_door(self):
+        files = set(candidates(ROOT))
+        pattern = re.compile(r'\]\(([^)#\s]+)|`([A-Za-z0-9_./-]+)`')
+
+        def refs(path):
+            found = set()
+            for a, b in pattern.findall((ROOT / path).read_text(encoding='utf-8', errors='ignore')):
+                target = a or b
+                bases = [path.parent, Path('.')] + [q for q in path.parents if q / 'SKILL.md' in files]
+                for base in bases:
+                    for cand in (base / target, base / target / 'SKILL.md'):
+                        try:
+                            rel = (ROOT / cand).resolve().relative_to(ROOT.resolve())
+                        except ValueError:
+                            continue
+                        if rel in files and rel.suffix == '.md':
+                            found.add(rel)
+            return found
+
+        seen, todo = {Path('SKILL.md')}, [Path('SKILL.md')]
+        while todo:
+            for ref in refs(todo.pop()):
+                if ref not in seen:
+                    seen.add(ref)
+                    todo.append(ref)
+        missing = sorted(str(p) for p in files if p.name == 'SKILL.md' and p not in seen)
+        self.assertEqual(missing, [])
+
+    def test_routing_cases_name_existing_paths(self):
+        import json
+        cases = json.loads((ROOT / 'workflows/evals/routing-cases.json').read_text())['cases']
+        for case in cases:
+            for line in case['expected']:
+                for path in re.findall(r'[a-z-]+/[a-z0-9_./-]+', line):
+                    path = path.rstrip('.')
+                    self.assertTrue((ROOT / path).exists() or (ROOT / path / 'SKILL.md').exists(),
+                                    f"{case['id']}: {path}")
 
     def test_specialist_prose_without_frontmatter_supported(self):
         self.write('craft/example/SKILL.md', '# Routed reference')

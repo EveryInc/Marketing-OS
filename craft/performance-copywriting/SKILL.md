@@ -1,9 +1,6 @@
----
-name: performance-copywriting
-description: Write and review paid-response ad lines (headlines, descriptions, CTAs, landing-page echoes) whose job is a measurable action such as a signup, trial, or purchase; grades every rule by its evidence and sizes tests to the traffic.
----
-
 # Performance Copywriting
+
+*A MarketingOS workflow loads this file; it is not called on its own. Write and review paid-response ad lines (headlines, descriptions, CTAs, landing-page echoes) whose job is a measurable action such as a signup, trial, or purchase; grades every rule by its evidence and sizes tests to the traffic.*
 
 Use this skill when a short line must earn a click and a conversion from a cold or warm
 reader: paid search, paid social, chat-surface ads, sponsored placements, and the landing
