@@ -1,22 +1,73 @@
-# Marketing OS
+# MarketingOS
 
-An AI-native marketing operating system, made by Every. Four workflows connect strategy, market
-execution, words, and visuals. Useful corrections improve the next comparable piece of work.
+**Marketing skills for AI agents that get better from your edits.** MarketingOS helps an
+agent plan a strategy, take it to market, write the copy and direct the visuals. When you
+correct its work, it keeps the lesson for the next piece. When a fact is missing, it says
+so instead of making one up.
 
-Marketing creates demand and cultural gravity. Growth converts that demand. Marketing OS
-connects the two through a measurable operating loop while protecting creative ambition
-and brand coherence.
+## Before and after
 
-## How It Works
+You ask for a line about what the product does.
 
-Ask Marketing OS for the outcome, or invoke one workflow directly:
+**A typical agent writes:**
 
-| Workflow | Job | Entry |
+> The agent can update a website.
+
+**MarketingOS writes it as proof a reader can picture:**
+
+> **Request:** Replace the speaker's image on the website.
+> **Action:** Find the approved asset in Figma and update the page.
+> **Result:** Open a pull request with the change.
+
+## Try it in two minutes
+
+Install it (below), then paste this into Claude Code:
+
+```text
+Use MarketingOS. Here is my product in one paragraph: [paste it].
+Write the positioning in one sentence, then three launch headlines.
+For each headline, say what proof a reader would need to believe it.
+```
+
+## Four workflows
+
+| Workflow | Use it to | Start |
 |---|---|---|
-| Compound Strategy | Decide what to do, for whom, and why | [Start](workflows/compound-strategy/SKILL.md) |
-| Compound GTM | Bring approved strategy to market | [Start](workflows/compound-gtm/SKILL.md) |
-| Compound Copywriting | Write, review, and improve the words | [Start](workflows/compound-copywriting/SKILL.md) |
-| Compound Art Direction | Direct and produce the visual system | [Start](workflows/compound-art-direction/SKILL.md) |
+| Compound Strategy | Decide what to do, for whom, and why | [Open](workflows/compound-strategy/SKILL.md) |
+| Compound GTM | Turn an approved strategy into a launch or campaign plan | [Open](workflows/compound-gtm/SKILL.md) |
+| Compound Copywriting | Write and revise the words | [Open](workflows/compound-copywriting/SKILL.md) |
+| Compound Art Direction | Direct and make the visuals | [Open](workflows/compound-art-direction/SKILL.md) |
+
+Ask for the outcome you want, and MarketingOS picks the workflow. You can also call one by
+name.
+
+## Install
+
+For Claude Code, copy the whole repository into your skills folder as one folder:
+
+```sh
+git clone https://github.com/EveryInc/Marketing-OS.git ~/.claude/skills/every-marketing-os
+```
+
+Keep the folder whole. The four workflows load shared files from elsewhere in it. For
+another agent host, put the same folder in that host's skills folder.
+
+## Use your own brand
+
+MarketingOS ships with no brand of its own. Fill in two blank files and keep them
+outside this folder:
+
+- [Operator profile](foundation/marketing-os/templates/operator-profile.md): how you
+  want the agent to work, write and ask for approval.
+- [Brand profile](foundation/marketing-os/templates/brand-profile.md): your positioning,
+  voice and visual identity.
+
+[Operator context](foundation/marketing-os/references/operator-context.md) explains
+where MarketingOS looks for them.
+
+Made by [Every](https://every.to).
+
+## How it works
 
 These are independent entry points, not four mandatory stages. Marketing OS coordinates
 them for larger projects using one approved brief or decision record. Each uses the same
@@ -27,7 +78,7 @@ The theoretical foundation, brand context, and specialist guidance remain intact
 `strategy/compound-marketing` stays available as the legacy end-to-end coordinator;
 existing specialist paths and saved run records continue to work.
 
-## Install or share
+## Install details and release checks
 
 Install the **whole repository as one skill folder** named `every-marketing-os` in your
 host's skill directory. The root [SKILL.md](SKILL.md) routes into the four workflows.
@@ -37,8 +88,8 @@ repository-relative paths.
 
 For an existing setup that prefers four separately discoverable workflows, keep the
 full checkout and use thin adapters pointing to its four public entries. Choose either
-that setup or the umbrella entry to avoid duplicate discovery. Supporting `SKILL.md`
-files are routed references, not separately installable packages.
+that setup or the umbrella entry to avoid duplicate discovery. Other `SKILL.md`
+files load through the workflows; they are not installed on their own.
 
 Python 3.10+ and Git are needed only for release checks and packaging, not for reading
 the skill. From the repository root:
