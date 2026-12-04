@@ -17,6 +17,8 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 PRIVATE = {'.git', '.claude', '.private', '.env', '__pycache__', 'dist'}
+# Repo-only tooling config: tracked so Claude Code loads the team's plugins here, never released.
+REPO_ONLY = {Path('.claude/settings.json')}
 SENSITIVE = re.compile(r'https://[^\s)]+\.slack\.com/archives/|/Users/[^\s/]+/|(?:xox[baprs]-)[A-Za-z0-9-]{10,}|github_pat_[A-Za-z0-9_]{20,}')
 LINK = re.compile(r'\[[^\]]*\]\(([^)]+)\)')
 INLINE = re.compile(r'`([^`\n]+\.(?:md|json|yaml|yml|py))`')
@@ -24,7 +26,7 @@ INLINE = re.compile(r'`([^`\n]+\.(?:md|json|yaml|yml|py))`')
 
 def candidates(root):
     result = subprocess.run(['git', 'ls-files', '-z', '--cached', '--others', '--exclude-standard'], cwd=root, check=True, capture_output=True)
-    return sorted({Path(p.decode()) for p in result.stdout.split(b'\0') if p})
+    return sorted({Path(p.decode()) for p in result.stdout.split(b'\0') if p} - REPO_ONLY)
 
 
 def target_exists(root, source, target, files, inline=False):
