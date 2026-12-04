@@ -6,6 +6,7 @@ __pycache__/
 *.py[cod]
 
 # Local integrations, private source notes, and generated packages
-.claude/
+.claude/*
+!.claude/settings.json
 .private/
 dist/
