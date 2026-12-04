@@ -1,3 +1,4 @@
+import json
 import re
 import tempfile
 import unittest
@@ -64,6 +65,14 @@ class ReleaseValidationTests(unittest.TestCase):
         named = [p for p in candidates(ROOT) if p.name == 'SKILL.md'
                  and re.match(r'\A---\n(?:.*\n)*?name:', (ROOT / p).read_text(encoding='utf-8'))]
         self.assertLessEqual(len(named), 5, named)
+
+    def test_plugin_lists_exactly_the_four_workflows(self):
+        manifest = json.loads((ROOT / '.claude-plugin' / 'plugin.json').read_text(encoding='utf-8'))
+        workflows = ['compound-strategy', 'compound-gtm', 'compound-copywriting', 'compound-art-direction']
+        self.assertEqual(manifest['skills'], [f'./workflows/{w}' for w in workflows])
+        self.assertFalse((ROOT / 'skills').exists(), 'a skills/ folder would add more plugin skills')
+        market = json.loads((ROOT / '.claude-plugin' / 'marketplace.json').read_text(encoding='utf-8'))
+        self.assertEqual([p['name'] for p in market['plugins']], [manifest['name']])
 
     def test_every_skill_file_reachable_from_the_front_door(self):
         files = set(candidates(ROOT))

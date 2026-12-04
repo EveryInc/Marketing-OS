@@ -33,7 +33,10 @@ has no YAML metadata, and its first line under the title says what it is for. Pa
 change when a skill is listed or loaded, so saved links and run records keep working.
 `scripts/validate_release.py` fails if any other `SKILL.md` declares a name, and
 `scripts/test_validate_release.py` checks that every `SKILL.md` can be reached by links from
-the front door. A plugin manifest can expose the same five entries without moving folders.
+the front door. The Claude Code plugin manifest, `.claude-plugin/plugin.json`, lists only the four
+workflows, so a plugin install shows four skills. The front door stays for the git clone
+install, where a host lists the top `SKILL.md` of the folder. `.claude-plugin/marketplace.json`
+lets anyone add this repository as a plugin source.
 
 Every skill loads `foundation/marketing-os` as its root dependency.
 Additional dependencies are listed below, grouped by category.

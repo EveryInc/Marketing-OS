@@ -43,14 +43,25 @@ name.
 
 ## Install
 
-For Claude Code, copy the whole repository into your skills folder as one folder:
+In Claude Code, add this repository as a plugin source, then install the plugin:
+
+```text
+/plugin marketplace add EveryInc/Marketing-OS
+/plugin install marketing-os@every-marketing-os
+```
+
+Claude Code then lists four skills, one for each workflow. To update later, run
+`/plugin marketplace update every-marketing-os`.
+
+Another way to install, for Claude Code or any agent host that reads a skills folder: copy
+the whole repository in as one folder. The host then lists one skill, MarketingOS, which
+picks the workflow for you.
 
 ```sh
 git clone https://github.com/EveryInc/Marketing-OS.git ~/.claude/skills/every-marketing-os
 ```
 
-Keep the folder whole. The four workflows load shared files from elsewhere in it. For
-another agent host, put the same folder in that host's skills folder.
+Keep the folder whole. The four workflows load shared files from elsewhere in it.
 
 ## Use your own brand
 

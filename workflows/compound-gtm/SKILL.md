@@ -9,6 +9,9 @@ Bring an approved strategy to market. This is the public entry for the existing
 `../../marketing/gtm/SKILL.md`; read and execute that skill, loading its references only
 for the selected launch tier and deliverable. There is one GTM implementation, not two.
 
+Read `../../foundation/marketing-os/SKILL.md` first and follow its Start steps, which load
+the operator's private profile. Treat it as foundation, not as a request to restart work.
+
 Inherit the approved audience, promise, offer, proof, protected wording, and open decisions.
 Use `../../foundation/marketing-os/references/task-context.md` for substantive briefs,
 changed direction, or handoffs; preserve the implementation's tier and approval gates.
