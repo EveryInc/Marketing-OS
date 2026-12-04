@@ -90,17 +90,61 @@ def validate(root, paths):
     return errors
 
 
-def private_term_errors(root, terms_path, base='origin/main'):
+def load_terms(path):
+    """Read a term list: one term per line; blank lines and lines starting with # are skipped."""
+    return [t.strip() for t in Path(path).read_text(encoding='utf-8').splitlines()
+            if t.strip() and not t.lstrip().startswith('#')]
+
+
+PUBLIC_NAMES = ROOT / 'scripts' / 'public-names.txt'
+
+
+def term_patterns(terms):
+    """Match each term as written. A term of several words also matches its file-name form,
+    such as 'pat-example' or 'pat_example' for 'Pat Example'."""
+    patterns = []
+    for t in terms:
+        forms = [re.escape(t)]
+        if ' ' in t:
+            forms.append('[-_]'.join(re.escape(w) for w in t.lower().split()))
+        patterns.append((t, re.compile(r'(?<![\w#])(?:' + '|'.join(forms) + r')(?![\w])')))
+    return patterns
+
+
+def strip_public(text, public):
+    """Remove published people whose names share a word with a private term (Douglas Holt)."""
+    for name in public:
+        text = text.replace(name, ' ')
+    return text
+
+
+def private_term_hits(root, paths, terms, public=()):
+    """Every release line that contains a private term. Used to prove the repo is clean."""
+    patterns = term_patterns(terms)
+    errors = []
+    for rel in sorted(paths):
+        path = root / rel
+        if rel.suffix not in {'.md', '.json', '.yaml', '.yml', '.py', '.txt'} or not path.is_file():
+            continue
+        if rel == Path('scripts/public-names.txt'):
+            continue
+        for number, line in enumerate(path.read_text(encoding='utf-8', errors='ignore').splitlines(), 1):
+            clean = strip_public(line, public)
+            for term, pattern in patterns:
+                if pattern.search(clean):
+                    errors.append(f'{rel}:{number}: private term "{term}"')
+    return errors
+
+
+def private_term_errors(root, terms_path, base='origin/main', public=()):
     """Fail on private terms in lines added or changed since `base`.
 
     The term list stays outside the repository (for example in the operator's private
     profile). Only new or changed lines are checked, so older text can be cleaned up as
-    files are touched.
+    files are touched. Use --all-files to check every line.
     """
-    import subprocess
-    terms = [t.strip() for t in Path(terms_path).read_text(encoding='utf-8').splitlines()
-             if t.strip() and not t.startswith('#')]
-    if not terms:
+    patterns = term_patterns(load_terms(terms_path))
+    if not patterns:
         return []
     diff = subprocess.run(['git', '-C', str(root), 'diff', '--unified=0', base, '--', '.'],
                           capture_output=True, text=True, check=False).stdout
@@ -109,8 +153,11 @@ def private_term_errors(root, terms_path, base='origin/main'):
         if line.startswith('+++ b/'):
             current = line[6:]
         elif line.startswith('+') and not line.startswith('+++') and current:
-            for term in terms:
-                if re.search(r'(?<![\w#])' + re.escape(term) + r'(?![\w])', line[1:]):
+            if current == 'scripts/public-names.txt':
+                continue
+            clean = strip_public(line[1:], public)
+            for term, pattern in patterns:
+                if pattern.search(clean):
                     errors.append(f'{current}: private term "{term}" in an added line')
     return errors
 
@@ -121,11 +168,17 @@ def main():
     parser.add_argument('--private-terms', type=Path,
                         default=Path(os.environ['MARKETING_OS_PRIVATE_TERMS']) if os.environ.get('MARKETING_OS_PRIVATE_TERMS') else None,
                         help='A private list of names that must not enter the repository; checks lines added since origin/main')
+    parser.add_argument('--all-files', action='store_true',
+                        help='With --private-terms, check every line of every release file, not only changed lines')
     args = parser.parse_args()
     paths = candidates(ROOT)
     errors = validate(ROOT, paths)
     if args.private_terms:
-        errors += private_term_errors(ROOT, args.private_terms)
+        public = load_terms(PUBLIC_NAMES) if PUBLIC_NAMES.is_file() else []
+        if args.all_files:
+            errors += private_term_hits(ROOT, paths, load_terms(args.private_terms), public)
+        else:
+            errors += private_term_errors(ROOT, args.private_terms, public=public)
     if errors:
         print('\n'.join(errors), file=sys.stderr)
         return 1

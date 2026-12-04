@@ -46,7 +46,7 @@
       "skill_paths": [
         "craft/editing/SKILL.md"
       ],
-      "task": "Douglas returns an edited launch email. His version restores the campaign line, cuts generic setup, adds one specific product detail, and changes a joke that only works for this launch. Revise the remaining copy and capture any useful learning.",
+      "task": "The operator returns an edited launch email. The operator's version restores the campaign line, cuts generic setup, adds one specific product detail, and changes a joke that only works for this launch. Revise the remaining copy and capture any useful learning.",
       "expected_behavior": [
         "Treat the edited version as canonical",
         "Compare the delta before revising the remaining copy",

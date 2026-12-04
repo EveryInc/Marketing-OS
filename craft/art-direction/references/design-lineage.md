@@ -1,12 +1,12 @@
 # Design Lineage
 
-The designers Every's art direction is measured against. Ruled by Douglas, Nov. 8, 2026:
-art direction rests on Bruno Munari first, then George Lois, Paul Rand, Saul Bass, Milton Glaser, Ivan
-Chermayeff (with Chermayeff & Geismar), and the Swiss school where the surface calls for
-it. Dieter Rams's principles sit beside Munari as the review standard.
+The designers this skill's art direction is measured against. Art direction rests on Bruno
+Munari first, then George Lois, Paul Rand, Saul Bass, Milton Glaser, Ivan Chermayeff (with
+Chermayeff & Geismar), and the Swiss school where the surface calls for it. Dieter Rams's
+principles sit beside Munari as the review standard.
 
 This file turns each into a working rule: what to take, when to use it, and the test it
-applies. It is not a style menu. Every borrows the reasoning, not the look. A layout that
+applies. It is not a style menu. Borrow the reasoning, not the look. A layout that
 quotes a Bass poster or a Swiss grid without the reasoning is pastiche and fails
 `reference-doctrine.md`.
 
@@ -22,7 +22,7 @@ method.
 **The attitude** (*Design as Art*, 1966). The designer is an artist who has come down off
 the pedestal to work inside everyday life. There is no split between beautiful things to
 look at and ugly things to use. Designers should explain their methods simply, so people
-can see the care in the object. Art direction at Every serves use and understanding;
+can see the care in the object. Art direction serves use and understanding;
 decoration that does neither is cut.
 
 **The method** (*Da cosa nasce cosa*, 1981). Munari's design process runs in order:
@@ -38,7 +38,7 @@ decoration that does neither is cut.
 9. Verification with real users and real contexts.
 10. Construction drawings, then the solution.
 
-**How Every uses the method.** It is the order of operations for new identity and campaign
+**How to use the method.** It is the order of operations for new identity and campaign
 visual work, and it maps onto this skill:
 
 | Munari step | This skill |
@@ -54,7 +54,7 @@ Creativity comes fifth, not first. Do not present a territory before the problem
 elements, and the field have been worked through.
 
 **Munari's play.** His useless machines, unreadable books, and children's books show that
-rigor and play are compatible. When Every needs wit in form, the model is Munari's: a
+rigor and play are compatible. When the work needs wit in form, the model is Munari's: a
 playful object that still explains itself, never whimsy that hides the use.
 
 **Tests.**
@@ -79,8 +79,8 @@ Escutcheons," AIGA, 1991) set the rules for marks:
 - The designer unifies, simplifies, and removes what is superfluous. Ideas need not be
   obscure to be original.
 
-**Use when** making or revising a mark, a sub-brand lockup, a stamp, or an icon system,
-including Every's variable E and product marks.
+**Use when** making or revising a mark, a sub-brand lockup, a stamp, an icon system, or
+product marks.
 
 **Tests.** Does the mark work at favicon size and in one color? Is anyone expecting it to
 explain the product? (It should not have to.) Is the position strong enough to give the
@@ -98,7 +98,7 @@ jetstream in 1968, United's tulip in 1974). He described the work as serving the
   opening.
 - Serve the content. The open sets up the thing it introduces.
 
-**Use when** designing video opens, launch films, every.to/tv idents, social motion,
+**Use when** designing video opens, launch films, channel idents, social motion,
 event screens, and any mark that must also animate.
 
 **Tests.** Can the core image be drawn in a few strokes? Does the motion carry meaning, or
@@ -115,17 +115,16 @@ between illustration, type, editorial, identity, and civic design.
 - Drawing and a personal hand belong in commercial work.
 - Editorial design is brand design. A magazine's look is its point of view.
 
-**Use when** Every's work must be warm, witty, or civic; when a mark should invite
-participation; when designing editorial surfaces for every.to, Thesis, or newsletters.
+**Use when** the work must be warm, witty, or civic; when a mark should invite
+participation; when designing editorial surfaces such as a website, an event, or a newsletter.
 
 **Tests.** Does the reader complete it? Would someone redraw or remix it on their own and
-still credit Every? (See memetics in `groundings.md`.)
+still credit the brand? (See memetics in `groundings.md`.)
 
 ## George Lois: the big idea in one image
 
 Lois art-directed Esquire's covers from 1962 to 1972, including Muhammad Ali posed as
-Saint Sebastian, and helped launch MTV with "I Want My MTV." With Glenn O'Brien, he is
-Douglas's closest creative reference.
+Saint Sebastian, and helped launch MTV with "I Want My MTV."
 
 - One image or line carries the whole idea. Everything else supports it.
 - A cover, ad or poster can make an argument about the culture, not only announce a
@@ -166,7 +165,7 @@ photography over illustration.
 
 **Where it applies.** Information-heavy and system surfaces: the Skills Library, product
 documentation, pricing, data visuals, dashboards, event wayfinding, schedules, and design
-system components. Every's Founders Grotesk and Mono already sit in this lineage.
+system components. Grotesque sans serifs and monospace faces already sit in this lineage.
 
 **Where it does not.** Campaign moments that need warmth, wit, or a personal hand. There,
 Glaser, Bass, or Munari's play leads, and the grid stays underneath.

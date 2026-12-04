@@ -4,7 +4,7 @@ Writes homepage copy — the front door that orients visitors, communicates the 
 
 ## When to invoke
 
-- When writing or rewriting homepage copy for Every or a sub-brand
+- When writing or rewriting homepage copy for the brand or a sub-brand
 - When a brand repositioning requires homepage updates
 - When the homepage needs to accommodate a new product or structural change
 

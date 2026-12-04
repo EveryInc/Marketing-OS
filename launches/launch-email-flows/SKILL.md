@@ -2,7 +2,7 @@
 
 **Skill version 1.2 · July 24, 2026**
 
-Generates the launch email set for an Every product launch as four audience flows, each
+Generates the launch email set for a product launch as four audience flows, each
 with its own job. The product, voice, offer, segments, and timing come from the current
 GTM plan.
 
@@ -10,7 +10,7 @@ GTM plan.
 
 - "Write the launch emails for [product]"
 - The burn-down's email tasks come due (canon: emails derive from the Messaging Doc and
-  route through Kate's review gate before send)
+  route through the email reviewer's gate before send)
 - The GTM plan's email sequencing is locked and drafts are needed
 
 ## The four flows
@@ -31,9 +31,9 @@ GTM plan.
 - **Every email derives from the Messaging Doc** — hed, proof points, enemy framing. If
   the Messaging Doc doesn't exist yet, that's the blocker to report, not a gap to
   improvise around.
-- **Kate's review gate is mandatory** for every launch send; the burn-down's "Email
-  reviews with Kate" task is the gate's record.
-- **`ai-check` and `every-style` run on every draft.** Non-negotiable.
+- **The email reviewer's gate is mandatory** for every launch send; the burn-down's
+  "Email review" task is the gate's record.
+- **The AI-writing check and the house style check run on every draft.** Non-negotiable.
 - **Claims discipline:** any stat, price, or availability claim in an email must already
   be CLEARED by `claims-clearance` — emails ship last and inherit the clearance table,
   they don't re-litigate it.
@@ -43,7 +43,7 @@ GTM plan.
   active user is a trust injury); send timing belongs to the GTM plan, not this skill.
 - **Reminder / last-call send:** the canon's Week-8 reminder-sends item (a Day 2–3
   last-call/ICYMI email to non-openers, plus a Discord nudge) is part of the launch email
-  set — an owned, GTM-sequenced task through Kate's gate, not an afterthought. See
+  set — an owned, GTM-sequenced task through the email reviewer's gate, not an afterthought. See
   `launches/canonical-process.md` (Week 8).
 
 ## Voice and structure
@@ -58,7 +58,7 @@ GTM plan.
    aggregate value the offer creates.
 4. **Show real price anchoring directly.** When a cleared promotional price is live,
    show the list price beside it instead of explaining the change in prose.
-5. **Objection emails end with Every's opinion.** Present the honest evidence, then take
+5. **Objection emails end with the brand's opinion.** Present the honest evidence, then take
    a position. Neutrality reads as absence.
 6. **Constraints get a reason.** State a real limitation with its reason, away from the
    CTA, instead of hiding it.
@@ -103,7 +103,7 @@ GTM plan.
 - `foundation/marketing-os`
 - `launches/canonical-process.md` (gates, sequencing authority)
 - `brand-voice/{product}` + the parent brand's voice, kept outside this repo (dynamically)
-- `organization/ai-check` · `organization/every-style` (mandatory passes)
+- The AI-writing check and the house style guide, kept outside this repo (mandatory passes)
 - `launches/claims-clearance` (clearance table in)
 - Messaging Doc for the launch (input, required)
 
@@ -112,8 +112,8 @@ GTM plan.
 - [ ] Messaging Doc in hand — blocked and reported if not
 - [ ] Four flows assessed; skipped flows stated with the reason
 - [ ] Every draft: derives from messaging, one CTA, subjects in threes
-- [ ] ai-check + every-style run on every draft
+- [ ] AI-writing check and house style check run on every draft
 - [ ] Claims already cleared; none introduced fresh
-- [ ] Kate gate scheduled before any send date
+- [ ] Email reviewer's gate scheduled before any send date
 - [ ] Sequencing deferred to the GTM plan
 - [ ] Day 2–3 reminder / last-call send planned per canon Week 8 (owned, not an afterthought)

@@ -1,6 +1,6 @@
 # Competitive Audits
 
-How we audit competitors at Every: what we inspect, how we structure findings, and how
+How we audit competitors: what we inspect, how we structure findings, and how
 audits feed positioning and messaging. This file defines the reusable method used by
 `marketing-science/research`.
 
@@ -19,7 +19,7 @@ testimonials and their sourcing), channels (where they actually show up), and na
 
 Three rings: direct (same job, same buyer), indirect (same job, different mechanism),
 aspirational (whose brand position we'd want at scale). Name 3–5 direct, 2–3 indirect,
-1–2 aspirational. The set is proposed, then ruled by the audit owner — it is a strategic
+1–2 aspirational. The set is proposed, then approved by the audit owner — it is a strategic
 choice, not a search result.
 
 ## Audit methodology

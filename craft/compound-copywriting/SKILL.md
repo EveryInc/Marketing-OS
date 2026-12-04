@@ -220,7 +220,7 @@ default). Do not reload unchanged references on every line edit.
 
 ### Write in the author's voice
 
-Whenever copy ships under a person's name (Douglas, Dan, a writer, an employee repost)
+Whenever copy ships under a person's name (the operator, a founder, a writer, an employee repost)
 or must match an established voice, match it from samples: gather three or more approved
 samples by the author in the same channel; compare the draft to them on sentence length
 and rhythm, opening moves, vocabulary, punctuation, and how claims are hedged or stated;
@@ -398,8 +398,8 @@ Load `foundation/marketing-os/references/learning-loop.md` and
 ruling, a pattern supported by two independent tasks, credible causal evidence, or a
 factual correction. Update the narrowest authority:
 
-- Brand-specific language or behavior → `brand-voice/{brand}`
-- Durable product or audience truth → `positioning/{brand}`
+- Brand-specific language or behavior → the voice section of the private brand profile
+- Durable product or audience truth → the positioning section of the private brand profile
 - General line craft → `craft/copywriting`
 - Editing and delta interpretation → `craft/editing`
 - Channel behavior → the relevant channel skill

@@ -29,8 +29,8 @@ based on team capacity and dependencies.
 | T-14 | Social Brief | Google Doc: messaging, draft posts, cadence |
 | T-14 | Email Copy | Google Doc: three options per launch beat |
 | T-10 | Asset Drill-Down | Consolidated asset list with specs and deadlines |
-| T-7 | Design Review | All design assets reviewed with Douglas |
-| T-5 | Copy Review | All copy final, approved by Douglas |
+| T-7 | Design Review | All design assets reviewed with the head of marketing |
+| T-5 | Copy Review | All copy final, approved by the head of marketing |
 | T-3 | Approvals | Kit configured, social queued, site staged |
 | T-1 | Final check | Everything final, product team green light |
 | T | Launch | Site live then email then social (choreographed) |

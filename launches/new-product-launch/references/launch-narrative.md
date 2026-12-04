@@ -61,7 +61,7 @@ why-now assessment is the most useful diagnostic for both.
 
 ### Why us
 
-What does Every, and the specific team that built this product, know or have that makes
+What does the company, and the specific team that built this product, know or have that makes
 us the right builder?
 
 Credibility claims here must be specific. General claims — "we're passionate about this
@@ -130,7 +130,7 @@ arrival feel satisfying rather than arbitrary.
 Pre-launch content is not a teaser campaign. It is sincere engagement with the problem
 space. What are the tensions the audience is living with? What is the conversation that
 is happening in the audience's world right now, that this product enters? Pre-launch
-content makes Every part of that conversation before the product is announced.
+content makes the company part of that conversation before the product is announced.
 
 ### Launch: the resolution moment
 
@@ -168,12 +168,12 @@ this channel most need, from the narrative, to do its job?
   learns what this is and why they should try it.
 
 - **Email to subscribers**: primarily the why-now and why-us — the moment and the
-  credibility. Subscribers trust Every's editorial judgment; the email is invoking
+  credibility. Subscribers trust the company's editorial voice; the email is invoking
   that trust on behalf of a new product. It should feel like a recommendation from a
   trusted source, not a product announcement.
 
 - **Email to prospects**: primarily the why-now and the product's core promise. This
-  audience has less relationship with Every; the case must be made more directly.
+  audience has less relationship with the company; the case must be made more directly.
 
 - **Social posts**: primarily a single element of the why-now or why-this, compressed.
   Social cannot carry the full argument; it carries one specific claim or image that

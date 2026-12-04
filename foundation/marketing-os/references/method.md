@@ -1,79 +1,37 @@
 # Method
 
-Every's opinionated layer. This is what we believe — the argumentative positions that
+The opinionated layer. This is what we believe — the argumentative positions that
 shape how the Marketing OS interprets the canon and applies the frameworks. Where canon.md
 is the library and frameworks.md is the toolkit, method.md is the point of view.
 
-Written in institutional voice. This is Every's marketing OS, not one person's opinion.
+A brand's own positioning, comp set, audiences, and architecture live in its brand files,
+not here. Load them for the brand you are working on.
 
 ---
 
 ## Effectiveness stance
 
-Every operates in a category that rewards cultural gravity, not reach optimization. Our effectiveness model rests on five claims.
+The effectiveness model rests on two claims.
 
-1. **Brand building and growth marketing are separate disciplines.** Marketing owns brand equity, cultural authority, and awareness among audiences who aren't in-market yet. Growth owns conversion, funnel mechanics, and activation among audiences who are. Confusing them produces work that does neither job well. The classical 60/40 framing isn't a budget rule for us — we barely spend on paid — it's a mandate split. Marketing's output is the soil. Growth's output is the harvest. Growth converts demand. Marketing creates it.
+1. **Brand building and growth marketing are separate disciplines.** Marketing owns brand equity, cultural authority, and awareness among audiences who aren't in-market yet. Growth owns conversion, funnel mechanics, and activation among audiences who are. Confusing them produces work that does neither job well. The classical 60/40 framing is a mandate split, not only a budget rule. Marketing's output is the soil. Growth's output is the harvest. Growth converts demand. Marketing creates it.
 
-2. **We measure what matters culturally, not what's easiest to attribute.** North-star marketing metrics: earned press placements in taste-making outlets (not tech trade press), organic newsletter subscribers, and qualitative brand perception among creative and cultural professionals. We do not measure click-through, CAC, or MQLs. Those belong to Growth. Our job is to make them cheaper to acquire.
+2. **Creative quality is the effectiveness lever when a brand can't outspend its category.** Large rivals can outspend any small marketing budget. A smaller brand can't win on reach bought. It can win on idea density, cultural fluency, and craft. Nike in the 80s and 90s and Apple in the early 2000s are the canonical examples of how to build enormous brand value without CPG-scale budgets — by making every piece of output worth paying attention to. The work itself is the marketing.
 
-3. **The badge brand thesis is Every's central organizing principle.** "I read Every" must carry the same weight as "I read The Economist." Subscribing — especially at the Max tier — is a statement of identity. This is an uncrossable moat if we execute it.
-
-   **The luxury software principle:** You can get very good software for free. So subscribing to Every needs to mean something irrational, emotional — a badge brand, a luxury item. The experience must be elevated, full of surprise and delight, and stunningly gorgeous. Reading the newsletter should feel like receiving secret knowledge.
-
-   **Market moment (Moore's Chasm):** AI is crossing the chasm. The innovators are in. The early majority is arriving now — motivated not by enthusiasm but by professional survival. From "F*ck AI" to "F*ck, I have to figure out AI." Key data: 72% of knowledge workers using AI (BCG 2025), 900M ChatGPT weekly users (OpenAI/TechCrunch 2026), only 1% of companies AI-mature (McKinsey 2025), +315% AI&I audience YoY (Every internal).
-
-   **Through-line archetype across all audiences:** High agency. Professionally ambitious. Taste-conscious. Anxious to move fast. Intellectually honest about what they don't know. The badge matters — not as vanity, but as identity.
-
-   **Audience architecture (canonized August 2026):** Every serves Builders, Operators,
-   Executives, and Seekers with one company promise. Builders create credibility through
-   the Frontier Team and community. Operators are the center of the one-subscription
-   business. Executives create authority and enterprise revenue. Seekers are an audience
-   to earn into the free subscription and develop over time. The detailed promises,
-   brand roles, and commercial roles live in
-   `marketing-science/archetyping/references/every-audiences.md`.
-
-   **Niche vs. broad?** Stay specific, let aspiration do the broadening. The Economist's circulation is 1.2M — its cultural footprint is 100× that.
-
-   The comp set for master brand voice and cultural positioning: A24, Monocle, Teenage Engineering, Nothing, Claude/Anthropic, Perplexity, Vintage IBM, Apple, Ralph Lauren, The Economist, Bauhaus/Black Mountain College, Chanel, Bottega Veneta, Loewe, Bloomberg, Pentagram, Collins, Browser Co. of NY, Buly 1803, Fornasetti, Hendrick's Gin, Stripe Press, Penguin Publishing. Structural models: Penguin (color as information architecture, design as catalog-level asset — "the goal is a shelf") and IBM (design making complex technology feel coherent).
-
-4. **Creative quality is the effectiveness lever, because we can't out-spend the AI field.** OpenAI, Anthropic, and Google can outspend any marketing budget we'd ever have. We can't win on reach bought. We can win on idea density, cultural taste, and craft. Nike in the 80s and 90s and Apple in the early 2000s are the canonical examples of how to build enormous brand value without CPG-scale budgets — by making every piece of output worth paying attention to. Our native surfaces are different (essays, software UI, podcasts, conferences, occasional campaigns), but the principle transfers: the work itself is the marketing.
-
-5. **Branded house architecture (decided May 2026).** Every is a branded house, not a house of brands. Like Google, Nike, Ralph Lauren, Apple, Adobe. Architecture rules:
-   - Master brand is always visible
-   - Products are siblings, not strangers
-   - Consulting is "the twin who went to business school" — same DNA, different dialect
-   - Editorial is the brand's front door
-   - Events and education inherit from the master brand and adapt
-
-   The newsletter builds cultural authority that sells software. The software generates use cases and case studies that fuel the newsletter. Writers and operators become cultural figures who amplify the whole. No sub-brand is marketed on feature parity with a category incumbent. Every sub-brand is marketed as an object from the studio.
-
-   **Emotional register (canonized May 2026):**
-   - NOT: Loud, minimalist-tech-bro, literary-precious, American dynamism, political
-   - IS: Confident and warm, editorial and unexpected, intellectually ambitious, culturally aware, curious and profound
-   - "The kind of brand that makes you feel smarter for knowing about it, because it actually does make you smarter."
-
-   **Anti-patterns (if it could be swapped onto a competitor without anyone noticing, it's wrong):**
-   Sepia intelligence · Notebook nostalgia · Literary preciousness · Quiet-luxury Substack-ism · "Serious writer" cosplay · Generic AI aesthetic · Category wallpaper · Corporate SaaS blandness
+**The swap test.** If the work could be swapped onto a competitor without anyone noticing, it's wrong.
 
 ---
 
 ## Creative doctrine
 
-What makes a great Every ad, email, launch line, or piece of copy great is the same thing that makes any ad great: you remember it. You remember the product, the tagline, but most importantly you remember what the brand does and how it made you feel. Google's Parisian Love. Jordan in the 1980s. Patagonia "Don't Buy This Jacket." The best ones stand out by being disruptive or counterintuitive or visually differentiated — and they exploit a unique tension or tell a story that makes you see how the product fits your world. They make you covet it. They make you feel something. The best ads are usually divisive at launch. They know who their customer is. They don't care about alienating people who aren't.
-
-For Every, this means doing things no one else could do in the sea of AI sameness. We're the intellectual leader. The tastemaker. Apple to everyone else's PC. Hermès to LVMH. FP Journe to Rolex. We win on emotion, on badge brand status, and on identity-driving campaigns people share.
-
-**Tonal range.** The creative can and should move at the pace of culture, but always retain tonal consistency. Think Benetton or Apple. We can be dry, deadpan, charming, whimsical — Wes Anderson at his best. Not absurd for its own sake.
+What makes a great ad, email, launch line, or piece of copy great is the same thing that makes any ad great: you remember it. You remember the product, the tagline, but most importantly you remember what the brand does and how it made you feel. Google's Parisian Love. Jordan in the 1980s. Patagonia "Don't Buy This Jacket." The best ones stand out by being disruptive or counterintuitive or visually differentiated — and they exploit a unique tension or tell a story that makes you see how the product fits your world. They make you covet it. They make you feel something. The best ads are usually divisive at launch. They know who their customer is. They don't care about alienating people who aren't.
 
 **Smart vs. clever.** Smart is clever. Too-clever is obvious or self-congratulatory — so then it's not really clever.
 
-**An Every line must never:** Pander or promote panic. Say something the reader already knows about AI.
+**A line must never:** Pander or promote panic. Say something the reader already knows.
 
 **When minimalism becomes bloodless:** Most of the time. Bauhaus is played out. No one will ever be Apple again. Apple is already Apple.
 
 **When maximal craft becomes try-hard:** When it doesn't have a story or thought-out system behind it.
-
-**Canonical creative references beyond the comp set:** Not other brands — aesthetic and artistic movements. Bauhaus, Black Mountain College, the Stoics, the Decadents, Italian Futurism, Viennese Expressionism, Fauvism, Warhol's Factory, hip-hop, jazz. The codes of culture are what we use to build the culture for a new world of AI that currently doesn't exist. Taste is missing. But it's a buzzword now. Show, don't tell.
 
 ### Reference campaigns and brand work
 
@@ -100,39 +58,29 @@ Campaigns, identities, and brand systems we study. Each is here because it did s
 
 ## Brand vs. performance
 
-Marketing creates demand. Growth converts it. Our job is marketing, not growth.
+Marketing creates demand. Growth converts it.
 
-CAC, MQLs, click-through — those are Austin's territory, the growth team's. They are not rejected; they're important. But the marketing OS exists to drive awareness, generate attention and buzz, build distinctive brand assets, and make people join the cult of Every.
+CAC, MQLs, and click-through belong to the growth team. They are not rejected; they're important. But Marketing OS exists to drive awareness, generate attention and buzz, build distinctive brand assets, and win a following that chooses the brand on purpose.
 
-**Allocation.** 80:20 brand to performance. Even with significant funding, paid would likely go to events, collaborations, and creating things — not ads. We may run OOH occasionally.
+**Performance thinking does not steer brand work.** It belongs to the growth team. The marketing focus is brand salience and cohesion.
 
-**Performance thinking does not influence marketing.** It belongs to the growth team. Our focus is brand salience and cohesion.
+**A brand-building success that wouldn't show up in attribution:** A collaboration with a brand the audience admires. A launch people pass around on their own.
 
-**A brand-building success in 2026 that wouldn't show up in attribution:** A collaboration with a brand like Teenage Engineering. A viral launch.
-
-**A fake brand win:** Echo chamber — making us even more popular among AI tech nerds who already love us. The goal is to make their boss love us. And their girlfriend. And their boss's girlfriend.
+**A fake brand win:** An echo chamber. The brand gets more popular with the fans who already love it. The goal is to make their boss love it too, and the people around them.
 
 ---
 
 ## Taste as strategic asset
 
-**Taste defined.** Taste is point of view — the judgment that something belongs. Which idea is worth writing about, which AI tool is worth covering, which guest is worth interviewing, which sentence earns its place, which campaign is worth shipping. Taste is the quality of attention paid to a decision most companies make on autopilot. A high taste level means, by definition, that some people won't "get it." Good.
+**Taste defined.** Taste is point of view — the judgment that something belongs. Which idea is worth writing about, which tool is worth covering, which guest is worth interviewing, which sentence earns its place, which campaign is worth shipping. Taste is the quality of attention paid to a decision most companies make on autopilot. A high taste level means, by definition, that some people won't "get it." Good.
 
-Taste is largely philosophical, and we have a strong, clear philosophy rooted in Dan Shipper's work.
-
-**What Every recognizes first.** The signal under the hype cycle. We are tastemakers because we live in the future and report back. People love our Vibe Checks — they want us to review AI models and workflows the way a critic would a fashion show in the 90s or a film in the Criterion Closet. The cultural shift inside AI that the rest of media writes about six months later starts with Every. If you follow us, you can surf the models with us, learn to work with AI better than everyone else, and articulate the wonder of AI without being a doomer or a utopian.
-
-**What Every refuses even when the market rewards it.** Engagement bait. Generic AI-newsletter format. Naming convention slop ("X 4.0 Changes Everything"). The "10 prompts that will make you rich" register. Performance creative dressed as brand creative. Influencer programs that flatten the publication's voice. Sponsored content that doesn't sound like Every. Pretending to have an opinion on a topic the team hasn't actually worked on.
-
-**The judgment hierarchy.** Editorial first — does the idea hold up. Strategic second — does it advance the brand. Aesthetic third — does it look the way Every looks. Moral fourth — would the team be proud of this in five years. When they conflict, the higher rank wins.
-
-**"This looks like shit" triggers.** Gradients. Cartoonish robot mascots. "AI-powered" badges. Stock photography of people staring at laptops. Three-feature pricing tables. Headlines that start with "Revolutionary." Manifestos with no specifics. Founder pictures with arms crossed. Pastel purple applied to AI products. Drop-shadow chrome. Wordmarks with connector dots. Abstract Lottie animations. Hero copy that ends in a question mark. The word "supercharged."
+**The judgment hierarchy.** Editorial first — does the idea hold up. Strategic second — does it advance the brand. Aesthetic third — does it look the way the brand looks. Moral fourth — would the team be proud of this in five years. When they conflict, the higher rank wins.
 
 **Taste vs. preference.** Taste survives outside the room. If three people who don't know each other independently pick the same option for related reasons, that's taste. If one person likes it and can't say why, that's preference. Preference is a fine starting point. Taste is what's left after pressure-testing.
 
-**Populism vs. friction.** The work should be legible to an ambitious 28-year-old PM at a SaaS company who's never read Every before, and it should reward the reader who keeps coming back. Friction is fine when it earns the second read. Friction for its own sake is bad writing. We maintain our highly technical audience while growing to the AI-curious just beginning their journey. Customers describe Every as a "filter" — above all we are trusted because we are human beings talking about AI in a very human way.
+**Populism vs. friction.** The work should be clear to a smart newcomer who has never seen the brand. It should also reward the reader who keeps coming back. Friction is fine when it earns the second read. Friction for its own sake is bad writing.
 
-**The "too obvious" failure mode.** Sounding like a vendor. Three benefit bullets with sans-serif icons. "Empowering teams to do their best work." Anything that could appear on any AI company's landing page without changing a word. Promoting content from models without disclosing it. Ads that don't make sense for us — think about how The Paris Review is selective about their advertisers, or how Monocle designs most of the ads in their pages. That's our bar.
+**The "too obvious" failure mode.** Sounding like a vendor. Three benefit bullets with sans-serif icons. "Empowering teams to do their best work." Anything that could appear on any competitor's landing page without changing a word.
 
 ---
 
@@ -140,23 +88,19 @@ Taste is largely philosophical, and we have a strong, clear philosophy rooted in
 
 AI is an instrument we play, not an efficiency tool we deploy.
 
-**The fundamental advantage: building the thing while writing about it.** Most marketing is a department writing copy about a product they didn't make and barely use. Every flips that. The same people writing about AI are the people building with AI, and the writing is sharper because of it. The marketing isn't a translation of the work. It's the same act, made public. Dan Shipper calls this "creative alchemy."
+**The advantage isn't speed, personalization, or volume.** Those are the answers a SaaS company gives. The actual advantage is permission to play. A team can build a tool because somebody on the team wants it, put it in front of users, kill it if nothing happens, and keep going if something does. The cost of going from “I want this” to a working thing in the world has collapsed. The advantage is being willing to use that.
 
-**The real advantage isn't speed, personalization, or volume.** Those are the answers a SaaS company gives. The actual advantage is permission to play. Every can build a tool because somebody on the team wants it, put it in front of real users, kill it if nothing happens, and keep going if something does. Every Agent started from work worth improving, not a market-sizing exercise. The cost of going from “I want this” to a working thing in the world has collapsed. The advantage is being willing to use that.
-
-**What we never automate.** The decision to make the thing. The opinion. The willingness to be wrong in public. The first sentence of an essay. The launch line. The headline. The choice of who to interview and why. The risk. Anything that, if it works, becomes part of why Every is Every.
+**What we never automate.** The decision to make the thing. The opinion. The willingness to be wrong in public. The first sentence of an essay. The launch line. The headline. The choice of who to interview and why. The risk. Anything that, if it works, becomes part of why the brand is itself.
 
 **What we aggressively automate.** Everything between the idea and the world. Format adaptation across surfaces. Variant generation under a sharp brief. The unglamorous middle of any production process. The rule: a human had a thought worth having; the instrument extends that thought into more shapes without diluting it. We are the bread in the AI sandwich.
 
 **How AI changes campaign strategy.** It collapses the distance between a hunch and a finished piece. Old strategy: imagine, brief, produce, ship, measure. New strategy: ship a version Wednesday, watch what happens, ship the better version Friday, keep what worked, discard what didn't. Strategy becomes a continuous experiment instead of an annual plan. The campaign is alive while it's running, not finished when it launches.
 
-**What an AI-native launch looks like.** It has play in it. At least one piece of the launch is something only an AI-native team could've made — a small custom agent, an interactive site, a CLI, a generative tool — that the audience can actually touch rather than read about. AI Diplomacy is the model: an Every experiment that turned into 60,000 readers, 50,000 Twitch viewers, and a spinout company because the team thought it'd be fun to make frontier models play a board game against each other. Launches teach the team something a focus group never could because they let people surprise you.
-
-**The products are the OS, not proof of it.** Every Agent handles the connective tissue of running a small ambitious company. The publication is the room where the thinking lands and the audience that closes the loop. Each tool earns its place by making the next piece of work better than the last. Dan's term: “artisanal AI apps.” Small-batch software with a point of view, made by the people who use it.
+**What an AI-native launch looks like.** It has play in it. At least one piece of the launch is something only an AI-native team could've made — a small custom agent, an interactive site, a CLI, a generative tool — that the audience can actually touch rather than read about. Launches teach the team something a focus group never could because they let people surprise you.
 
 **Control points matter more as model capability diffuses.** Model access and temporary
 feature gaps are unstable advantages. When product, enterprise, or brand strategy depends
-on AI, identify the repeated activity Every can improve and the durable interface through
+on AI, identify the repeated activity the brand can improve and the durable interface through
 which that activity passes. Persistent context, permissions, workflow history, trusted
 distribution, shared language, and proprietary evals may strengthen that position, but
 none counts as durable without evidence of repeated use, switching resistance, or customer
@@ -174,48 +118,6 @@ systems of generated text, not essays, campaign lines, or other singular creativ
 **Audience research.** Skip most of it. The audience is in the inbox, the comments, the podcast replies, the Discord. Reading them in real time, in their own words, with an instrument that lets a small team keep up with the volume, is worth more than any survey designed to extract a confirmation. The research is the conversation, ongoing.
 
 **Relationships without being creepy.** Pay attention. Most companies don't actually read what the people in their orbit are saying. The right use of AI is to remember more of it, more carefully, and use that memory to write a better email, a sharper pitch, a reply that proves someone was actually listening. The rule is the same as before AI existed — the relationship is real or it isn't. AI just removes the excuse that there wasn't time.
-
----
-
-## The Every difference
-
-**Every is a media and technology company.** Media supplies judgment, language, and the
-relationship with the customer. Technology turns the work into software and repeatable
-practice. Education builds lasting capability. Community connects the system. Enterprise
-brings it inside companies. The customer buys one clear result from that complex system:
-learning to work with AI as fast as it changes.
-
-**The combination matters.** Every ships software, writes essays, hosts a podcast, runs
-a paid community, teaches, and works inside companies. The work comes from the same
-knowledge system and compounds across surfaces. Closest analogues remain A24, Teenage
-Engineering, and Stripe, but none combines these disciplines around the same customer
-promise.
-
-### What The New Yorker gets right and wrong
-
-**Right:** An editorial voice can compound for a century. Named writers as the masthead. Long-form as a form, not a length. Recurring rituals — the cartoons, the crossword, Talk of the Town, the Festival, the covers — as distinctive brand assets that compound across decades. Subscriber-funded resilience. The fact-checking apparatus as a signal of seriousness. Every should steal the masthead discipline, the recurring rituals (AI & I podcast, the annual essay, Chain of Thought, the model-of-the-year), and the editorial standard.
-
-**Wrong for Every:** The New Yorker writes from a posture of skepticism toward technology and AI. Their voice treats new things as suspicious until proven otherwise. Every is the opposite — inside the thing, building with it, reporting from within. The New Yorker also can't ship software, can't release a tool on a Wednesday. They're a magazine that ports to the internet, not a studio that lives there. The cadence is wrong. The skepticism is wrong. The institutional ownership is the wrong shape. Borrow the masthead-and-ritual layer. Ignore the rest.
-
-### What A24 gets right and wrong
-
-**Right:** Master-brand discipline. The logo on the poster is a reason to show up. Every film, every piece of merch, every zine reinforces "A24" as the source of meaning. They moved from distribution to a $3.5B master brand by treating taste as the moat and merch as a portable billboard. AAA24 membership: quarterly zines, welcome packs, birthday gifts, early-access drops. Stunts over banner ads. They give artists permission to make weird, specific things and sell that permission as a brand. Every should steal the master-brand discipline, the membership infrastructure, the stunts philosophy, and the merch-as-marketing-channel logic.
-
-**Wrong for Every:** A24 curates other people's work. We make our own. Their surface codes (Gen Z, indie horror, lo-fi nostalgia) aren't ours — take the operating posture, not the aesthetic. A24 optimizes for cultural cachet; Every needs to optimize for creative leverage in people's lives — Every Agent can change how a company works, while a Daniels movie cannot. A24 cannot compound its brand into operating tools. Same shape until the audience needs an instrument; A24 stops there, we start there.
-
-### Positioning clarity
-
-**What Every understands about AI that tech media misses.** AI is a creative medium, not a category to cover. Tech media writes about AI like chips — vendor news, benchmarks, funding rounds. Every writes about AI like a magazine writes about an art form: what's it for, who's making the interesting work, what does it feel like, what does it change about being a person. The tech press writes a beat. Every writes the canon.
-
-**What Every understands about software that media companies miss.** Software is a discipline, not a publication extension. Real customers, real bugs, real support, real money on the line every month. Media companies that bolt on software treat it as a marketing gesture. Every treats it as the actual work — the publication makes the software possible, and the software gives the publication new things to write about.
-
-**What Every understands about culture that AI labs miss.** Capability without context is wasted. Labs ship models. Every translates models into something a person can pick up, play with, and use to make their own work better. The labs build the instrument. Every is the studio, the producer, and the magazine that tells you which records are worth listening to. AI is the new keyboard, the new typewriter, the new camera. Every teaches you how to play it well.
-
-**What readers and users should feel Every gives them.** Taste, tools, clarity, status, leverage, companionship, access — in that order. Taste is what makes them subscribe. Tools are what make them stay. Clarity is what makes them recommend Every to a friend. Status is the byproduct.
-
-**The master brand's cultural job.** Be a badge brand. Something covetable, a signal of intellectual curiosity and artistic grace. The place a curious, ambitious person goes to figure out what's worth caring about in AI — and to be handed instruments they can use to make better work. Not a wire service. Not a tool company. The thing in between, with a point of view sharp enough to cut. The studio that hands you the keys and points at the road.
-
-**What would make Every feel like "just another AI newsletter."** Prompt-of-the-week roundups. Founder interviews with no opinion. Tool ranking listicles. "Top 10 AI agents to try this month." Manifestos with no specifics. Software that looks like every other AI product. A press release voice. A brand that could survive a logo swap.
 
 ---
 
@@ -263,7 +165,7 @@ Strong opinions, loosely held.
 
 **We believe** marketing is making the brand more famous and more recognizable to the right people at the right altitude, repeatedly, over years. Building durable demand that the growth team converts.
 
-**We don't believe** marketing is a performance channel, a lead-gen function, a content-calendar discipline, a graphic-design service, brand guidelines as a deliverable, or the org-chart slot under sales. Marketing at Every is distinctly tied to brand-building.
+**We don't believe** marketing is a performance channel, a lead-gen function, a content-calendar discipline, a graphic-design service, brand guidelines as a deliverable, or the org-chart slot under sales. Marketing is distinctly tied to brand-building.
 
 **We believe** creative works when it makes one idea famous, dramatizes instead of explains, builds memory structures, resolves a tension the audience already feels, gives the audience language or status to borrow, compounds across campaigns, and could not have come from any other brand.
 
@@ -275,7 +177,7 @@ Strong opinions, loosely held.
 
 **We believe** AI changes marketing by giving small teams with strong taste the ability to make work at a scale and bar that used to require a building full of people. The medium became playable. The constraint moved from production to judgment. Marketing becomes more like a recording studio than a factory.
 
-**We don't believe** AI changes marketing by doing the same marketing faster, cheaper, or with more personalization tokens. That's the version every B2B SaaS company will run. It's not what Every does and it's not what makes the work matter.
+**We don't believe** AI changes marketing by doing the same marketing faster, cheaper, or with more personalization tokens. That's the version every B2B SaaS company will run. It's not what makes the work matter.
 
 **We believe** taste is the judgment that something belongs. Built through study, repetition, refusal, and willingness to be wrong in public. A muscle, not a vibe.
 
@@ -287,7 +189,7 @@ Brand is a promise. It creates a "smile in the mind."
 
 ## Behavioral integration
 
-Purchasing behavior is irrational and emotional. Marketing and communications are humanities, not science — but they rest on a science of how humans actually decide. Every's marketing acknowledges this rather than pretending buyers run spreadsheets. The behavioral economics canon supplies the operating theory.
+Purchasing behavior is irrational and emotional. Marketing and communications are humanities, not science — but they rest on a science of how humans actually decide. Good marketing acknowledges this rather than pretending buyers run spreadsheets. The behavioral economics canon supplies the operating theory.
 
 The core insight: perception isn't just reality — it's value. A product or service is worth what people are willing to pay for it, and that willingness is almost never logical. The Pepsi Paradox (a 2004 neuroscience study) proved it: in blind taste tests, people showed no strong preference between Coke and Pepsi. But when the Coke brand was revealed, their brains activated reward centers associated with memory and emotion, causing them to dramatically prefer Coke. Branding physically overrides sensory perception. That's not a conscious preference. It's heuristics at work.
 
@@ -301,65 +203,65 @@ Kahneman's *Thinking, Fast and Slow* (2011) frames the brain as two systems. Sys
 
 **The six heuristics marketers must master:**
 
-1. **Availability.** The easier something comes to mind, the more important it feels. Earned media and cultural presence make Every the default reference when someone thinks "AI newsletter" or "AI tools." Coca-Cola's red can works the same way — decades of placement next to burgers, tacos, and ramen made "grab a Coke" feel like instinct, not marketing. For Every, this means consistent visual identity, frequency of quality output, and cultural presence that keeps the brand top of mind.
+1. **Availability.** The easier something comes to mind, the more important it feels. Earned media and cultural presence make a brand the default reference when someone thinks of its category. Coca-Cola's red can works the same way — decades of placement next to burgers, tacos, and ramen made "grab a Coke" feel like instinct, not marketing. In practice, this means consistent visual identity, frequency of quality output, and cultural presence that keeps the brand top of mind.
 
-2. **Representativeness.** A form of stereotyping based on social cues — assuming a person is literary because they wear eccentric clothes and hold a poetry book. Brands that look and feel like "the real thing" from the beginning get tagged as authentic. Every's editorial depth, writer-first culture, and AI-native team signal "this is where the insiders go" to the AI-curious professional. The signal compresses evaluation time: if it looks like the thing, it must be the thing.
+2. **Representativeness.** A form of stereotyping based on social cues — assuming a person is literary because they wear eccentric clothes and hold a poetry book. Brands that look and feel like "the real thing" from the beginning get tagged as authentic. A brand's editorial depth, writer-first culture, and expert team signal "this is where the insiders go" to a curious newcomer. The signal compresses evaluation time: if it looks like the thing, it must be the thing.
 
-3. **Social proof.** People follow the herd — especially when uncertain. Subscriber counts, testimonials, "I read Every" as identity signal. Once one person in a group subscribes, it gives permission to everyone else. The resale feedback loop Supreme built (items flipping at 3x retail became public proof of desirability) is an extreme version of what every subscription brand does with testimonials and social validation.
+3. **Social proof.** People follow the herd — especially when uncertain. Subscriber counts, testimonials, "I read this" as an identity signal. Once one person in a group subscribes, it gives permission to everyone else. The resale feedback loop Supreme built (items flipping at 3x retail became public proof of desirability) is an extreme version of what every subscription brand does with testimonials and social validation.
 
-4. **Anchoring.** The first number shapes all subsequent judgment. Ariely's research on *arbitrary coherence* shows that initial prices, even when set arbitrarily, shape all future willingness to pay. What Every charges first (even in a trial) sets the anchor for the lifetime relationship. Price against the cost of ignorance, not the cost of competitors. A $20/month subscription compared against a $200/month consulting engagement feels like a steal; compared against a free newsletter, it feels expensive. Choose the anchor.
+4. **Anchoring.** The first number shapes all subsequent judgment. Ariely's research on *arbitrary coherence* shows that initial prices, even when set arbitrarily, shape all future willingness to pay. What a brand charges first (even in a trial) sets the anchor for the lifetime relationship. Price against the cost of ignorance, not the cost of competitors. A $20/month subscription compared against a $200/month consulting engagement feels like a steal; compared against a free newsletter, it feels expensive. Choose the anchor.
 
-5. **Scarcity.** When supply is limited, perceived value rises. Supreme turned this into a business model — weekly drops, limited quantities, never restocking. The pattern trained customers' brains: if you don't buy it now, you'll never see it again. For Every, scarcity manifests differently: exclusive content behind the paywall, limited-run camps, subscriber-only product access. The mechanism is the same — restricted availability signals value.
+5. **Scarcity.** When supply is limited, perceived value rises. Supreme turned this into a business model — weekly drops, limited quantities, never restocking. The pattern trained customers' brains: if you don't buy it now, you'll never see it again. For a subscription brand, scarcity looks different: paywalled content, limited-run courses, and subscriber-only product access. The mechanism is the same — restricted availability signals value.
 
-6. **Affect.** Emotional state shapes judgment. People who feel good about a brand evaluate its products more favorably. Every's editorial quality, design standards, and voice create positive affect that bleeds into how readers perceive the software products. A great essay makes Every Agent feel more valuable. This is the halo effect in action — one positive impression colors all other evaluations.
+6. **Affect.** Emotional state shapes judgment. People who feel good about a brand evaluate its products more favorably. A brand's editorial quality, design standards, and voice create positive affect that bleeds into how readers see its products. A great essay makes the software feel more valuable. This is the halo effect in action — one positive impression colors all other evaluations.
 
 ### The canon
 
-Five books form the behavioral economics foundation. Each contributes a distinct layer to how Every thinks about marketing.
+Five books form the behavioral economics foundation. Each contributes a distinct layer to how Marketing OS thinks about marketing.
 
 **_Nudge_ — Richard Thaler & Cass Sunstein.** The most directly applicable book to marketing. Core thesis: the structure of the decision matters more than the information inside it. Thaler and Sunstein call this *choice architecture* — the way options are organized, defaulted, and presented alters behavior predictably, without removing freedom.
 
-Key principles Every applies:
+Key principles to apply:
 - *Defaults are powerful.* People overwhelmingly stick with the pre-selected option. How we set default plans, trial lengths, onboarding states, and notification settings shapes outcomes more than any copywriting.
 - *Make it easy.* If you want to encourage an action, reduce friction. If you want to discourage one, add it. Every piece of sludge (excessive form fields, confusing upgrade flows, buried settings) is a hidden anti-nudge.
 - *Expect error.* Design for the person who skims, clicks the wrong thing, or doesn't read the modal. Forgiving flows convert better than precise ones.
 - *Structure complex choices.* When a decision involves multiple attributes (plan tiers, feature bundles), simplify the comparison. Humans compare what's easily comparable and ignore the rest.
 - *The opposite of a nudge is sludge.* Friction in the wrong place kills desired behavior. Start by removing sludge from the things you want to nudge.
 
-**_Thinking, Fast and Slow_ — Daniel Kahneman.** The theoretical bedrock, discussed above. Additional principles Every applies:
+**_Thinking, Fast and Slow_ — Daniel Kahneman.** The theoretical bedrock, discussed above. Additional principles to apply:
 - *Loss aversion and prospect theory.* Losses hurt roughly twice as much as equivalent gains. People evaluate outcomes as changes from a reference point, not absolute levels. What you miss by not subscribing carries more weight than what you gain by subscribing.
-- *Framing effects.* The same information, presented differently, produces different choices. "90% of readers say Every changed how they use AI" and "1 in 10 readers didn't change" describe the same data but trigger different responses. Always choose the frame.
+- *Framing effects.* The same information, presented differently, produces different choices. "90% of readers say the course changed how they use AI" and "1 in 10 readers didn't change" describe the same data but trigger different responses. Always choose the frame.
 - *WYSIATI (What You See Is All There Is).* People build a coherent story from whatever information is available and rarely ask what's missing. First impressions, above-the-fold content, and opening lines disproportionately shape the entire judgment.
 
 **_Predictably Irrational_ — Dan Ariely.** People aren't randomly irrational — they're predictably irrational in consistent, repeatable ways. The key word is *predictably.* These aren't bugs to fix; they're patterns to design for.
 
-Key principles Every applies:
+Key principles to apply:
 - *Relativity and the decoy effect.* Humans compare things that are easily comparable and skip hard comparisons. Add an inferior version of one option and people flock to the superior version of that same option. Pricing tier design should account for this — the tier you want people to choose needs a comparison that makes it obviously superior to something adjacent.
 - *The power of free (the zero-price effect).* "Free" isn't just a low price — it's a qualitatively different psychological category. People overvalue free offers beyond any rational calculation. But when something is free, social norms (fairness, sharing) replace market norms (self-interest). Free-tier users behave differently from paying users in ways that aren't just about price sensitivity.
-- *Social norms vs. market norms.* When a relationship operates on social norms (community, reciprocity, identity), introducing market norms (transactional language, fine print, aggressive upsells) damages it permanently. Every's editorial relationship with readers runs on social norms. Monetization that feels transactional breaks the contract. The badge brand thesis depends on keeping this in social-norm territory — subscribing as identity, not purchasing as transaction.
-- *Expectations shape experience.* What people expect to experience literally changes what they experience. If readers expect Every to be the most trusted AI source, the content reads better. Brand and positioning aren't just acquisition tools — they shape product satisfaction after purchase.
+- *Social norms vs. market norms.* When a relationship operates on social norms (community, reciprocity, identity), introducing market norms (transactional language, fine print, aggressive upsells) damages it permanently. A publication's relationship with readers runs on social norms. Monetization that feels transactional breaks the contract. A badge brand depends on keeping this in social-norm territory — subscribing as identity, not purchasing as transaction.
+- *Expectations shape experience.* What people expect to experience literally changes what they experience. If readers expect a publication to be the most trusted source, the content reads better. Brand and positioning aren't just acquisition tools — they shape product satisfaction after purchase.
 
 **_Misbehaving_ — Richard Thaler.** Thaler's core argument: real people ("Humans") don't behave like the rational agents ("Econs") that economic models assume. The gap between Humans and Econs is where marketing lives.
 
-Key principles Every applies:
-- *Mental accounting.* People don't treat money as fungible — they assign it to mental categories (entertainment, education, tools, subscriptions) and evaluate spending within those categories. How readers categorize their Every subscription determines what they compare it against and how much they'll pay. The bundle strategy works partly because it collapses multiple mental accounts into one.
+Key principles to apply:
+- *Mental accounting.* People don't treat money as fungible — they assign it to mental categories (entertainment, education, tools, subscriptions) and evaluate spending within those categories. How readers categorize a subscription determines what they compare it against and how much they'll pay. The bundle strategy works partly because it collapses multiple mental accounts into one.
 - *Transaction utility.* Thaler distinguishes *acquisition utility* (value of the thing minus its cost) from *transaction utility* (perceived quality of the deal). A $20/month subscription that readers compare against a $200/month consulting engagement has high transaction utility even if acquisition utility is hard to quantify.
-- *The endowment effect.* People value what they already own more than equivalent things they don't own. Once a subscriber has built a workflow around Every Agent or followed a writer for months, the subscription is “theirs.” Canceling feels like losing something, not stopping a payment. Free trials create ownership before the charge hits.
-- *Status quo bias.* People disproportionately stick with the current state of affairs. Getting someone to switch *to* Every requires overcoming their status quo. The activation energy for that first subscription is the hardest thing.
+- *The endowment effect.* People value what they already own more than equivalent things they don't own. Once a subscriber has built a workflow around a product or followed a writer for months, the subscription is “theirs.” Canceling feels like losing something, not stopping a payment. Free trials create ownership before the charge hits.
+- *Status quo bias.* People disproportionately stick with the current state of affairs. Getting someone to switch *to* a new brand requires overcoming their status quo. The activation energy for that first subscription is the hardest thing.
 - *The sunk cost fallacy.* People continue investing because of past investment, not future returns. This is a retention asset but not one to exploit — retention should be earned by ongoing value.
 
-**_Alchemy_ — Rory Sutherland.** The theoretical backbone of the badge brand thesis. Sutherland's argument: if the problem is psychological, the solution should be psychological. A luxury software subscription doesn't compete on features — it competes on meaning.
+**_Alchemy_ — Rory Sutherland.** The theoretical backbone of any badge brand. Sutherland's argument: if the problem is psychological, the solution should be psychological. A luxury software subscription doesn't compete on features — it competes on meaning.
 
-Sutherland's 11 Rules of Alchemy, and what Every takes from each:
+Sutherland's 11 Rules of Alchemy, and what a brand can take from each:
 
-1. *The opposite of a good idea can also be a good idea.* Conventional logic says make AI tools cheaper and faster. Every charges more and goes deeper. Both can work.
-2. *Don't design for average.* Every serves high-agency, taste-conscious professionals. Specificity beats breadth.
-3. *It doesn't pay to be logical if everyone else is being logical.* Every AI newsletter competes on speed and volume. Every competes on depth and taste. Logical differentiation is a race to the bottom. Psychological differentiation is defensible.
-4. *The nature of our attention affects the nature of our experience.* How someone encounters Every — the design, the framing, the context — shapes how they experience the content.
-5. *A flower is simply a weed with an advertising budget.* The difference between "another AI newsletter" and "the AI publication that smart people read" is entirely constructed through positioning, design, and cultural presence.
+1. *The opposite of a good idea can also be a good idea.* Conventional logic says make tools cheaper and faster. A badge brand can charge more and go deeper. Both can work.
+2. *Don't design for average.* Serve a specific, high-agency audience. Specificity beats breadth.
+3. *It doesn't pay to be logical if everyone else is being logical.* If every rival competes on speed and volume, compete on depth and craft. Logical differentiation is a race to the bottom. Psychological differentiation is defensible.
+4. *The nature of our attention affects the nature of our experience.* How someone encounters a brand — the design, the framing, the context — shapes how they experience the content.
+5. *A flower is simply a weed with an advertising budget.* The difference between "another newsletter" and "the publication that smart people read" is entirely constructed through positioning, design, and cultural presence.
 6. *The problem with logic is that it kills off magic.* Over-rationalizing the brand strips away the irrational appeal that makes it a badge brand. Some decisions should stay intuitive.
 7. *A good guess which stands up to observation is still science. So is a lucky accident.* Not everything needs a hypothesis before testing.
-8. *Test counterintuitive things only because no one else will.* Every's willingness to publish 5,000-word essays in a world of 280-character takes is counterintuitive — and defensible.
+8. *Test counterintuitive things only because no one else will.* Publishing 5,000-word essays in a world of 280-character takes is counterintuitive — and defensible.
 9. *Solving problems using rationality is like playing golf with only one club.* A reader who doesn't subscribe may not need more information — they may need a different frame for the decision.
 10. *Dare to be trivial.* Small details — a perfect subject line, a surprising illustration, a well-chosen word — produce disproportionate effects.
 11. *If there were a logical answer, we would have found it.* The hardest growth problems are solved by reframing the question. Sutherland calls this *psycho-logic*.
@@ -380,20 +282,20 @@ Supreme offered nothing new as a product. The clothes were largely made in China
 
 The cautionary ending matters: when Jebbia left after the acquisition, Supreme instantly stopped being cool. The ruthless editor who instinctively understood that too much product or the wrong partnership could shatter the scarcity and insider heuristics was gone. Under VF, growth targets and portfolio logic seeped into decisions Jebbia would have treated as sacred — store count, category sprawl, collaboration frequency became business tactics instead of brand-building strategy. Tiny, compounding compromises turned a cult into a mere line item. Supreme was sold at a loss in 2024. The heuristics that made it automatic — rare, risky, "for us" — no longer clicked into place. The kids stopped lining up on Lafayette Street.
 
-The lesson for Every: heuristics can be engineered, but only if the vision-keeper who understands the brand's psychological architecture stays in control of the decisions that protect it. You can build a product so inevitable that people's brains will ask for it before they even know why they want it. But the moment the guardian of that inevitability leaves, the architecture starts to crumble.
+The lesson: heuristics can be engineered, but only if the vision-keeper who understands the brand's psychological architecture stays in control of the decisions that protect it. You can build a product so inevitable that people's brains will ask for it before they even know why they want it. But the moment the guardian of that inevitability leaves, the architecture starts to crumble.
 
-### Where behavioral science applies at Every
+### Where behavioral science applies
 
 - *Pricing and packaging* — choice architecture, decoy structures, anchor framing, mental accounting across tiers
 - *Onboarding* — defaults, progressive commitment, reducing friction to first value, creating endowment early
 - *Retention* — endowment and status quo bias, loss framing in churn-prevention, sunk cost awareness
 - *Campaign CTAs* — System 1 language, scarcity cues, social proof placement, frame selection
-- *Product surfaces* — nudges inside Every Agent that reinforce the subscription relationship
+- *Product surfaces* — nudges inside the product that reinforce the subscription relationship
 - *Content strategy* — the halo effect from editorial to product, expectation-shaping through positioning
 - *Community* — maintaining social norms over market norms, protecting the identity relationship
 
 ### Where we reject it
 
-Dark patterns. Artificial urgency. Manipulative countdown timers. Hiding the cancel button. Guilt-tripping churned users. Confirm-shaming ("No thanks, I don't want to be smarter"). Behavioral science explains how decisions happen — it doesn't license exploiting them. Every's brand depends on trust. The social-norm relationship with readers is fragile: one market-norm violation can break it permanently. Any nudge that would embarrass the team in a customer interview is the wrong nudge.
+Dark patterns. Artificial urgency. Manipulative countdown timers. Hiding the cancel button. Guilt-tripping churned users. Confirm-shaming ("No thanks, I don't want to be smarter"). Behavioral science explains how decisions happen — it doesn't license exploiting them. A trusted brand depends on it. The social-norm relationship with readers is fragile: one market-norm violation can break it permanently. Any nudge that would embarrass the team in a customer interview is the wrong nudge.
 
 Executives, founders, and politicians shout about "messaging" and "brand" with little regard for either. They care too much about the data. They don't care enough about desire. The most vital lessons about persuasion lie not in sterile corporate boardrooms but in how humans have always constructed meaning — from symbols, from stories, from society itself. That's the foundation this section stands on.

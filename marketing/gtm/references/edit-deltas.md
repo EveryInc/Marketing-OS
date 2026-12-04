@@ -1,8 +1,7 @@
 # Durable Lessons From GTM Edits
 
-These rules come from repeated corrections during the Thesis and Every Agent planning
-processes. Apply the durable lessons across launches. Keep the project mechanics as
-examples.
+These rules come from repeated corrections during launch planning. Apply the durable
+lessons across launches.
 
 ## Durable rules
 
@@ -12,7 +11,7 @@ examples.
 - Give the campaign a mechanism that can direct many actions.
 - Explain the launch through a causal backbone before writing the calendar.
 - Keep a master GTM plan and a shorter social brief as separate artifacts.
-- Make audience behavior specific. Builders, Operators, Seekers, and Executives may require different movement.
+- Make audience behavior specific. Different audience segments may require different movement.
 - Verify current names, dates, roles, quotes, approvals, and prices.
 - Label derived workback dates as proposals rather than source facts.
 - Use an actual contributor statement when claiming an editorial connection. Accept `N/A`.
@@ -45,8 +44,8 @@ examples.
   the same use case into a concrete first task; preserve the underlying request, action,
   and result across both.
 - Name the customer and first champion separately when they differ.
-- Treat Douglas's edited language as canonical. When he rejects an edit, restore it and
-  propagate the decision through the authorized scope.
+- Treat the operator's edited language as canonical. When they reject an edit, restore it
+  and propagate the decision through the authorized scope.
 - Preserve the owner's own parentheticals, fragments, jokes, and rough one-two-punch
   language when they carry the idea or make it producible. Lines you write on a plan page
   follow `../../../foundation/marketing-os/references/decision-pages.md`: full sentences, no shorthand, no coined segment names.
@@ -71,35 +70,6 @@ examples.
 - Keep strategy, content/social, and creator/community plans separate when each needs its
   own operating detail.
 - Compress only after the ideas are stable. Cut repeated wording, never the idea.
-
-## Thesis-specific examples
-
-Do not turn these into universal requirements:
-
-- Provoke + Promote.
-- “After Automation, ______?”
-- Dan leaning toward provocation and Every leaning toward promotion.
-- A 14-day launch window.
-- Speaker and attendee nominations.
-- Thesis Statements and the conference launching together.
-- TBPN-style speaker cards.
-- Famous bad predictions.
-- Classroom practitioners and education products.
-
-## Every Agent–specific examples
-
-Do not turn these into universal requirements:
-
-- “Make your team AI-native.”
-- “Show, don't tell.”
-- “Every, installed.”
-- The AI ambassador as the first champion.
-- The company agent as the category.
-- Slack as the public work surface.
-- Compound Engineering and compounding as product mechanisms.
-- Separate strategy, content/social, and creator/community one-pagers.
-- September as Agent Month.
-- Creator seeding, token credits, and affiliate mechanics.
 
 ## Durable rules for offer and sale plans
 
@@ -134,7 +104,7 @@ any plan that sets out offers by audience.
 - Focusing on application emails before the launch story is clear.
 - Producing a long social operating manual when the user asked for a brief.
 - Rewriting protected copy.
-- Replacing Douglas's edited line with a smoother paraphrase in the next pass.
+- Replacing the operator's edited line with a smoother paraphrase in the next pass.
 - Making one positioning paragraph repeat the same outcome as audience, mechanism, and
   benefit.
 - Turning a specific product receipt into “real work,” “a hidden issue,” or another vague

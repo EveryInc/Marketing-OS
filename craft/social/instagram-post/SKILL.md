@@ -60,7 +60,7 @@ Brand is resolved dynamically based on what invokes this skill.
 ## Channel-specific notes
 
 - Visual-first platform — copy supports the image, not the other way around
-- Treat format assumptions as hypotheses until Every's own results confirm them
+- Treat format assumptions as hypotheses until the brand's own results confirm them
 - Translate editorial or product material into a native visual idea instead of posting
   a summary card
 - The subscriber path and production cost are part of the deliverable

@@ -58,7 +58,7 @@ Use `evals/cases.json` when revising these interpretation rules.
 |---|---|
 | Build the quarterly Marketing report | `references/quarterly-scorecard.md` |
 | Define attribution, cohorts, CAC, or LTV:CAC | `references/attribution-and-economics.md` |
-| Design or interpret the Every Fame Score | `references/fame-score.md` |
+| Design or interpret the Fame Score | `references/fame-score.md` |
 | Design a control or set a decision gate | `references/experiments-and-decision-gates.md` |
 | Measure a beta, activation loop, or launch cohort | `references/beta-activation.md` |
 | Turn completed work into a decision and durable learning | `references/compound-from-results.md` |

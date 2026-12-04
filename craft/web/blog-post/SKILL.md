@@ -4,7 +4,7 @@ Writes blog posts for content marketing, SEO, and thought leadership on owned we
 
 ## When to invoke
 
-- When drafting a blog post for an Every sub-brand's content strategy
+- When drafting a blog post for a brand or sub-brand's content strategy
 - When writing SEO-driven content that needs to maintain brand voice
 - When producing supporting content around a launch or campaign
 

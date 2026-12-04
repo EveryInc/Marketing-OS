@@ -9,19 +9,19 @@ Do not neutralize the idea to make the brief easier to measure.
 - When developing a social channel, affiliate program, or research franchise
 - When proposing an event, podcast, partnership, or PR initiative
 - When leadership needs an idea expressed as an owned, costed, measurable pilot
-- When a strong creative premise needs an explicit subscriber or Consulting path
+- When a strong creative premise needs an explicit subscriber or services path
 - When several programs need sequencing and investment gates
 
 ## Workflow
 
 1. When supplied, inherit the approved Compound Marketing decision-record version,
    locked decision IDs, protected language, and open questions.
-2. Write the one-sentence ambition in the future tense as a state Every intends to create.
+2. Write the one-sentence ambition in the future tense as a state the company intends to create.
 3. Explain why the idea belongs in the current Marketing strategy.
 4. Name the primary and secondary audiences.
 5. Preserve the creative premise and the operating mechanism.
 6. Define the smallest pilot that can produce a useful result or learning.
-7. Map the subscriber, paid, Consulting, fame, or authority path.
+7. Map the subscriber, paid, services, fame, or authority path.
 8. Name one owner and the necessary support.
 9. Record direct and fully loaded costs, the measurement window, and decision date.
 10. Define scale, revise, or stop before launch.
@@ -35,11 +35,11 @@ conflict visibly open.
 Every brief must answer:
 
 - What future state are we trying to create?
-- Why this idea, for Every, now?
+- Why this idea, for this company, now?
 - Who is it for?
 - What specifically happens?
 - What makes it distinctive?
-- How does attention become a free subscriber, paid subscriber, or Consulting lead?
+- How does attention become a free subscriber, paid subscriber, or services lead?
 - What is the primary metric?
 - Which diagnostic signals explain the result?
 - What does the pilot cost in cash and team time?
@@ -61,7 +61,7 @@ Load `references/template.md` for the working format and
 - Did compression preserve the distinctive mechanism and creative world?
 - Is there one owner?
 - Is the audience explicit?
-- Is the subscriber or Consulting path visible?
+- Is the subscriber or services path visible?
 - Does the brief name and preserve every inherited locked decision that governs it?
 - Is the primary metric different from the diagnostic signals?
 - Are cost and capacity included?

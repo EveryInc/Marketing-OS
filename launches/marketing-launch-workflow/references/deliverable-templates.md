@@ -72,7 +72,7 @@ populate it for the launch at hand.
 
 ### Midday wave (12–1 PM ET)
 
-**Post 4 — @every (X)**
+**Post 4 — @[parent brand] (X)**
 > [actual copy]
 
 **Post 5 — [Founder] (X)**
@@ -86,7 +86,7 @@ populate it for the launch at hand.
 **Post 7 — [Founder] (LinkedIn)**
 > [actual copy]
 
-**Post 8 — [Douglas] (X)**
+**Post 8 — [Head of marketing] (X)**
 > [actual copy]
 
 ### Day 2+ content
@@ -118,7 +118,7 @@ populate it for the launch at hand.
 
 ---
 
-## Notes for Douglas
+## Notes for the operator
 
 [Strategic recommendations, open questions, dependencies.]
 ```
@@ -128,7 +128,7 @@ populate it for the launch at hand.
 ```markdown
 # [Product] [Launch Type] — Email Options
 
-[Context sentence.] Three options with different lead angles. All follow Every email
+[Context sentence.] Three options with different lead angles. All follow the brand's email
 craft rules: product launch mode, 250–400 words, declarative subjects, no hype words,
 action-verb CTAs.
 

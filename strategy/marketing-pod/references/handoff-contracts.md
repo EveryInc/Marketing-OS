@@ -4,7 +4,7 @@ Use these contracts to prevent context loss, authority drift, duplicate work, an
 outputs across a multi-agent run.
 
 In conversation, call these the **shared brief** and **agent assignments**. “Project
-packet” and “work order” are precise internal labels for logs and templates; Douglas
+packet” and “work order” are precise internal labels for logs and templates; the operator
 does not need to use or remember them.
 
 ## Contents

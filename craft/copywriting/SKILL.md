@@ -5,7 +5,7 @@ description: Draft original brand and marketing copy using a clear audience desi
 
 # Copywriting
 
-Every's general copywriting skill. Writes original marketing copy grounded in whichever
+The general copywriting skill. Writes original marketing copy grounded in whichever
 brand-voice and positioning are loaded dynamically at invocation. This is the workhorse
 craft skill — channel-specific skills (launch-email, linkedin-post, etc.) handle format,
 but copywriting handles the fundamentals of writing well for brands.
@@ -20,7 +20,7 @@ Copywriting uses the following references:
 
 ### references/principles.md
 The copywriting principles we hold — synthesized from the creative canon in marketing-os.
-The non-negotiable standards for how Every writes.
+The non-negotiable standards for how the brand writes.
 
 ### references/formats.md
 Format guidance — long vs. short, headline vs. body, manifesto vs. product copy. How

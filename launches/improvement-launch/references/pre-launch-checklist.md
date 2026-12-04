@@ -31,7 +31,7 @@ based on actual launch retrospectives.]*
 - [ ] All links in assets are live and point to the right destinations
 - [ ] Any product screenshots or visuals are current and accurate
 
-*[To be populated: asset-specific checklist items for the specific channels Every uses
+*[To be populated: asset-specific checklist items for the specific channels the team uses
 for improvement launches, based on actual launch retrospectives.]*
 
 ---
@@ -43,7 +43,7 @@ for improvement launches, based on actual launch retrospectives.]*
 - [ ] Social accounts are logged in and ready
 - [ ] Scheduled sends are confirmed if scheduling ahead
 
-*[To be populated: Every-specific distribution list names, segment definitions, and
+*[To be populated: the team's distribution list names, segment definitions, and
 account access checklist, to be added once launch operations are standardized.]*
 
 ---
@@ -83,6 +83,6 @@ Any section incomplete:
 **No-go conditions** (conditions under which the launch must be postponed regardless
 of other readiness):
 
-*[To be populated: specific no-go conditions for Every's improvement launches, based
+*[To be populated: specific no-go conditions for the team's improvement launches, based
 on actual launch retrospectives — e.g., product issue discovered after asset freeze,
 key distribution list not ready, etc.]*

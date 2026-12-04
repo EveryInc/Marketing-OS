@@ -27,7 +27,7 @@ an account of how the world has changed in a way that makes this product's momen
 A product without a why-now is early or miscalibrated. A product with a strong why-now
 is inevitable.
 
-**Why us**: what does Every, and specifically the team that built this product, know or
+**Why us**: what does the company, and specifically the team that built this product, know or
 have that makes us the right builder? Credibility claims here must be specific and
 falsifiable. General claims about passion or mission are not credibility; they are
 noise. The why-us should point to observable evidence: prior work, demonstrated
@@ -104,7 +104,7 @@ A new-product launch coordinates the following channel skills:
 - `strategy/messaging-architecture`
 - `marketing/gtm`
 - `marketing-science/brand-equity` (for new sub-brands — equity framework informs how
-  the product is positioned relative to Every master brand)
+  the product is positioned relative to the parent brand)
 
 ## Quick checklist
 

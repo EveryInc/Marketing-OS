@@ -1,6 +1,6 @@
 # Audience Definition
 
-How we define audiences at Every — the distinction between ICPs (ideal customer profiles)
+How to define audiences — the distinction between ICPs (ideal customer profiles)
 and archetypes, when to use each, and how they work together.
 
 ---

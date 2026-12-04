@@ -50,7 +50,7 @@ def run_record(
             {
                 "id": "D1",
                 "decision": "Lead with the customer problem.",
-                "owner": "Douglas",
+                "owner": "Operator",
                 "source": "approved strategy",
                 "status": "locked",
                 "applies_to": ["strategy_to_market"],
@@ -82,7 +82,7 @@ def run_record(
             "independent_operator": independent_operator,
             "artifact_fidelity_verified": artifact_fidelity_verified,
             "artifact_fidelity_verifier": (
-                "Douglas" if artifact_fidelity_verified else None
+                "Operator" if artifact_fidelity_verified else None
             ),
         },
         "proof": {

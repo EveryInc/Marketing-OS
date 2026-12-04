@@ -87,24 +87,22 @@ short public entries; the legacy layout above remains a useful specialist conven
 
 ## Brand Voice
 
-Every's own brand voice and positioning, including Every Agent, are kept in a private
-workspace, not in this public repo.
+A brand's own voice and positioning live in that brand's private workspace, not in this
+public repo. The operator profile's private source map names where they are (see
+`foundation/marketing-os/references/operator-context.md`). Below, `brand-voice/{relevant brand}`
+and `positioning/{relevant brand}` mean those private files. A blank
+[brand profile](foundation/marketing-os/templates/brand-profile.md) and
+[operator profile](foundation/marketing-os/templates/operator-profile.md) show what to fill in.
 
-All brand-voice skills load:
+A brand-voice file loads:
   - foundation/marketing-os (the voice OS)
-
-    brand-voice/proof
-    brand-voice/sparkle
 
 ## Positioning
 
-All positioning skills load:
+A positioning file loads:
   - foundation/marketing-os
   - marketing-science/archetyping
   - marketing-science/research
-
-    positioning/proof
-    positioning/sparkle
 
 ## Strategy
 
@@ -159,7 +157,7 @@ All positioning skills load:
       - marketing-science/measurement
       - launches/claims-clearance
       - positioning/{relevant brand}, brand-voice/{relevant brand}, and assigned craft skills
-      Orchestrates role-bounded agent waves while Douglas remains the manager.
+      Orchestrates role-bounded agent waves while the operator remains the manager.
       Workers never delegate, and pod maturity is measured by accepted work and review burden.
 
 ## Marketing
@@ -386,7 +384,7 @@ Each tier orchestrates a specific set of craft skills:
 
 
     launches/marketing-launch-workflow
-      Douglas's end-to-end execution layer. Sits on top of the three tier
+      The end-to-end launch execution layer. Sits on top of the three tier
       skills and adds the actual deliverable sequence, web copy workflow,
       design brief flow, and approval process.
       Additional dependencies:
