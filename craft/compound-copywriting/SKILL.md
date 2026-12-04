@@ -395,8 +395,8 @@ Load `foundation/marketing-os/references/learning-loop.md` and
 ruling, a pattern supported by two independent tasks, credible causal evidence, or a
 factual correction. Update the narrowest authority:
 
-- Brand-specific language or behavior → `brand-voice/{brand}`
-- Durable product or audience truth → `positioning/{brand}`
+- Brand-specific language or behavior → the voice section of the private brand profile
+- Durable product or audience truth → the positioning section of the private brand profile
 - General line craft → `craft/copywriting`
 - Editing and delta interpretation → `craft/editing`
 - Channel behavior → the relevant channel skill
