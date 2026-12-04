@@ -32,6 +32,13 @@ A profile uses these headings, in this order. Any may be empty.
 - Recurring mistakes, each with the check that now catches it
 - Open questions, with the default in use until the operator rules
 
+## Start your own
+
+Copy [the blank operator profile](../templates/operator-profile.md) and
+[the blank brand profile](../templates/brand-profile.md), fill them in, and keep them
+outside this repository. The brand profile holds your positioning, voice and visual
+identity; the operator profile points to it.
+
 ## Precedence
 
 1. The operator's instruction in the current conversation.

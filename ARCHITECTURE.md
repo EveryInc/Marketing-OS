@@ -90,7 +90,9 @@ short public entries; the legacy layout above remains a useful specialist conven
 A brand's own voice and positioning live in that brand's private workspace, not in this
 public repo. The operator profile's private source map names where they are (see
 `foundation/marketing-os/references/operator-context.md`). Below, `brand-voice/{relevant brand}`
-and `positioning/{relevant brand}` mean those private files.
+and `positioning/{relevant brand}` mean those private files. A blank
+[brand profile](foundation/marketing-os/templates/brand-profile.md) and
+[operator profile](foundation/marketing-os/templates/operator-profile.md) show what to fill in.
 
 A brand-voice file loads:
   - foundation/marketing-os (the voice OS)
