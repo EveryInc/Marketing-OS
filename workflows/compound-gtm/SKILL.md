@@ -12,6 +12,9 @@ for the selected launch tier and deliverable. There is one GTM implementation, n
 Read `../../foundation/marketing-os/SKILL.md` first and follow its Start steps, which load
 the operator's private profile. Treat it as foundation, not as a request to restart work.
 
+Paths written from the repository root, such as `craft/copywriting/SKILL.md`, resolve
+from the MarketingOS folder two levels above this file, not from the user's project.
+
 Inherit the approved audience, promise, offer, proof, protected wording, and open decisions.
 Use `../../foundation/marketing-os/references/task-context.md` for substantive briefs,
 changed direction, or handoffs; preserve the implementation's tier and approval gates.

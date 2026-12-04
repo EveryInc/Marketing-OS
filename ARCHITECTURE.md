@@ -1,4 +1,4 @@
-# Marketing OS — Workflow Architecture
+# MarketingOS — Workflow Architecture
 
 ## Public interface
 
@@ -27,8 +27,10 @@ root to select work. This prevents root-to-workflow-to-root recursion.
 
 ## What a host lists
 
-Five files declare a skill `name`, so a host lists five entries: the front door
-(`SKILL.md`) and the four workflows. Every other `SKILL.md` is a file those five load. It
+Five files declare a skill `name`: the front door (`SKILL.md`) and the four workflows.
+A plugin install lists the four workflows. A copy of the repository lists the front door
+on hosts that read only the top `SKILL.md` of a folder, such as Claude Code, and all five
+on hosts that search subfolders. Every other `SKILL.md` is a file those five load. It
 has no YAML metadata, and its first line under the title says what it is for. Paths do not
 change when a skill is listed or loaded, so saved links and run records keep working.
 `scripts/validate_release.py` fails if any other `SKILL.md` declares a name, and
@@ -488,3 +490,137 @@ gets fixed.
 `docs/cases/` is never part of the dependency graph. A case may preserve necessary
 historical evidence, but no `SKILL.md` may load it by default or treat it as current
 project guidance.
+
+---
+
+## Maintaining MarketingOS
+
+### How the workflows work together
+
+These are independent entry points, not four mandatory stages. The foundation coordinates
+them for larger projects using one approved brief or decision record. Each uses the same
+[learning protocol](foundation/marketing-os/references/compound-workflows.md): make,
+review, capture a supported correction, apply it to fresh work, and check the result.
+
+The theoretical foundation and specialist guidance remain intact.
+`strategy/compound-marketing` stays available as the legacy end-to-end coordinator;
+existing specialist paths and saved run records continue to work.
+
+### Install details and release checks
+
+There are two ways to install, described in the README: the Claude Code plugin, which
+lists the four workflows, and a copy of the whole repository, which lists the front door
+(`SKILL.md`). Pick one; doing both lists the workflows twice. Either way, keep the
+repository whole: a workflow folder copied on its own cannot find the shared files it
+loads. Paths written from the repository root, such as `craft/copywriting/SKILL.md`,
+resolve from this folder, not from the user's project. Other `SKILL.md` files load
+through the workflows; they are not installed on their own.
+
+Git is needed for the copy install and for release checks. Python 3.10+ is needed only
+for release checks and packaging. From the repository root:
+
+```sh
+python3 scripts/validate_release.py
+python3 scripts/validate_release.py --zip dist/every-marketing-os.zip
+```
+
+Before a release, also check every line of every release file against your own list of
+names that must stay private. Keep that list outside this repository:
+
+```sh
+python3 scripts/validate_release.py --private-terms /path/to/private-terms.txt --all-files
+```
+
+The ZIP includes the complete release candidate and excludes ignored private notes,
+local integration settings, and generated output. Untracked, nonignored additions are
+included, so review the candidate before publishing. Checks cover local references,
+JSON, public entry metadata, and selected privacy patterns; they do not certify the
+absence of sensitive material or prove better marketing outcomes.
+
+Slack, Notion, Google Drive, Kit, and specialist reviewers are optional host capabilities,
+not bundled connections. Without them, use supplied sources, identify missing evidence,
+and continue independent work. Product scaffolds remain explicitly unfinished.
+
+Routing regression scenarios live in [workflows/evals/routing-cases.json](workflows/evals/routing-cases.json).
+They complement the foundation smoke cases; synthetic checks do not establish market results.
+
+### Repository map
+
+The four public workflows use these six supporting families. A brand's own voice, positioning and
+audiences are not in this repo. The brand keeps them privately, and the operator profile
+says where.
+
+1. **foundation/** — The marketing doctrine, canon, operating frameworks,
+   collaboration rules, and native-document editing protocol
+2. **strategy/** — Compound Marketing, Compound Brand, messaging architecture,
+   measurable program briefs, and executive one-pagers
+3. **craft/** — Verbal identity, art direction, generated video, copywriting, Compound Copywriting,
+   editing, naming, PR,
+   social, email, web, and long-form execution
+4. **launches/** — The canonical launch process, launch calendar, brief, GTM strategy,
+   claims clearance, wireframing, email flows, and three launch tiers, each using the
+   channel skills listed under Launches below
+5. **marketing-science/** — Research, audience archetypes, brand equity, messaging
+   evidence, attribution, Fame Score, cohort economics, and results compounding
+6. **marketing/** — Integrated GTM planning that turns approved strategy, sources, and
+   campaign decisions into executable artifacts
+
+Optional historical cases live in `docs/cases/`. Skills never load them by default.
+
+### What belongs in MarketingOS
+
+MarketingOS stores reusable methods: how to turn context into strategy, execute a
+launch, build a GTM plan or recurring program, measure the result, and compound the
+learning.
+
+It does not store active roadmaps, launch briefs, campaign concepts, current rosters,
+temporary claims, prices, budgets, embargoes, or project calendars. Durable positioning
+and voice live in the brand's private profile, and only after they have been ruled as canon.
+
+Project work can change the OS when the operator explicitly makes the learning a standard,
+the pattern succeeds across multiple relevant projects, or unusually strong evidence
+supports a bounded rule. Otherwise the learning stays with the project or in an optional
+case.
+
+### What is finished
+
+The four-workflow interface organizes existing capabilities; it does not establish new
+performance claims or promote unfinished specialist skills to production-ready status.
+
+Ready for structured use:
+
+- Audience, positioning, voice, and brand-architecture methods
+- Evidence-led research, competitive auditing, and positioning matrices
+- Compound Brand strategy through verbal identity and art direction
+- Messaging architecture, proof standards, and evidence banks
+- Canonical launch planning, GTM strategy, claims clearance, and channel production
+- Program briefs with owners, costs, conversion paths, and investment gates
+- PR and Instagram planning tied to authority and audience growth
+- Executive one-pagers for 10- to 15-minute leadership reviews
+- Marketing measurement across sourced audience growth, cohorts, CAC, LTV:CAC, a fame
+  score, authority, and demand for services
+- Compounding from the operator's edits and from campaign results without importing project
+  details into unrelated work
+- Optional marketing pods that run research, operations, production, QA, and measurement
+  as bounded agent roles while the operator keeps strategic and creative control
+- A Compound Marketing golden path with decision records, run records, cross-stage
+  fidelity checks, and an explicit proof standard
+- Compound Copywriting beta that interviews incomplete briefs, routes by persuasion job,
+  selects one copywriter review lens, turns human edits into bounded project instructions,
+  and tests transfer while preserving human creative control
+
+Still in development:
+
+- Product-specific positioning and voice where source documents have not been ruled
+- Several execution-channel skills that remain explicit scaffolding
+- More forward tests and comparative evaluations
+- Live Compound Copywriting baselines and transfer evidence across comparable copy tasks
+- Live data integrations for repeatable quarterly reporting
+- A prospective comparable second run and independent teammate rerun required for a
+  publishable compounding claim
+
+The two recorded cases, a brand book and a GTM plan, are retrospective baselines. They pass the
+structural record checks and intentionally report `proof_ready: false`; neither recorded
+enough prospective evidence to prove compounding.
+
+Files marked `## To do` are scaffolding, not authoritative product or channel guidance.

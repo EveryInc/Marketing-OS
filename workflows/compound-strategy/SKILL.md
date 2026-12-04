@@ -11,7 +11,8 @@ is needed. Do not turn a settled brief into another strategy exercise.
 
 ## Start at the unresolved decision
 
-Read `../../foundation/marketing-os/SKILL.md` as foundation, not as a request to restart
+Read `../../foundation/marketing-os/SKILL.md` first and follow its Start steps, which load
+the operator's private profile. Treat it as foundation, not as a request to restart
 routing. For strategic decisions, read its method and collaboration references; an exact
 scoped correction inherits the approved strategy. Use `../../foundation/marketing-os/references/task-context.md`
 for the brief and any clean handoff. Before choosing a framework, run the opening pass in
@@ -32,7 +33,8 @@ Choose only the needed specialist:
 | Choose or scope a recurring program | `strategy/program-brief` |
 | Concise executive decision | `strategy/one-pager` |
 
-Paths in this table are repository-relative; read the selected `SKILL.md`. Missing or
+Paths in this table resolve from the MarketingOS folder two levels above this file, not
+from the user's project; read the selected `SKILL.md`. Missing or
 scaffolded brand modules are not evidence. Use current approved sources and name gaps.
 
 Lock the diagnosis, audience, desired change, guiding choice, value or offer, proof,
