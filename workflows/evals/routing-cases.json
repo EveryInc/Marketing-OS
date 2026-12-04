@@ -11,6 +11,11 @@
     {"id": "standalone-measurement", "request": "Review our campaign KPIs without revising the strategy or copy.", "expected": ["Use the shared measurement specialist", "No fifth public workflow", "No mandatory launch or copywriting process"]},
     {"id": "one-pager", "request": "Turn the approved plan into a one-page summary for the people who approve the budget.", "expected": ["Use foundation decision-pages rules", "Run the handoff review before the first version", "Open on the insight with its data"]},
     {"id": "first-sales-email", "request": "Write the first email offering a team plan to readers at one company.", "expected": ["Use marketing/gtm/references/offers.md", "The first message carries the offer, the price and who pays", "Say whether it is a sales or a relationship email"]},
-    {"id": "campaign-plan-page", "request": "Build the campaign plan page from the brief.", "expected": ["Use marketing/gtm/references/plan-build.md", "Write the brief inventory first", "Run check_plan_page.py with zero errors before publishing"]}
+    {"id": "campaign-plan-page", "request": "Build the campaign plan page from the brief.", "expected": ["Use marketing/gtm/references/plan-build.md", "Write the brief inventory first", "Run check_plan_page.py with zero errors before publishing"]},
+    {"id": "named-reviewer", "request": "Run an Ogilvy review on this product page copy.", "expected": ["Compound Copywriting", "Load craft/copywriting-ogilvy through craft/compound-copywriting", "The reviewer is not a separate skill the user installs"]},
+    {"id": "press-pitch-check", "request": "Check this press pitch before we send it to a reporter.", "expected": ["Compound Copywriting", "Use craft/pr-check", "Do not send"]},
+    {"id": "launch-email-sequence", "request": "Plan the launch email sequence from the approved GTM plan.", "expected": ["Compound GTM", "Use launches/launch-email-flows", "Route the drafts through the email reviewer before any send"]},
+    {"id": "generated-video-ad", "request": "Make a short ad from generated footage for the approved concept.", "expected": ["Compound Art Direction", "Use craft/genai-video", "Copywriting owns the script"]},
+    {"id": "paid-ads-test", "request": "Set up a small paid test for the approved offer.", "expected": ["Compound GTM", "Use marketing/performance", "Size the test before promising a result"]}
   ]
 }

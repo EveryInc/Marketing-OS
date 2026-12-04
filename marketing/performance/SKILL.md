@@ -1,9 +1,6 @@
----
-name: performance-marketing
-description: Plan, run, and read a paid acquisition test that is judged on paying customers. Use for ad budgets, channel and creative tests, tracking readiness, spend rules, and the campaign tracker. Beta until one campaign has run through it.
----
-
 # Performance Marketing
+
+*A MarketingOS workflow loads this file; it is not called on its own. Plan, run, and read a paid acquisition test that is judged on paying customers. Use for ad budgets, channel and creative tests, tracking readiness, spend rules, and the campaign tracker. Beta until one campaign has run through it.*
 
 Spend money to find paying customers, and learn what one costs. This skill sits under
 Compound GTM. It inherits the approved audience, offer, and prices; it does not set them.

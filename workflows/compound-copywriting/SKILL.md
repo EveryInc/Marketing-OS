@@ -10,7 +10,11 @@ Make the approved idea work in words. Read and execute
 interview, concept, drafting, reviewer, and copy-learning workflow; this entry does not
 replace its rules or evaluations.
 
-Use only the necessary channel, editing, voice, and review specialists. Ogilvy, Wieden,
+Use only the necessary channel, editing, voice, and review specialists. Channel and
+format specialists that are easy to miss: `craft/email/transactional/SKILL.md`,
+`craft/social/substack-note/SKILL.md`, `craft/web/blog-post/SKILL.md`,
+`craft/web/homepage/SKILL.md`, `craft/naming/SKILL.md`, and `craft/pr-check/SKILL.md`
+for a press pitch before it is sent. Ogilvy, Wieden,
 Halbert, and Robinson remain internal review lenses, with one selected by the copy's job.
 For a final whole-email-campaign audit, use `craft/email-final-pass` when available in
 the checkout; do not claim that named audit ran if it is unavailable. A narrow sentence

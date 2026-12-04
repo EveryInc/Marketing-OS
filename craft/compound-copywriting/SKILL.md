@@ -1,9 +1,6 @@
----
-name: compound-copywriting
-description: "Route brand and marketing copy through the smallest useful workflow: interview an incomplete brief, identify the persuasion job, develop a concept, draft, select one copywriter reviewer, and compound from meaningful edits when useful."
----
-
 # Compound Copywriting
+
+*A MarketingOS workflow loads this file; it is not called on its own. Route brand and marketing copy through the smallest useful workflow: interview an incomplete brief, identify the persuasion job, develop a concept, draft, select one copywriter reviewer, and compound from meaningful edits when useful.*
 
 Compound Copywriting is the orchestration layer for persuasive brand writing. It finds the
 user's actual starting point, establishes only the missing parts of the brief, identifies

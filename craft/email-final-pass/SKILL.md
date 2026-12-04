@@ -1,9 +1,6 @@
----
-name: email-final-pass
-description: Audit an entire email campaign before final edits. Review current strategy, Notion and Slack decisions, reviewer comments, Kit performance, copy, cadence, and assets; return no more than 10 recommendations, obtain any missing approval, and apply authorized changes.
----
-
 # Email Final Pass
+
+*A MarketingOS workflow loads this file; it is not called on its own. Audit an entire email campaign before final edits. Review current strategy, Notion and Slack decisions, reviewer comments, Kit performance, copy, cadence, and assets; return no more than 10 recommendations, obtain any missing approval, and apply authorized changes.*
 
 Make the campaign more persuasive, useful, and likely to convert. Review the whole
 recipient experience before polishing individual sentences. Keep recommendations

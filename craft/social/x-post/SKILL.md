@@ -1,9 +1,6 @@
----
-name: x-post
-description: Draft brand posts and threads for X with a distinct idea, platform-fit proof, and an action matched to the post's job.
----
-
 # Social — X Post
+
+*A MarketingOS workflow loads this file; it is not called on its own. Draft brand posts and threads for X with a distinct idea, platform-fit proof, and an action matched to the post's job.*
 
 Writes posts for X (Twitter) for launches, engagement, and brand presence.
 

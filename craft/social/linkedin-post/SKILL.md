@@ -1,9 +1,6 @@
----
-name: linkedin-post
-description: Draft LinkedIn brand, launch, and thought-leadership posts with a clear professional situation, distinctive point of view, and credible evidence.
----
-
 # Social — LinkedIn Post
+
+*A MarketingOS workflow loads this file; it is not called on its own. Draft LinkedIn brand, launch, and thought-leadership posts with a clear professional situation, distinctive point of view, and credible evidence.*
 
 Writes LinkedIn posts for product launches, thought leadership, and brand building.
 

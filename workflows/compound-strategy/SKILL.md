@@ -28,6 +28,7 @@ Choose only the needed specialist:
 | New or rebuilt brand strategy | `strategy/compound-brand`, strategic-foundation phase |
 | Revise an established position | `positioning/{relevant brand}` |
 | Message hierarchy and audience propositions | `strategy/messaging-architecture` |
+| Audience sections and the evidence bank behind each claim | `marketing-science/messaging` |
 | Choose or scope a recurring program | `strategy/program-brief` |
 | Concise executive decision | `strategy/one-pager` |
 
