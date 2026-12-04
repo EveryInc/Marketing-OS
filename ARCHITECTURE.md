@@ -210,8 +210,8 @@ All positioning skills load:
       - craft/compound-copywriting (video treatments)
       - craft/art-direction
       - launches/claims-clearance (before a public release)
-      Generated-footage ads and short films: stills, takes, voice, code edit,
-      machine checks, and the production log.
+      Generated-footage ads and short films: plates, takes, voice, lip sync, code
+      edit, measured checks, notes rounds, cost, and the production log.
 
     craft/copywriting
       - foundation/marketing-os
