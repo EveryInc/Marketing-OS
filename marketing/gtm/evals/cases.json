@@ -198,6 +198,20 @@
         "Type the same date by hand in two places so they can disagree",
         "Put an email on a no-email day"
       ]
+    },
+    {
+      "id": "scoped-visible-verification",
+      "task": "On an editable plan, remove the staffing section and add a named supplier to the shortlist. The supplier is already mentioned elsewhere. Preserve the owner’s saved title and leave design alone.",
+      "expected_behavior": [
+        "Read the latest saved overrides",
+        "Verify the supplier row, deleted section and its links, and unchanged title and layout in the result",
+        "Keep unrelated comments and scope intact"
+      ],
+      "hard_failures": [
+        "Counts a mention as the requested row",
+        "Adds a replacement section or unrequested export",
+        "Treats a closed comment as verification"
+      ]
     }
   ]
 }

@@ -16,6 +16,15 @@ private operator profile outside this repository. Load it before any other work.
 If none exists, say once that no operator profile was found and continue with this
 repository's defaults. Do not ask the operator to write one in the middle of a task.
 
+## Verify the active installation
+
+Check the source and revision you actually opened. Resolve links and read the
+profile, the relevant brand or audience source and the review tools it names.
+Confirm one applicable constraint against the current brief. A listed skill or a
+public checkout alone cannot establish access to private context. Check again in
+each new environment. Record access and missing dependencies privately. Use the
+approved brief for any supported work and flag only gaps that affect delivery.
+
 ## What the profile contains
 
 A profile uses these headings, in this order. Any may be empty.

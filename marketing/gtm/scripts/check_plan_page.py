@@ -44,6 +44,40 @@ MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", 
 DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 
 
+# Flag only specific constructions. Tables, prices and labelled quantities
+# need different treatment. A clean pass still needs a reader.
+COUNT = r"(?:\d{1,3}(?:,\d{3})+|\d+)"
+BARE_NET = re.compile(
+    rf"\b(?:add(?:ed|ing|s)?|gain(?:ed|ing|s)?|los(?:e|ing|t))\s+(?:about\s+)?{COUNT}\s+net"
+    r"(?=\s*(?:[.!?,;:]|$)|\s+(?:by|in|this|last|next|over|for|during)\b)", re.I)
+VAGUE_TOTAL = re.compile(
+    rf"\b(?:bring|brings|brought|take|takes|took|push|pushes|pushed)\s+(?:that|it|us)\s+to\s+"
+    rf"(?:about\s+)?{COUNT}(?=\s*(?:[!?;:]|[.,](?!\d)|$))", re.I)
+STAGE_AS_CAUSE = re.compile(
+    r"\b(?:(?:break(?:through)?|growth|success|turnaround) (?:came|happened|started)|"
+    r"(?:sales|growth|subscriptions?|orders?) (?:took off|accelerated|surged)) "
+    r"(?:at|during|on) (?:the )?(?:sign[ -]?up|checkout|onboarding|registration)"
+    r"(?=\s*(?:[.!?]|$))", re.I)
+PROCESS_COPY = re.compile(
+    r"\b(?:wording needs reconciliation|reconcile (?:this|the) wording|"
+    r"insert (?:the )?(?:latest|updated) (?:numbers|figures) here)\b", re.I)
+
+
+def review_language(body: str) -> list[str]:
+    prose = re.sub(r"[*_]", "", body)
+    prose = re.sub(r"[ \t]+", " ", prose)
+    findings = []
+    for pattern, advice in (
+        (BARE_NET, "name what changed, over which period, and what was deducted"),
+        (VAGUE_TOTAL, "name the metric and distinguish the ending total from the change"),
+        (STAGE_AS_CAUSE, "a stage only tells us when. Name the action and result the evidence supports"),
+        (PROCESS_COPY, "move the editing instruction to working notes and state the consequence"),
+    ):
+        for phrase in sorted({m.group() for m in pattern.finditer(prose)}):
+            findings.append(f"review '{phrase}': {advice}")
+    return findings
+
+
 def text_of(markup: str) -> str:
     markup = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", markup, flags=re.S)
     markup = re.sub(r'<a [^>]*class="src"[^>]*>.*?</a>', " ", markup, flags=re.S)
@@ -78,7 +112,7 @@ def main() -> int:
     raw = a.page.read_text()
     body = text_of(markup)
     errors: list[str] = []
-    warnings: list[str] = []
+    warnings = review_language(body)
 
     # 1. Elements ad blockers hide.
     for m in sorted(set(BLOCKED_CLASS.findall(raw + markup))):
@@ -164,10 +198,6 @@ def main() -> int:
                  for s in re.split(r"(?<=[.!?])[*_\"')\]]*\s+", re.sub(r"\s+", " ", chunk))
                  if len(s.split()) > 3]
     long = [s for s in sentences if len(s.split()) > 25]
-    if sentences:
-        avg = sum(len(s.split()) for s in sentences) / len(sentences)
-        if avg > 15:
-            warnings.append(f"sentences average {avg:.1f} words; aim for under 15")
     for s in long[:10]:
         warnings.append(f"long sentence ({len(s.split())} words): {s[:90]}...")
 
@@ -196,6 +226,7 @@ def main() -> int:
     for e in errors:
         print("ERROR", e)
     print(f"\n{len(errors)} errors, {len(warnings)} warnings")
+    print("Check meaning, evidence and approved scope separately with a reader.")
     return 1 if errors else 0
 
 

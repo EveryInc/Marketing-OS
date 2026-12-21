@@ -98,6 +98,32 @@ class PlanPageChecks(unittest.TestCase):
         result = self.run_check(page)
         self.assertNotIn("long sentence", result.stdout)
 
+    def test_short_sentences_can_hide_what_changed(self) -> None:
+        for sample in ("We added **3,400 net**. Tests bring that to 4,200.",
+                       state_page("<p>We gained <b>370</b> net last month.</p><p>This takes us to 600.</p>")):
+            with self.subTest(sample=sample):
+                result = self.run_check(sample)
+                self.assertEqual(result.returncode, 0, result.stdout)
+                self.assertIn("name what changed", result.stdout)
+                self.assertIn("ending total", result.stdout)
+
+    def test_preserve_units_and_rates(self) -> None:
+        text = ("We added 300 net memberships in May. The campaign brings us to 800 members. "
+                "That brings us to 1.2% of the market. The order takes us to $2,000.")
+        result = self.run_check(text)
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.assertNotIn("WARN", result.stdout)
+
+    def test_stage_used_in_place_of_an_explanation(self) -> None:
+        for title in ("## Sales took off at checkout.", "<h1>Our breakthrough came during onboarding.</h1>"):
+            self.assertIn("Name the action", self.run_check(title).stdout)
+        for text in ("<h1>Shoppers chose monthly payments at checkout.</h1>",
+                     "Sales took off at checkout after we introduced monthly payments."):
+            self.assertNotIn("Name the action", self.run_check(text).stdout)
+
+    def test_unresolved_editor_note(self) -> None:
+        self.assertIn("editing instruction", self.run_check("Pricing wording needs reconciliation.").stdout)
+
     def test_sentence_wrapped_across_lines_still_counts(self) -> None:
         words = " ".join(["word"] * 15)
         result = self.run_check(f"<p>{words}\n{words}.</p>")

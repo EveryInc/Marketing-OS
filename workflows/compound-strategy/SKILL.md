@@ -20,6 +20,12 @@ lenses) and keep the answers in working notes. Establish which sources own facts
 strategic choices, exact wording, and approval. Retrieve available evidence before asking
 the human for a decision the sources cannot settle.
 
+Before recommending a new tactic, check what the audience already does and compare
+relevant alternatives. For each useful example, trace the action, the measured result,
+the comparison and what could explain it. Check a counterexample. Rank the evidence by
+which choice it changes. Distinguish association from cause and say what can transfer,
+what differs here and what needs a test. Keep research notes out of the deliverable.
+
 Choose only the needed specialist:
 
 | Need | Existing specialist |
