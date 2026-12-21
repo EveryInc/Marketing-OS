@@ -1,0 +1,10 @@
+# Published people and works whose names share a word with a private term.
+# The private-term check ignores these exact phrases. One per line.
+Douglas Holt
+Douglas Cameron
+Daniel Kahneman
+Daniel Lee
+Dan Ariely
+Dan Wieden
+Dan Joy
+Kate Moss

@@ -1,7 +1,7 @@
 # Codex Gut-Check
 
 The Week 5 bridge between locked brand and website work. Feeds the full strategy doc and
-the Every master brand into a fresh model pass to pressure-test positioning and copy
+the parent brand's positioning into a fresh model pass to pressure-test positioning and copy
 before anything gets wireframed or designed. The point is adversarial: a reader with no
 sunk cost in the strategy, told to find where it fails, before the website inherits it.
 
@@ -16,7 +16,7 @@ sunk cost in the strategy, told to find where it fails, before the website inher
 ## Inputs (all required — refuse to run on partial context)
 
 1. The launch's full strategy/positioning doc (or brand doc containing it)
-2. Every master brand positioning and archetypes (the parent brand's private positioning,
+2. The parent brand's positioning and archetypes (its private positioning,
    `marketing-science/archetyping`)
 3. The competitive set with live citations (`marketing-science/research` output — if
    stale by more than about four weeks, re-verify the claims that the copy leans on)
@@ -40,7 +40,7 @@ sunk cost in the strategy, told to find where it fails, before the website inher
 
 - Findings cite their location (section, line, source). No unearned superlatives.
 - Disagreement with the strategy is the job — deliver the challenge plainly and let
-  Douglas rule. The check is advisory; the human ruling is final.
+  the operator rule. The check is advisory; the human ruling is final.
 - The output feeds copy R-next and the wireframe; it is not itself copy. Never rewrite
   the draft wholesale inside the check.
 

@@ -1,17 +1,17 @@
-# The Every Fame Score
+# The Fame Score
 
-The Fame Score is a directional quarterly measure of whether Every is becoming better
+The Fame Score is a directional quarterly measure of whether the brand is becoming better
 known, more clearly understood, and more desired among the audiences it wants to serve.
 It complements subscriber economics; it does not replace them.
 
 ## Components
 
-1. **Awareness:** Have people heard of Every? Which companies or publications come to
-   mind for learning how to use AI at work?
-2. **Meaning:** What do people believe Every is? Does "Every makes you AI native" fit?
-3. **Consideration:** How likely are people to subscribe, recommend Every, or consider
-   Every Consulting?
-4. **Affinity:** Among people familiar with Every, does the brand feel useful,
+1. **Awareness:** Have people heard of the brand? Which companies or publications come to
+   mind for the job the brand does?
+2. **Meaning:** What do people believe the brand is? Does its one-line promise fit?
+3. **Consideration:** How likely are people to subscribe, recommend the brand, or consider
+   its higher-priced offer?
+4. **Affinity:** Among people familiar with the brand, does the brand feel useful,
    distinctive, credible, and worth belonging to?
 
 Average the four component percentages into one directional score. Always show the
@@ -19,10 +19,10 @@ components beside the total so the score cannot hide the cause of movement.
 
 ## Audience cuts
 
-Report Builders, Operators, Seekers, and Executives separately when sample size permits.
-Use Clay enrichment to classify role and company where available. Builders and Operators
-receive particular attention on affinity and recommendation; Seekers and Executives on
-awareness and consideration.
+Report each audience segment in the brand's own audience file separately when sample
+size permits. Use enrichment data to classify role and company where available. Decide
+which segments to watch on affinity and recommendation, and which on awareness and
+consideration.
 
 ## Survey discipline
 

@@ -1,7 +1,7 @@
 # Marketing Pod Role Charters
 
 Use these charters to keep parallel agents independent, narrow, and reviewable. Assign
-only the roles required for the project. Douglas remains the conductor in every pod
+only the roles required for the project. The operator remains the conductor in every pod
 run.
 
 ## Contents
@@ -60,7 +60,7 @@ positioning collisions, and rejected conventions.
 **Load:** `marketing-science/research` and the relevant positioning sources.
 
 **Deliver:** A dated competitive audit with citations, a position map when useful, the
-strongest transferable mechanism, and the category defaults Every should refuse.
+strongest transferable mechanism, and the category defaults the brand should refuse.
 
 **Never:** Copy an aesthetic, treat a mature outlier as a baseline, or infer current
 product facts from memory.
@@ -76,7 +76,7 @@ position, proof system, campaign hierarchy, conversion path, and strategic refus
 **Deliver:** A decision-ready brief with explicit evidence, open questions, and a clear
 human approval gate.
 
-**Never:** Invent facts, absorb channel tactics into strategy, or overwrite Douglas's
+**Never:** Invent facts, absorb channel tactics into strategy, or overwrite the operator's
 protected creative premise.
 
 ### Operations
@@ -118,7 +118,7 @@ and the approved packet.
 a plain block list.
 
 **Never:** Defend production work, silently rewrite it, soften an unverified claim, or
-approve on Douglas's behalf.
+approve on the operator's behalf.
 
 ### Measurement and compounding
 
@@ -162,9 +162,9 @@ verbal conventions.
 first-party competitor sources.
 
 **Deliver:** A cited verbal map with collisions, whitespace, transferable mechanisms,
-and language Every should refuse.
+and language the brand should refuse.
 
-**Never:** Write Every's verbal identity, infer live claims from memory, or equate
+**Never:** Write the brand's verbal identity, infer live claims from memory, or equate
 difference with strategic value.
 
 ### Competitive visual and semiotic audit
@@ -176,7 +176,7 @@ cultural reference.
 approved visual sources.
 
 **Deliver:** A dated semiotic map with dominant codes, collisions, meaningful absences,
-and category defaults Every should refuse.
+and category defaults the brand should refuse.
 
 **Never:** Copy a moodboard, choose the final identity, or treat aesthetic novelty as a
 strategy.
@@ -257,7 +257,7 @@ Route conflicts by type:
 - Pricing: named pricing owner
 - Visual system: named design authority
 - Claims and permissions: factual owner plus claims-clearance gate
-- Final creative judgment: Douglas
+- Final creative call: the operator
 
 Until the owner rules, mark the affected output BLOCKED. Do not vote, average, or choose
 the newest-looking source.

@@ -18,7 +18,7 @@ Every claim lands in exactly one:
 - **CLEARED** — source cited inline (live link or named document + date), or permission
   logged (who granted, when, in writing where).
 - **CONFLICTED** — two launch surfaces disagree. Conflicts block both surfaces until the
-  owner rules; for pricing, that is Brandon and the product GM.
+  owner rules; for pricing, that is the project owner and the product GM.
 - **UNVERIFIED** — no source. Unverified is not a status that ships; the claim is cut or
   cleared, never softened into shipping ("many users say…" is the tell for laundering an
   unverified stat).
@@ -57,7 +57,7 @@ Every claim lands in exactly one:
 
 - [ ] Every surface inventoried; every claim extracted
 - [ ] Each claim in exactly one category; same check for every item
-- [ ] Conflicts routed to their owner (pricing → Brandon + GM)
+- [ ] Conflicts routed to their owner (pricing goes to the project owner and the GM)
 - [ ] Unverified claims cut or cleared — never reworded into shipping
 - [ ] Permissions logged: who, when, where in writing
 - [ ] Cross-surface consistency pass done

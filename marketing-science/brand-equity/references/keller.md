@@ -46,18 +46,11 @@ and efficacy. Performance associations are the rational substrate on which the r
 the brand structure rests. Without credible performance associations, the rest of the
 pyramid lacks foundation.
 
-For Every's software products, performance associations include: AI accuracy and
-usefulness, interface quality, speed, stability, and whether the product actually helps
-users do the thing they came to do.
-
 **Imagery** — the non-product associations: who uses this brand, in what situations, and
 what does the brand's history and values imply about its character? Imagery encompasses
 user profile imagery (what kind of person uses this), usage situation imagery (where and
 how is it used), brand history and heritage, and brand personality. Imagery associations
 are what transform a product into a brand.
-
-For Every's brands, imagery is where most identity work lives — the associations built
-through editorial voice, visual language, writer profiles, and cultural positioning.
 
 ### Response — "What about you?" (Judgments + Feelings)
 
@@ -93,8 +86,7 @@ a regular choice.
 **Sense of community** — identification with other brand users; the feeling of shared
 identity created by being part of the same audience. This is particularly powerful for
 media brands, where the subscriber/reader identity is partly constituted by what one
-chooses to read. Every has this asset — being an Every reader is a signal about taste and
-intellectual orientation.
+chooses to read.
 
 **Active engagement** — going beyond passive consumption: sharing content, contributing
 to community, attending events, recommending to others. Active engagement is the hardest
@@ -110,15 +102,14 @@ loyalty — the switching cost is sufficient. For a badge brand, attitudinal att
 and sense of community are the primary resonance targets. The brand should feel like
 something worth belonging to, not just something that works.
 
-Every's brands aspire to the resonance profile of media institutions more than software
-utilities. The subscription to The New Yorker is not renewed primarily because the reader
+Brands built on ideas can aspire to the resonance profile of media institutions more than
+software utilities. The subscription to The New Yorker is not renewed primarily because the reader
 calculates word count delivered per dollar — it is renewed because being a New Yorker
-reader is part of who the subscriber understands themselves to be. That is the resonance
-model we are building toward.
+reader is part of who the subscriber understands themselves to be.
 
 ---
 
-## When to use Keller at Every
+## When to use Keller
 
 Keller is the diagnostic instrument for audience-side equity. Load when:
 

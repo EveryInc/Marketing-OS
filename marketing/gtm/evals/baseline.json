@@ -1,6 +1,6 @@
 {
   "type": "retrospective_observed_baseline",
-  "project": "Thesis: 2027 GTM and social brief",
+  "project": "Conference GTM and social brief",
   "observed_on": "2026-08-08",
   "score": {
     "strategic_clarity": 12,
@@ -17,5 +17,5 @@
     "Used banned event-marketing shorthand",
     "Allowed logistics and metrics to crowd out the strategy"
   ],
-  "note": "This baseline records the observed unskilled workflow from the live Thesis session. It is evidence for v1 design, not a clean-room model benchmark."
+  "note": "This baseline records the observed unskilled workflow from a live conference planning session. It is evidence for v1 design, not a clean-room model benchmark."
 }

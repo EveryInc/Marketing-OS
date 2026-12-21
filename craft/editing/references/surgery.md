@@ -15,7 +15,7 @@ theoretical, or mechanically awkward. Preserve the claim and strengthen its form
 
 Prefer:
 
-- "Every does" to "Every should do."
+- "The team does" to "The team should do."
 - Named actors and actions to passive constructions.
 - Concrete mechanisms to strategic abstractions.
 - One sharp example to several loose ones.

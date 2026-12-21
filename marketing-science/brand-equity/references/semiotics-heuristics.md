@@ -64,7 +64,7 @@ than arbitrary and manufactured. The Marlboro cowboy naturalized a set of associ
 a cigarette. The naturalization — the sense that a Marlboro *is* freedom — is the mythic
 operation.
 
-For Every's brands: the challenge is to build myth without letting it calcify. Barthes
+For badge brands, the challenge is to build myth without letting it calcify. Barthes
 also observed that myth is conservative — it freezes cultural meaning and presents it as
 eternal truth. Badge brands in cultural categories must refresh their myths as cultural
 reference shifts, or the myth becomes kitsch.
@@ -122,12 +122,12 @@ points (CEPs) are the contexts in which a brand needs to be available to compete
 brand that comes to mind in many relevant CEPs has high breadth of availability; a brand
 that comes to mind very readily in one or two CEPs has high depth but narrow breadth.
 
-For Every's Studio products that have clear purchase occasions, CEP mapping is a productive diagnostic: which situations
+For products that have clear purchase occasions, CEP mapping is a productive diagnostic: which situations
 trigger the need this product addresses, and how strongly is the brand linked to those
 situations in the target audience's mental model?
 
-For Every's master brand and for products like Plus One (where the purchase occasion is
-less categorical and more identity-driven), CEP analysis is less productive. The
+For a master brand, or a product whose purchase occasion is less categorical and more
+identity-driven, CEP analysis is less productive. The
 triggering condition for a badge brand subscription is not a specific task-need — it is
 an ambient identity orientation. Mental availability for these brands is built through
 cultural presence rather than category-entry-point saturation.
@@ -151,8 +151,8 @@ behaviorally weak, and brand choice is heavily habitual. In these conditions, th
 claim that brand loyalty is largely an artifact of market share (rather than a target of
 brand building) is defensible. It is not defensible for brands where switching costs
 include identity costs — where using the brand is an expression of who you are, and
-where defection would require a revision of self-concept. Every's brands operate in this
-space. Loyalty exists for our brands in ways that Sharp's framework cannot accommodate.
+where defection would require a revision of self-concept. Many brands built on ideas operate in
+this space. Loyalty exists for these brands in ways that Sharp's framework cannot accommodate.
 His distinctive assets concept and his salience emphasis are useful; his predictions about
 loyalty, penetration economics, and the futility of differentiation are not applicable
 to our context. We use the tools; we reject the extrapolations.

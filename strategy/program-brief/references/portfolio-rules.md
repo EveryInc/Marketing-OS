@@ -6,7 +6,7 @@ capacity, and strategic importance.
 ## Default order
 
 1. Programs with a direct, measurable free-subscriber path.
-2. Programs that can create repeatable authority or Consulting demand.
+2. Programs that can create repeatable authority or services demand.
 3. Production-heavy media franchises after capacity exists.
 4. Expensive experiential or awareness bets after the relevant product, sponsor, and
    operating gates clear.

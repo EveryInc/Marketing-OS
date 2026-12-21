@@ -5,7 +5,7 @@ This skill produces win-back emails for two distinct lapsed-user populations, wh
 1. **Paid cancellation churn.** They had a paid subscription. They canceled. They may still be on the free list, or fully unsubscribed.
 2. **Free engagement churn.** They're on the list, never paid, and haven't opened anything in 60-90+ days.
 
-The skill encodes Every's voice applied to evidence-based win-back patterns. Industry baseline: average win-back campaigns recover ~26% of churned subscribers, recovered subscribers tend to be worth roughly 2x newly acquired ones, and 2-5 email laddered sequences outperform single sends. The standard "we miss you 😢" template is banned.
+The skill applies the brand's voice to evidence-based win-back patterns. Industry baseline: average win-back campaigns recover ~26% of churned subscribers, recovered subscribers tend to be worth roughly 2x newly acquired ones, and 2-5 email laddered sequences outperform single sends. The standard "we miss you 😢" template is banned.
 
 ## When to invoke
 
@@ -26,20 +26,20 @@ Mental model: write to a former colleague who said the company wasn't right for 
 
 **Lead with what changed.** Not with what you miss, not with a discount, not with a feature dump.
 
-If nothing has changed since they left, don't send a win-back email. Send the editorial newsletter and let them re-discover Every organically. The win-back has to earn the second look.
+If nothing has changed since they left, don't send a win-back email. Send the editorial newsletter and let them re-discover the brand organically. The win-back has to earn the second look.
 
 What counts as "what changed":
 - A new product or product capability that addresses what they cited as missing
 - A new editorial thread that's substantially different from what was being published when they left
 - A pricing change (lower, simpler, or a new tier that fits a use case theirs didn't)
 - A partnership or perk that materially expands what membership includes
-- A platform-level shift that makes Every's coverage newly relevant (model release, regulatory event, etc.)
+- A platform-level shift that makes the brand's coverage newly relevant (model release, regulatory event, etc.)
 
 If the brief asking for a win-back doesn't include a "what changed" element, push back on the brief before drafting. The skill should refuse to write empty win-back copy.
 
 ## Segment the win-back by exit reason
 
-If you have exit-survey data (which Every should be capturing on cancellation), segment the sequence by reason. Generic win-backs convert at <5%. Reason-matched win-backs convert in the 15-30% range.
+If you have exit-survey data (capture it at cancellation if you can), segment the sequence by reason. Generic win-backs convert at <5%. Reason-matched win-backs convert in the 15-30% range.
 
 | Exit reason | Lead with | Don't lead with |
 |---|---|---|
@@ -54,9 +54,9 @@ If you don't have the data: send a multi-email sequence that varies the angle ac
 
 ## Voice — house rules adapted for win-back
 
-Same Every house voice (see current-subscriber skill for the foundation). Specific adjustments:
+Same house voice (see current-subscriber skill for the general rules). Specific adjustments:
 
-- **No emotional appeals.** Banned: "We miss you," "It's been too long," "Our inbox isn't the same," "You belong here." All of this is the LinkedIn breakup-letter genre. Every does not write this way.
+- **No emotional appeals.** Banned: "We miss you," "It's been too long," "Our inbox isn't the same," "You belong here." All of this is the LinkedIn breakup-letter genre.
 - **Acknowledge the gap factually.** "It's been a few months since you've opened one of our sends" is fine. "We noticed your subscription ended in March" is fine. State, don't emote.
 - **No reproach.** Don't make the reader feel guilty for leaving. This isn't a guilt economy.
 - **Brief is better.** Win-back emails should be *shorter* than acquisition emails, not longer. The reader's attention is already on a spectrum from neutral to negative.
@@ -71,7 +71,7 @@ Four emails, spaced over 21-28 days. Adjust to 2-3 if the cancellation reason wa
 The lead. State the gap factually. Lead with the substantive change.
 
 **Subject:** A specific, true claim about the change. Not a tease.
-- Good: "Spiral now writes in your voice — without the prompt"
+- Good: "Ledger now reads receipts from your phone"
 - Good: "A new $99 individual tier"
 - Good: "You asked for a longer archive. It's here."
 - Bad: "We miss you"
@@ -79,7 +79,7 @@ The lead. State the gap factually. Lead with the substantive change.
 - Bad: "It's been a while..."
 
 **Body skeleton:**
-1. Greeting. ("Hi Douglas,")
+1. Greeting. ("Hi Sam,")
 2. One sentence of factual acknowledgment. ("Your subscription ended a few weeks ago.")
 3. *What changed* — the substantive update, in one paragraph.
 4. Why it matters for someone with their use case (if known) or for the general member.
@@ -94,12 +94,12 @@ If they didn't open or didn't act on email 1, send proof. Real users, real outco
 
 **Subject:**
 - "How [named member] uses [the new thing]"
-- "200+ members now run their writing through Spiral"
-- "Three weeks of Vibe Checks since you left"
+- "200+ members now run their close through Ledger"
+- "Three weeks of new field tests since you left"
 
 **Body skeleton:**
 1. Greeting.
-2. *Concrete usage data or named-user story* — one paragraph. Specifics matter ("Mike Krieger, CPO at Anthropic, says..." beats "members love this").
+2. *Concrete usage data or named-user story* — one paragraph. Specifics matter ("The CFO of Fabrikam says..." beats "members love this").
 3. Optional: a 2-3 line pull from a recent paid-only piece, with a "you can read this if you come back" framing.
 4. Single CTA.
 5. Sign-off.
@@ -134,7 +134,7 @@ The "we'll stop emailing you" closer. This sounds like a loss but is actually on
 **Subject:**
 - "Should we stop emailing?"
 - "One quick yes-or-no"
-- "Last note from Every"
+- "Last note from Northwind"
 
 **Body skeleton:**
 1. Greeting.
@@ -150,7 +150,7 @@ For free subscribers who haven't opened in 60-90 days. They never paid, so the s
 
 ### Email 1: The strongest piece (Day 60 of inactivity)
 
-Send the single best editorial Every has published in the last 90 days, with a brief framing line at top.
+Send the single best editorial the brand has published in the last 90 days, with a brief framing line at top.
 
 **Subject:** The piece's actual subject line, possibly with a "[ICYMI]" prefix if appropriate.
 
@@ -174,34 +174,36 @@ Same as Email 4 in the paid sequence above. "Should we stop emailing?"
 
 ## Worked example: Email 1 (What Changed) for a paid canceler
 
-**Context:** Member canceled annual subscription 3 weeks ago. Cited "didn't use the AI tools enough" in exit survey. Since then, Every has launched Monologue Notes, which addresses the no-product-stickiness complaint by linking voice memos directly into agent workflows.
+Northwind and its product, Ledger, are invented for this example.
 
-**Subject:** Monologue Notes turns voice memos into agent context
+**Context:** Member canceled annual subscription 3 weeks ago. Cited "didn't use the tools enough" in exit survey. Since then, Northwind has launched Ledger Receipts, which addresses the no-product-stickiness complaint by filing receipts straight from the phone camera.
 
-> Hi Douglas,
+**Subject:** Ledger Receipts files every receipt from your phone
+
+> Hi Sam,
 >
-> Your Every subscription ended a few weeks ago. We thought you'd want to know about something we shipped since.
+> Your Northwind subscription ended a few weeks ago. We thought you'd want to know about something we shipped since.
 >
-> Monologue Notes records meetings, calls, and voice memos and turns them into searchable context for your AI agents — the missing layer between thinking out loud and getting an agent to act on what you said. It's the kind of tool that becomes useful the moment you start using it for the second time.
+> Ledger Receipts reads a photo of any receipt and files it to the right account — the missing step between paying for something and having clean books. It's the kind of tool that becomes useful the moment you start using it for the second time.
 >
-> If part of why you stepped away was that the AI tools didn't fit naturally into your workflow, this one might.
+> If part of why you stepped away was that the tools didn't fit naturally into your workflow, this one might.
 >
-> `--→Try Monologue Notes`
+> `--→Try Ledger Receipts`
 >
-> —The Every team
+> —The Northwind team
 
 **Why this works:**
 - Acknowledges the cancellation factually. No emotional charge.
 - Leads with the new product, named, with one-sentence positioning.
 - Connects directly to the cited exit reason ("if part of why you stepped away...") without being heavy-handed about it.
 - Single CTA goes to the *product*, not to the resubscribe page. The product is the case for resubscription.
-- 110 words.
+- 90 words.
 
 ## Worked example: Email 4 (Permission send)
 
 **Subject:** Should we stop emailing?
 
-> Hi Douglas,
+> Hi Sam,
 >
 > We've sent a few emails since your subscription ended and haven't heard back. We don't want to keep showing up in your inbox if you'd rather not hear from us.
 >
@@ -211,7 +213,7 @@ Same as Email 4 in the paid sequence above. "Should we stop emailing?"
 > * `--→Stay on the free list` if you want to keep getting our daily editorial but not paid content.
 > * `--→Unsubscribe` if you'd rather not hear from us at all. We won't be offended.
 >
-> —The Every team
+> —The Northwind team
 
 **Why this works:**
 - Three clear paths, no manipulation. The unsubscribe option is presented as legitimate.
@@ -221,15 +223,15 @@ Same as Email 4 in the paid sequence above. "Should we stop emailing?"
 
 ## Anti-patterns — never do these
 
-1. **The "we miss you" subject line.** Banned in every variation: "We miss you," "It's been a while," "Did we lose you?", "Where'd you go?", anything with a sad face emoji. This is the genre marker of bad win-back. Every doesn't write this way.
+1. **The "we miss you" subject line.** Banned in every variation: "We miss you," "It's been a while," "Did we lose you?", "Where'd you go?", anything with a sad face emoji. This is the genre marker of bad win-back.
 
 2. **Generic discounts as the lead.** A 10% off email to a churned subscriber who canceled because they didn't find the product useful is insulting. The discount lands only when price was the actual exit reason.
 
 3. **Guilt or reproach.** "We've been working hard on..." "After all we've built together..." Cut.
 
-4. **Stacked pitches.** Don't send a win-back that pitches the product, the camp, the podcast, the community, and the discount in one email. Pick one angle per email; spread across the sequence.
+4. **Stacked pitches.** Don't send a win-back that pitches the product, the live event, the podcast, the community, and the discount in one email. Pick one angle per email; spread across the sequence.
 
-5. **Fake personalization.** "Dear [first_name], we noticed *you specifically* haven't been around..." If the personalization is shallow, drop it. "Hi Douglas, your subscription ended in March" is real personalization. "We've been thinking about *you* lately, Douglas" is fake.
+5. **Fake personalization.** "Dear [first_name], we noticed *you specifically* haven't been around..." If the personalization is shallow, drop it. "Hi Sam, your subscription ended in March" is real personalization. "We've been thinking about *you* lately, Sam" is fake.
 
 6. **Indefinite sequences.** Win-back is a finite thing. Four emails for paid cancellations, two for free dormants. Then stop. People who don't respond after a permission send should have their hygiene status updated and be removed from active marketing.
 
@@ -245,7 +247,7 @@ Same as Email 4 in the paid sequence above. "Should we stop emailing?"
 
 - **Trigger timing:** Day 3 after cancellation is ideal for Email 1. Earlier feels stalker-y, later loses warmth. Free engagement winback fires at 60 days inactive.
 - **Suppression rules:** Anyone who has explicitly unsubscribed should never receive win-back. Anyone who's resubscribed mid-sequence should immediately exit the sequence. Anyone who responds to email 1 or 2 with reactivation should not receive emails 3 or 4.
-- **Sender:** From `hello@every.to` for editorial-led win-backs. Consider `dan@every.to` for the highest-stakes version (premium tier cancellations) — but only if the body genuinely warrants founder voice.
+- **Sender:** From the brand's main editorial address (for example, `hello@northwind.example`) for editorial-led win-backs. Consider the founder's own address for the highest-stakes version (premium tier cancellations) — but only if the body genuinely warrants founder voice.
 - **Measurement:** Win-back rate (reactivations / canceled cohort) is the headline metric. Secondary: revenue from reactivations, time-to-reactivation, and unsubscribe rate of email 4 (high unsubscribe on the permission send is *good* — the list gets cleaner).
 
 ## Dependencies

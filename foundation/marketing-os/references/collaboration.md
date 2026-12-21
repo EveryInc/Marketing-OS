@@ -69,7 +69,7 @@ back.
 
 ## Write actively
 
-- Prefer "Every does" to "Every should do."
+- Prefer "The company does" to "The company should do."
 - Name the owner, audience, action, and result.
 - Use direct, declarative sentences.
 - Avoid passive voice, consultant abstraction, vague verbs, and excessive theory.

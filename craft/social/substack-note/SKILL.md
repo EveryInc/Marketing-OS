@@ -5,7 +5,7 @@ Writes Substack Notes for community engagement, cross-promotion, and content dis
 ## When to invoke
 
 - When drafting a Substack Note for a launch, content piece, or community moment
-- When cross-promoting across Every's Substack publications
+- When cross-promoting across the brand's Substack publications
 - When building engagement within the Substack ecosystem
 
 ## Dependencies

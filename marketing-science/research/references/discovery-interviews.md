@@ -1,6 +1,6 @@
 # Discovery Interviews
 
-How we design and conduct discovery interviews at Every — stakeholder, customer, and
+How we design and conduct discovery interviews — stakeholder, customer, and
 prospect. The qualitative foundation for positioning and voice work.
 
 ---

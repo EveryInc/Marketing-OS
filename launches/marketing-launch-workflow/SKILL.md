@@ -1,6 +1,6 @@
 # Marketing Launch Workflow
 
-Douglas's end-to-end marketing launch system for Every products. Covers the full
+An end-to-end marketing launch system for a company's products. Covers the full
 sequence from launch decision through post-launch retro:
 calendar entry, positioning brief, web copy, creative brief, deliverables list, social
 briefs, email copy, asset drill-down, approvals, and go-live.
@@ -10,17 +10,20 @@ existing launch tier skills (improvement, feature, new-product) and adds the act
 deliverable sequence, web copy workflow, design brief flow, and approval process that
 marketing runs for every launch.
 
+Follow the operator profile (see
+`foundation/marketing-os/references/operator-context.md`) for review and approval rules.
+
 ## When to invoke
 
-- When Douglas says "we need to launch X" or asks for launch planning help
+- When the operator says "we need to launch X" or asks for launch planning help
 - When a new product, website, or feature needs marketing support
 - When building a workback calendar or deliverables list for a launch
-- When someone asks Douglas's team to prepare launch materials
+- When someone asks the marketing team to prepare launch materials
 - When coordinating social briefs, email copy, or web copy for a launch
 
 ## Tier classification
 
-Ask Douglas or infer from context. The tier determines which phases are required.
+Ask the operator or infer from context. The tier determines which phases are required.
 
 | Tier | What it is | Lead time |
 |---|---|---|
@@ -46,11 +49,11 @@ Each phase produces a concrete deliverable.
 
 ### Phase 1: Calendar & Timeline
 
-**Deliverable:** Notion calendar entry + Creative Deliverables Timeline entry
+**Deliverable:** Team calendar entry + creative deliverables timeline entry
 
 1. Set the launch date.
-2. Add to the Every Calendar in Notion.
-3. Add to the Creative Deliverables Timeline.
+2. Add it to the team's calendar.
+3. Add it to the team's creative deliverables timeline.
 4. Work back from the launch date to set phase deadlines.
 5. For multi-product or conference launches, build a full workback with phase dates.
 
@@ -86,14 +89,14 @@ Only starts after the positioning brief is reviewed.
 
 The web copy workflow follows a specific pattern:
 
-1. Douglas provides headline direction (e.g., "THINK OUT LOUD").
+1. The operator provides headline direction (e.g., "THINK OUT LOUD").
 2. Push back with variants organized by approach (transformation, wordplay, imperative,
    personality), grounded in conversion best practices and the competitive scan.
-3. Douglas refines live in a rapid-fire thread.
+3. The operator reviews the variants and refines them.
 4. Push again with the positioning doc as reference.
 5. Final copy lands in a Google Doc or Notion.
 
-Rules: always reference the positioning brief (Douglas will ask). Never fall into
+Rules: always reference the positioning brief. Never fall into
 category traps the positioning doc warns against. No pseudo-profound sentences. Provide
 variants organized by approach, not a flat list. Know what competitors say and do not
 accidentally write their copy.
@@ -115,7 +118,7 @@ The granular breakdown of every asset needed for launch. Organized by category
 email assets, structural/UX, future/stretch). Each row: deliverable name, description,
 owner, status, priority.
 
-If someone (e.g., Brandon) has written notes or feedback, parse them into structured
+If someone (e.g., the project owner) has written notes or feedback, parse them into structured
 deliverable rows.
 
 ### Phase 6: Social Briefs
@@ -124,7 +127,7 @@ deliverable rows.
 
 Contents: messaging architecture (primary, secondary, tertiary angles), key proof
 points, social proof table (person, role, quote, best use), asset needs table, draft
-posts for each account and platform (product account, @every, founder, GM, Douglas),
+posts for each account and platform (product account, parent-brand account, founder, GM, head of marketing),
 posting cadence across launch day plus day two and three follow-ups, alternate copy
 options, day-before tease content, and success signals.
 
@@ -216,8 +219,8 @@ extracted from corrections on past launches.
 ## Quick checklist
 
 - [ ] Classify the tier (feature update, website/rebrand, new product)
-- [ ] Set the launch date with Douglas
-- [ ] Add to Notion calendar and Creative Deliverables Timeline
+- [ ] Set the launch date with the operator
+- [ ] Add to the team calendar and creative deliverables timeline
 - [ ] Propose workback schedule based on tier lead times
 - [ ] Positioning brief drafted and reviewed before any copy starts
 - [ ] Web copy grounded in positioning doc at every step

@@ -30,7 +30,7 @@ Use for internal alignment:
 
 Use for partners, press, or clients:
 
-1. Every's point of view.
+1. The company's point of view.
 2. The audience or market problem.
 3. The idea or offer.
 4. Credible proof.

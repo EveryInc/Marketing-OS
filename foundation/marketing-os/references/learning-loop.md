@@ -1,14 +1,14 @@
 # Marketing OS Learning Loop
 
 Make completed work improve the next run without turning every correction into doctrine.
-Use normal task feedback as the input. Do not ask Douglas to complete a retrospective.
+Use normal task feedback as the input. Do not ask the operator to complete a retrospective.
 
 ## Trigger
 
 Run the loop only when one of these signals changes a future decision:
 
-- Douglas makes a meaningful edit or rejects an approach.
-- Douglas or company leadership explicitly rules a standard.
+- The operator makes a meaningful edit or rejects an approach.
+- The operator or company leadership explicitly rules a standard.
 - A measured result supports a program decision.
 - The same useful pattern appears in two independent pieces of work.
 - Current evidence corrects a factual error in the system.
@@ -51,7 +51,7 @@ relevant evaluation. Durable rules must pass the promotion gate.
 
 Promote a durable rule only when at least one condition holds:
 
-1. Douglas or company leadership explicitly establishes it.
+1. The operator or company leadership explicitly establishes it.
 2. Two independent tasks support the same bounded pattern.
 3. A credible experiment or unusually strong result supports it.
 4. It corrects a factual error in current doctrine.

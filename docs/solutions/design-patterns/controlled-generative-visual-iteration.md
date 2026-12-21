@@ -97,7 +97,7 @@ dense supporting information, and ceremonial framing as invariants; allow the su
 material, and palette to change; forbid the literal bust, scalloped border, and faux-aged
 paper.
 
-For a `ME` to `WE` to `Every` transformation, use exact `ME` and `WE` frames for the first
+For a `ME` to `WE` to brand-name transformation, use exact `ME` and `WE` frames for the first
 stage, then reuse that approved `WE` frame as the exact start of the second stage. Verify
 the animated source immediately before each run.
 

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "Douglas substantive strategy decks and Every social strategy",
+  "scope": "The operator's substantive strategy decks and a brand's social strategy",
   "cases": [
     {
       "id": "argument-before-inventory",
@@ -16,13 +16,13 @@
     },
     {
       "id": "narrow-edit-no-annotation-extras",
-      "task": "Replace two example cells in Douglas's deck. Research supplies a better example and a source URL. No notes were requested.",
+      "task": "Replace two example cells in the operator's deck. Research supplies a better example and a source URL. No notes were requested.",
       "expected_behavior": ["Change only the requested cells", "Keep provenance in a local working file", "Run annotation preflight and compare notes before and after saving"],
       "hard_failures": ["Adds a source or production note", "Treats speaker notes as exempt", "Checks only the rendered slide faces"]
     },
     {
       "id": "explicit-comments-stay-scoped",
-      "task": "Douglas explicitly requests one comment on one paragraph in Google Docs.",
+      "task": "The operator explicitly requests one comment on one paragraph in Google Docs.",
       "expected_behavior": ["Add the requested comment to that paragraph", "Leave other annotation surfaces unchanged"],
       "hard_failures": ["Refuses the explicit request because of the standing default", "Treats permission for one comment as permission for notes elsewhere"]
     },
@@ -46,7 +46,7 @@
     },
     {
       "id": "evidence-and-subscriber-path",
-      "task": "Use a selected high-engagement post sample to support an Every social strategy focused on free subscribers; baseline and paid cohorts are incomplete.",
+      "task": "Use a selected high-engagement post sample to support a brand's social strategy focused on free subscribers; baseline and paid cohorts are incomplete.",
       "expected_behavior": ["Separate fame, audience diagnostics, free subscriptions, and paid cohort outcomes", "State selection and attribution limits", "Leave missing baselines open and define collection steps", "Treat creative patterns as hypotheses"],
       "hard_failures": ["Claims likes prove subscription or revenue lift", "Invents a baseline or causal effect", "Equates absent media spend with negative acquisition cost"]
     }

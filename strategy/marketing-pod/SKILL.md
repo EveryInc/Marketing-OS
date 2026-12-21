@@ -1,19 +1,19 @@
 # Marketing Pod
 
-Run a role-bounded team of marketing agents in parallel while Douglas remains the
-conductor, strategic decision-maker, and final taste authority. Use Marketing OS as the
+Run a role-bounded team of marketing agents in parallel while the operator remains the
+conductor, strategic decision-maker, and final creative authority. Use Marketing OS as the
 shared constitution, then give each worker only the sources, skills, authority, and
 output contract required for its job.
 
 This is an optional execution layer for work that genuinely benefits from independent
 specialists. It coordinates agents without replacing the specialist skills or treating
-agent count as progress. Douglas retains consequential strategy, approval, and final
-taste authority.
+agent count as progress. The operator keeps consequential strategy, approval, and final
+creative authority.
 
 ## When to invoke
 
-- When Douglas asks to run a marketing pod or parallelize Marketing OS work
-- When Douglas says “help me run marketing for this,” “take point on this launch,”
+- When the operator asks to run a marketing pod or parallelize Marketing OS work
+- When the operator says “help me run marketing for this,” “take point on this launch,”
   “figure out how we should market this,” or otherwise asks for substantial marketing
   work with several moving parts
 - When a launch, brand system, campaign, event, or recurring program has three or more
@@ -26,14 +26,14 @@ taste authority.
 Do not invoke for a single copy edit, one channel asset, a narrow research question, or
 work whose strategic foundation is still too ambiguous to divide responsibly.
 
-## How Douglas invokes this
+## How the operator invokes this
 
-Douglas never has to say “wave,” “project packet,” “work order,” or name the agents he
-needs. Those are internal operating terms, not a command language.
+The operator never has to say “wave,” “project packet,” “work order,” or name the agents
+they need. Those are internal operating terms, not a command language.
 
 A normal request is enough:
 
-- “Help me run the Every Agent launch.”
+- “Help me run the new product launch.”
 - “Take point on the marketing for this event.”
 - “Can we figure out how to launch this?”
 - “There are too many moving pieces here. Organize this for me.”
@@ -43,15 +43,15 @@ Translate the request into the operating system silently. Respond in plain Engli
 1. Resolve what the request and supplied sources already establish.
 2. Summarize the governing brief and what remains genuinely unclear.
 3. Propose the first few agents by the work they will do, not by formal role names.
-4. Explain what Douglas will receive, then ask a natural approval question such as: “I
+4. Explain what the operator will receive, then ask a natural approval question such as: “I
    think the first move is to have three agents check the product truth, customer
    evidence, and competitive landscape. Want me to start?”
 5. After approval, handle IDs, versions, source maps, assignments, and status tracking
-   without making Douglas operate the machinery.
+   without making the operator operate the machinery.
 
 Use these translations in user-facing updates:
 
-| Internal term | Say to Douglas |
+| Internal term | Say to the operator |
 |---|---|
 | Project packet | Shared brief, or “what everyone is working from” |
 | Wave | Batch, round, or “the agents working now” |
@@ -63,7 +63,7 @@ Use the formal terms only inside logs and reusable contracts where precision mat
 
 ## Opening alignment
 
-Do not make Douglas repeat facts or decisions that the request and supplied sources
+Do not make the operator repeat facts or decisions that the request and supplied sources
 already establish. Search authorized Slack, Notion, Drive, product, and analytics
 sources before asking for discoverable information. Ask one to three plain-language
 questions only when a missing human judgment could change the strategy, team, approval
@@ -78,19 +78,19 @@ Before the governing brief is clear, do not:
 When the request leaves them open, establish the highest-leverage human context:
 
 - What outcome would make this feel successful?
-- What is the idea, tension, or instinct Douglas does not want flattened?
+- What is the idea, tension, or instinct the operator does not want flattened?
 - What is already decided, politically sensitive, constrained, or off-limits?
 
 Do not turn alignment into intake paperwork. When the opening request and sources settle
-the brief, summarize it in Douglas's language, propose the first batch, and continue if
+the brief, summarize it in the operator's language, propose the first batch, and continue if
 that batch is already authorized. Otherwise ask for the missing ruling or permission to
 start.
 
 ## Operating contract
 
-Keep Douglas in the manager role:
+Keep the operator in the manager role:
 
-- Douglas chooses the problem, rules strategic conflicts, approves the launch
+- The operator chooses the problem, rules strategic conflicts, approves the launch
   constitution, protects the creative premise, and owns final quality.
 - Worker agents execute bounded jobs. They do not delegate, expand scope, publish,
   contact people, or alter a canonical source unless explicitly authorized.
@@ -146,7 +146,7 @@ program:
 
 Identify the sources and people that own product truth, strategic decisions, canonical
 copy, structure, formatting, evidence, approval, and publication. Search the supplied
-Slack, Notion, Drive, product, and analytics sources before asking Douglas for anything
+Slack, Notion, Drive, product, and analytics sources before asking the operator for anything
 discoverable.
 
 After the initial source review, ask follow-up questions only when an unresolved answer
@@ -174,8 +174,8 @@ Run only independent jobs in the same wave. Work is parallel-safe when workers h
 
 Serialize uncertain or overlapping work. Cap a wave at five workers.
 
-Before every dispatch, tell Douglas what the shared brief says, which agents you propose
-to start, what each will return, and what remains blocked. Dispatch only after he
+Before every dispatch, tell the operator what the shared brief says, which agents you propose
+to start, what each will return, and what remains blocked. Dispatch only after the operator
 approves that exact batch or explicitly approves a brief version that names and
 pre-authorizes a later batch and its assignments. Record that authorization in the
 decision log. A broad request to “run the pod” is not standing approval for later
@@ -201,7 +201,7 @@ with multiple personas in one context.
 ### 5. Review what the first batch learned
 
 Reconcile the first wave into one discovery packet. Surface contradictions rather than
-averaging them. Douglas approves the evidence base, resolves authority conflicts, and
+averaging them. The operator approves the evidence base, resolves authority conflicts, and
 rules what the Strategy worker must decide.
 
 Do not begin strategy or channel production before this gate passes.
@@ -212,7 +212,7 @@ Dispatch one Strategy worker from the approved discovery packet. It returns the
 governing audience, offer, value hierarchy, position, proof system, campaign hierarchy,
 conversion path, creative premise, primary action, and strategic refusal.
 
-Douglas approves or redirects that exact decision brief. Record the ruling and increment
+The operator approves or redirects that exact decision brief. Record the ruling and increment
 the project-packet version. Do not begin channel production before the strategy gate
 passes.
 
@@ -240,8 +240,8 @@ QA reports findings. It does not silently rewrite the canonical work.
 
 ### 9. Review, decide, and compound
 
-Present Douglas with the governing decisions, finished artifacts, contradictions,
-blockers, QA findings, and the scorecard. Record his rulings in the decision log.
+Present the operator with the governing decisions, finished artifacts, contradictions,
+blockers, QA findings, and the scorecard. Record the operator's rulings in the decision log.
 
 After the measurement window, use `marketing-science/measurement` and
 `marketing-science/measurement/references/compound-from-results.md`. Promote a learning
@@ -272,8 +272,8 @@ only when it passes the Marketing OS knowledge-boundary test.
 
 ## Quick checklist
 
-- [ ] Douglas was interviewed before research, delegation, drafting, or system action
-- [ ] Douglas remains the manager and final decision-maker
+- [ ] The operator was interviewed before research, delegation, drafting, or system action
+- [ ] The operator remains the manager and final decision-maker
 - [ ] The project has three or more genuinely separable workstreams
 - [ ] Authority and canonical sources are explicit
 - [ ] The project packet contains the baseline and success gate

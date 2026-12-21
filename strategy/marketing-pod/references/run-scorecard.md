@@ -30,7 +30,7 @@ cycle 2. Do not invent an improvement claim for cycle 1.
 
 ### Primary decision metric
 
-Use **human review and integration burden**: minutes Douglas spends reconciling,
+Use **human review and integration burden**: minutes the operator spends reconciling,
 correcting, and approving pod outputs.
 
 The pod succeeds only if it creates more room for judgment and stronger ideas. Agent
@@ -54,7 +54,7 @@ throughput alone is not success.
 
 ### Adoption and compounding
 
-- Roles successfully run by someone other than Douglas
+- Roles successfully run by someone other than the operator
 - Existing Marketing OS skills reused without local reinvention
 - Second-run correction and review-time change
 - New project evidence recorded
@@ -75,7 +75,7 @@ Any guardrail breach fails the run regardless of speed.
 Call the workflow proven for repeated team use only after two relevant project cycles
 satisfy all of these:
 
-- Douglas managed at least three role-bounded agents working concurrently in each cycle.
+- The operator managed at least three role-bounded agents working concurrently in each cycle.
 - The pod used at least two safe waves or one parallel wave plus independent QA.
 - No worker delegated or managed other workers.
 - At least 90% of required handoff fields were complete.
@@ -90,7 +90,7 @@ satisfy all of these:
 - When a comparable prior workflow exists, the second cycle still reduced correction
   count or review time by at least 20% relative to cycle 1.
 - At least one teammate could reuse the packet, role charter, or workflow without
-  Douglas rebuilding it from scratch.
+  the operator rebuilding it from scratch.
 
 If the project is too small for three concurrent roles, run it serially and make no pod
 performance claim.

@@ -46,7 +46,7 @@ on actual feature launch retrospectives.]*
 - [ ] Scheduled sends confirmed if scheduling ahead
 - [ ] Churned-user segment confirmed (this tier includes re-engagement)
 
-*[To be populated: Every-specific distribution list names and segment definitions.]*
+*[To be populated: the team's distribution list names and segment definitions.]*
 
 ---
 
@@ -95,6 +95,6 @@ Any section incomplete:
 
 **No-go conditions** (must postpone):
 
-*[To be populated: specific no-go conditions for Every's feature launches, based on
+*[To be populated: specific no-go conditions for the team's feature launches, based on
 actual retrospectives — e.g., feature not yet stable in production, launch narrative
 not locked, key stakeholder has not reviewed.]*

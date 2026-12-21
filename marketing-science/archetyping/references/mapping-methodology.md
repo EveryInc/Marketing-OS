@@ -1,8 +1,8 @@
 # Mapping Methodology
 
-How we map overlapping audiences across Every's sub-brands. Every operates a portfolio —
-audiences for Plus One and the other sub-brands overlap and diverge. This methodology governs
-how we track those relationships.
+How we map overlapping audiences across a brand's sub-brands. In a portfolio, the
+audiences for each sub-brand overlap and diverge. This methodology governs how we track
+those relationships.
 
 ---
 

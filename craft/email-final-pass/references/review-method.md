@@ -44,7 +44,7 @@ Phrase findings precisely:
 - Observed: "These comparable sends suggest [pattern]; it was not randomized."
 - Proposed: "Test [X] against [Y] because [reader reason]. We have no measured lift."
 
-Compare headline styles through specific Every examples, not universal formulas.
+Compare headline styles through the brand's own specific examples, not universal formulas.
 For a proposed test, change one decision at a time, name the primary metric and
 guardrails, and set a suitable measurement window before choosing a winner.
 If multiple elements change, call it a concept test; do not credit one word.
@@ -128,7 +128,7 @@ confidence in a new subject outperforming the old one. State that distinction.
 ## Starting research sources
 
 Recheck these at review time. They explain testing and design mechanics; they
-contain no private Every conversion results.
+contain no private brand conversion results.
 
 - [Kit subject-line testing](https://help.kit.com/en/articles/2502634-how-to-a-b-test-subject-lines)
 - [Kit content testing](https://help.kit.com/en/articles/11563912-how-to-a-b-test-email-content)

@@ -11,7 +11,7 @@ so human judgment survives every handoff.
 
 ## When to invoke
 
-- When Douglas asks to run Compound Marketing or use Marketing OS end to end
+- When the operator asks to run Compound Marketing or use Marketing OS end to end
 - When a strategy, recurring marketing program, or GTM project has scattered sources
   and several decisions that must stay aligned
 - When substantial human edits or measured results should improve the next project

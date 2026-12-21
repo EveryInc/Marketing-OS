@@ -1,6 +1,6 @@
 # Marketing OS
 
-Every's AI-native marketing operating system. Four workflows connect strategy, market
+An AI-native marketing operating system, made by Every. Four workflows connect strategy, market
 execution, words, and visuals. Useful corrections improve the next comparable piece of work.
 
 Marketing creates demand and cultural gravity. Growth converts that demand. Marketing OS
@@ -71,13 +71,11 @@ the active stage requires them.
 `workflows/` contains the four public entries. The supporting repository map is:
 
 1. **foundation/** — The Marketing OS, the operating system underlying all skills
-2. **brand-voice/** — Voice guides for Every's master brand and each sub-brand (Plus One, Proof, Sparkle)
-3. **positioning/** — Positioning frameworks for Every master and each sub-brand
-4. **strategy/** — Strategy specialists, full-brand workflow, and the shared run coordinator
-5. **craft/** — Execution-level skills for art direction, generated video, copywriting, Compound Copywriting, editing, naming, and channel-specific output (launch emails, LinkedIn posts, X posts, website copy, press comms)
-6. **launches/** — Orchestration skills for three launch tiers (improvement, feature, new product) that load strategy and all channel craft skills
-7. **marketing-science/** — Research, archetyping, brand equity, and measurement skills that inform positioning, programs, and decisions
-8. **marketing/** — Integrated planning workflows that turn strategy, sources, and campaign decisions into executable GTM artifacts
+2. **strategy/** — Strategy specialists, full-brand workflow, and the shared run coordinator
+3. **craft/** — Execution-level skills for art direction, generated video, copywriting, Compound Copywriting, editing, naming, and channel-specific output (launch emails, LinkedIn posts, X posts, website copy, press comms)
+4. **launches/** — Orchestration skills for three launch tiers (improvement, feature, new product) that load strategy and all channel craft skills
+5. **marketing-science/** — Research, archetyping, brand equity, and measurement skills that inform positioning, programs, and decisions
+6. **marketing/** — Integrated planning workflows that turn strategy, sources, and campaign decisions into executable GTM artifacts
 
 ## Dependency model
 
@@ -87,22 +85,22 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the full dependency graph.
 
 ## Taxonomy
 
-The four public workflows use these eight supporting families:
+The four public workflows use these six supporting families. A brand's own voice, positioning and
+audiences are not in this repo. The brand keeps them privately, and the operator profile
+says where.
 
-1. **foundation/** — Every's marketing doctrine, canon, operating frameworks,
+1. **foundation/** — The marketing doctrine, canon, operating frameworks,
    collaboration rules, and native-document editing protocol
-2. **brand-voice/** — Voice systems for Every and its products
-3. **positioning/** — Durable, ruled master-brand and product positioning
-4. **strategy/** — Compound Marketing, Compound Brand, messaging architecture,
+2. **strategy/** — Compound Marketing, Compound Brand, messaging architecture,
    measurable program briefs, and executive one-pagers
-5. **craft/** — Verbal identity, art direction, generated video, copywriting, Compound Copywriting,
+3. **craft/** — Verbal identity, art direction, generated video, copywriting, Compound Copywriting,
    editing, naming, PR,
    social, email, web, and long-form execution
-6. **launches/** — The canonical launch process, launch calendar, brief, GTM strategy,
+4. **launches/** — The canonical launch process, launch calendar, brief, GTM strategy,
    claims clearance, wireframing, email flows, and three launch tiers
-7. **marketing-science/** — Research, audience archetypes, brand equity, messaging
+5. **marketing-science/** — Research, audience archetypes, brand equity, messaging
    evidence, attribution, Fame Score, cohort economics, and results compounding
-8. **marketing/** — Integrated GTM planning that turns approved strategy, sources, and
+6. **marketing/** — Integrated GTM planning that turns approved strategy, sources, and
    campaign decisions into executable artifacts
 
 Optional historical cases live in `docs/cases/`. Skills never load them by default.
@@ -117,7 +115,7 @@ It does not store active roadmaps, launch briefs, campaign concepts, current ros
 temporary claims, prices, budgets, embargoes, or project calendars. Durable positioning
 and voice may live in their product modules only after they have been ruled as canon.
 
-Project work can change the OS when Douglas explicitly makes the learning a standard,
+Project work can change the OS when the operator explicitly makes the learning a standard,
 the pattern succeeds across multiple relevant projects, or unusually strong evidence
 supports a bounded rule. Otherwise the learning stays with the project or in an optional
 case.
@@ -129,7 +127,7 @@ performance claims or promote unfinished specialist skills to production-ready s
 
 Ready for structured use:
 
-- Every master positioning, brand voice, audience system, and brand architecture
+- Audience, positioning, voice, and brand-architecture methods
 - Evidence-led research, competitive auditing, and positioning matrices
 - Compound Brand strategy through verbal identity and art direction
 - Messaging architecture, proof standards, and evidence banks
@@ -139,10 +137,10 @@ Ready for structured use:
 - Executive one-pagers for 10- to 15-minute leadership reviews
 - Marketing measurement across sourced free subscribers, cohorts, CAC, LTV:CAC, Fame
   Score, authority, and Consulting demand
-- Compounding from Douglas's edits and from campaign results without importing project
+- Compounding from the operator's edits and from campaign results without importing project
   details into unrelated work
 - Optional marketing pods that run research, operations, production, QA, and measurement
-  as bounded agent roles while Douglas retains strategic and creative control
+  as bounded agent roles while the operator keeps strategic and creative control
 - A Compound Marketing golden path with decision records, run records, cross-stage
   fidelity checks, and an explicit proof standard
 - Compound Copywriting beta that interviews incomplete briefs, routes by persuasion job,
@@ -159,7 +157,7 @@ Still in development:
 - A prospective comparable second run and independent teammate rerun required for a
   publishable compounding claim
 
-The Brand Book and Thesis GTM cases are recorded retrospective baselines. They pass the
+The two recorded cases, a brand book and a GTM plan, are retrospective baselines. They pass the
 structural record checks and intentionally report `proof_ready: false`; neither recorded
 enough prospective evidence to prove compounding.
 
@@ -191,7 +189,7 @@ Files marked `## To do` are scaffolding, not authoritative product or channel gu
 - Added one entry skill for strategy, recurring programs, GTM, and learning closeout
 - Added shared decision and run records that preserve human rulings across stages
 - Added deterministic validation for decision fidelity and comparable-run proof
-- Added honest Brand Book and Thesis GTM baselines without upgrading them into claims
+- Added honest brand book and GTM baselines without upgrading them into claims
 - Kept design, asset production, and agent-count claims outside V1
 
 ### Aug. 19, 2026: Compound Copywriting
@@ -210,7 +208,7 @@ Files marked `## To do` are scaffolding, not authoritative product or channel gu
   instrumentation, and scale, revise, or stop gates
 - Added reusable PR and Instagram planning methods
 - Added executive summaries for 10- to 15-minute leadership reviews
-- Added native-document editing and compounding from Douglas's edits
+- Added native-document editing and compounding from the operator's edits
 - Added results compounding so completed programs create dated learning without turning
   one campaign into permanent doctrine
 - Added knowledge-boundary rules that separate reusable doctrine, durable brand canon,
@@ -220,7 +218,7 @@ Files marked `## To do` are scaffolding, not authoritative product or channel gu
 
 ### July 18–21, 2026: Brand and Launch Systems
 
-- Built the Every master brand voice
+- Built the brand voice method
 - Added the canonical marketing launch workflow and GTM plan
 - Built Compound Brand strategy through art direction
 - Strengthened GTM decision, conversion, and activation rules

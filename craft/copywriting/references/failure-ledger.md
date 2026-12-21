@@ -18,10 +18,10 @@ The rules that prevent these failures live in
 - Architecture cited by label instead of cashed in as messages.
 - Personas written from plausibility, then defended as if researched.
 - Evidence verified in one section, dropped when writing the next.
-- Internal escalation ("pending Austin") where public research could answer.
+- Internal escalation ("pending the head of growth") where public research could answer.
 - Bare citations ("Panopto") after the full-citation standard was long established.
 - A competitor's setup instruction quoted as their messaging, which hid that they'd started claiming our territory.
-- A B2B sales-motion cliché ("reached through the Operator's case, almost never cold") imported from enterprise SaaS folklore and stated as a finding — probably backwards for Every's funnel, where founders discover tools directly; sales-motion/buying-journey claims carry [H] until install data confirms (the "Builder installs → Operator feels → Founder approves" motion is tagged accordingly).
+- A B2B sales-motion cliché ("reached through the Operator's case, almost never cold") imported from enterprise SaaS folklore and stated as a finding — probably backwards for a funnel where founders discover tools directly; sales-motion/buying-journey claims carry [H] until install data confirms (the "Builder installs → Operator feels → Founder approves" motion is tagged accordingly).
 - Imitation compression (Apple/Palantir surface register without a load-bearing fact; see C1–C5).
 - Broken grammar shipped twice under style pressure (pronouns with no antecedent; a line whose premise defeated its own twist) — rhythm checked, literal meaning not.
 - Same-sounding lines across archetypes/pillars — argument compressed into every sentence (claim + mechanism + differentiation) producing uniform strategy-voice instead of copy; one job per line.

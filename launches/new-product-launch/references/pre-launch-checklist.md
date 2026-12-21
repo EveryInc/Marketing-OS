@@ -21,7 +21,7 @@ specifics are needed.
 - [ ] All channel assets can be traced back to the launch narrative — if any asset
       cannot, it has been revised or the narrative has been updated to resolve the gap
 
-*[To be populated: the specific sign-off process for narrative lock at Every.]*
+*[To be populated: the team's sign-off process for narrative lock.]*
 
 ---
 
@@ -42,7 +42,7 @@ specifics are needed.
 - [ ] Short interaction clips prove specific claims rather than functioning as a feature tour
 
 *[To be populated: specific asset format requirements, approval workflows, and
-publication logistics for Every's channels.]*
+publication logistics for the team's channels.]*
 
 ---
 
@@ -59,7 +59,7 @@ publication logistics for Every's channels.]*
 - [ ] Pre-launch seeding cohort has completed real workflows more than once
 - [ ] Post-launch seeding wave, support owners, permissions, and receipt targets are set
 
-*[To be populated: Every's press contact list, embargo process, and distribution
+*[To be populated: the team's press list, embargo process, and distribution
 list naming conventions.]*
 
 ---
@@ -80,9 +80,9 @@ list naming conventions.]*
 
 ## Internal alignment
 
-- [ ] Full team briefed: everyone at Every who interacts with external audiences knows
+- [ ] Full team briefed: everyone at the company who interacts with external audiences knows
       the product is launching, what it does, and what the announcement says
-- [ ] Every writers and contributors who may be asked about the launch are briefed
+- [ ] Writers and contributors who may be asked about the launch are briefed
 - [ ] Support or community channel owners are briefed and ready
 - [ ] Founder or principal spokesperson is aligned on talking points and available
       on launch day
@@ -126,7 +126,7 @@ Any section incomplete:
 
 **No-go conditions** (must postpone):
 
-*[To be populated: specific no-go conditions for Every's new-product launches, based
+*[To be populated: specific no-go conditions for the team's new-product launches, based
 on actual retrospectives — e.g., positioning not confirmed, launch narrative not locked,
 product not stable in production, press embargo broken before launch day, key
 stakeholder has not reviewed and approved.]*

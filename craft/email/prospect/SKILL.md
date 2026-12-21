@@ -28,8 +28,8 @@ Brand is resolved dynamically based on what invokes this skill.
 Read `craft/copywriting/references/principles.md`, `formats.md`, and
 `channel-adaptation.md` before the first draft. Resolve whether the contact is cold,
 introduced, a partner, or an opted-in prospect; do not assume familiarity or invent a
-relationship. For personal outreach on behalf of Every, also use the installed
-`marketing-outreach-emails` skill.
+relationship. For personal outreach on behalf of the brand, also use the brand's own
+outreach skill if one is installed.
 
 - Establish the reader's relevant situation and reason to care early. A cold reader
   needs more orientation than someone who requested product news.

@@ -1,7 +1,7 @@
 # AI-native control points and interface grammar
 
 Use this reference when product, enterprise, education, or marketing strategy must decide
-where Every can build durable value around AI, or when a product surface presents many
+where the company can build durable value around AI, or when a product surface presents many
 agent-generated items for people to scan, compare, approve, or route.
 
 ## The strategic lens
@@ -26,9 +26,9 @@ the position stronger rather than easier to replace. Temporary scarcity and high
 do not prove durability. Political, platform, and model-provider claims must also be
 considered.
 
-Prefer strategies that strengthen Every's approved system of Ideas + Software + Education,
-connected by community and brought inside companies through enterprise. Do not infer that
-Every should train a foundation model or imitate the capital structure of a model lab.
+Prefer strategies that strengthen the company's approved strategy and business model. Do
+not infer that the company should train a foundation model or imitate the capital
+structure of a model lab.
 
 ## Human attention is a control point
 

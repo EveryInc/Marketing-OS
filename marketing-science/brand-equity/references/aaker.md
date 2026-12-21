@@ -60,7 +60,6 @@ categories mature.
 **Brand-as-organization**: associations tied to organizational attributes — innovation,
 quality commitment, environmental concern, cultural values — rather than product
 characteristics. These are harder to copy because they require institutional credibility.
-Every's brands sit here more than in brand-as-product.
 
 **Brand-as-person**: the brand's personality — the human traits that describe how the
 brand speaks, acts, and feels. Personality is what makes a brand feel like someone rather
@@ -113,10 +112,6 @@ alternatives. Perceived quality is distinct from objective quality — it is a s
 assessment that functions as a brand signal. High perceived quality allows premium pricing
 and provides a reason to buy that extends beyond specific product attributes.
 
-For Every's products, perceived quality is partially constituted by editorial standards
-(quality of writing, quality of ideas), UI craft (quality of software execution), and
-curatorial judgment (quality of decisions about what to include and exclude).
-
 ### Brand loyalty
 
 The degree to which buyers prefer and repeatedly choose a brand over alternatives.
@@ -130,19 +125,19 @@ Note: the Ehrenberg-Bass school argues loyalty is largely an artifact of market 
 rather than a target of brand building. Our position is that this argument, while
 empirically sound for large CPG categories, does not generalize to badge brands, software
 subscriptions, or categories where switching costs include identity costs. Loyalty exists
-and matters for Every's brands.
+and matters for these kinds of brands.
 
 ### Other proprietary assets
 
 Trademarks, patents, channel relationships, and other legally or structurally protected
-advantages that complement the brand's market position. For Every's purposes, this
-category includes proprietary content archives, author relationships, and institutional
+advantages that complement the brand's market position. For a media or software brand,
+this category can include proprietary content archives, author relationships, and institutional
 credibility accumulated over time — assets that are genuinely difficult to replicate
 because they are structurally entangled with the organization.
 
 ---
 
-## When to use Aaker at Every
+## When to use Aaker
 
 Aaker is the right lens for structural brand work — architecture questions, identity
 construction, and equity audits. Load Aaker when:

@@ -45,7 +45,7 @@ threshold.
 
 | Learning | Update |
 |---|---|
-| Audience behavior or segment definition | `marketing-science/archetyping/references/every-audiences.md` |
+| Audience behavior or segment definition | The brand's own audience file, named in the operator profile's private source map |
 | Attribution, CAC, cohort, or Fame Score method | `marketing-science/measurement/` |
 | Company promise or audience movement | The parent brand's positioning (kept outside this repo) |
 | Channel mechanism or format | The relevant `craft/` channel reference |
@@ -59,7 +59,7 @@ Promote a result into durable doctrine only when at least one condition holds:
 
 - The pattern appears in two or more independent programs or cohorts.
 - A credible control or experiment supports causality.
-- Douglas or company leadership explicitly establishes the rule.
+- The operator or company leadership explicitly establishes the rule.
 - The result corrects a factual error in the current system.
 
 One surprising result creates a hypothesis. It does not create a universal rule.

@@ -32,10 +32,10 @@ approval roster in the process.
    `launches/new-product-launch` applies.
 7. **Competitive picture** — the `marketing-science/research` competitive-audit
    summary, source-linked.
-8. **Pricing owner named** — Brandon + the product GM (canon ruling); target lock at the
+8. **Pricing owner named** — the project owner and the product GM (canon edge rule 2); target lock at the
    wireframe gate, hard lock Monday of the Launch Week window.
 9. **Roster** — collected for this launch and never inherited.
-10. **Approval record** — Douglas, Brandon + GM (co-rule), stakeholders, Dan, Austin;
+10. **Approval record** — head of marketing, project owner and GM (co-rule), stakeholders, CEO, head of growth;
     with dates. An unapproved brief blocks Week 2 (canon Rule 3).
 11. **GTM handoff** — mark the primary customer, buyer/champion/user roles, market tension,
     positioning inputs, verified internal proof, and open product truths that
@@ -68,6 +68,6 @@ Downstream: the approved brief becomes an input to the flagship mode in `marketi
 - [ ] Dream tweet + dream headline verbatim (the retro rubric)
 - [ ] GTM handoff names the primary customer, role system, tension, proof, and OPEN truths
 - [ ] Competitive claims source-linked
-- [ ] Pricing owner named per the Brandon + GM ruling
+- [ ] Pricing owner named per canon edge rule 2 (project owner and GM)
 - [ ] Roster collected fresh; OPEN items marked, not filled
-- [ ] Approval record present: Douglas, Brandon + GM, stakeholders, Dan, Austin
+- [ ] Approval record present: head of marketing, project owner and GM, stakeholders, CEO, head of growth

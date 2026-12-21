@@ -32,8 +32,8 @@ outlet for the next launch.
    stated; no outlet offered something already given to another. Check the send list
    against itself.
 7. **Mechanics.** Subject line + first sentence carry the whole pitch (they're all that
-   gets read). Under ~150 words to the ask. Assets linked, never attached. ai-check and
-   every-style pass on the text itself.
+   gets read). Under ~150 words to the ask. Assets linked, never attached. An AI-writing check
+   and the house style check pass on the text itself.
 
 ## Output
 
@@ -47,7 +47,7 @@ verdict with the reason; that verdict is the skill working, not failing.
 - `craft/press-comms` (the pitch-writing skill this gates)
 - `launches/claims-clearance` (clearance table in)
 - `brand-voice/{relevant brand}` (dynamically)
-- `organization/ai-check` · `organization/every-style` equivalents (mandatory text passes)
+- An AI-writing check and the house style check, when the host has them (required text passes)
 
 ## Quick checklist
 

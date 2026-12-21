@@ -1,13 +1,13 @@
 # Groundings
 
-Douglas's philosophical groundings. These lenses come first in any strategy, concept,
-campaign, social, naming, or art-direction task, before frameworks and before drafting.
-They are how Every's marketing decides what a thing means, whether it will travel, how it
-earns a place in the mind, and how a person actually decides. Ruled by Douglas, Nov. 8,
-2026, as the foundation for all creative and marketing thinking.
+The eight philosophical lenses of Marketing OS. These lenses come first in any strategy,
+concept, campaign, social, naming, or art-direction task, before frameworks and before
+drafting. They are how the work decides what a thing means, whether it will travel, how it
+earns a place in the mind, and how a person actually decides. They are the foundation for
+all creative and marketing thinking.
 
 `canon.md` holds the full thinker entries; `reading-log.md` records which were checked
-against the text. `method.md` holds Every's positions and the
+against the text. `method.md` holds the system's positions and the
 behavioral economics foundation. This file is the operating layer: the question each
 lens asks, the test it applies, and where the lenses pull against each other.
 
@@ -37,7 +37,7 @@ commercial point: the strongest marketing turns a choice into common sense, and 
 critic's job is to see the myth being made.
 
 **Questions.** What does this signify beyond what it literally says? Which code is it
-using: Every's, or the category's default? What myth does it make look natural, and do we
+using: the brand's, or the category's default? What myth does it make look natural, and do we
 want to own that myth?
 
 **Tests.**
@@ -63,7 +63,7 @@ something else?
 
 **Tests.**
 - State the viewer's position and the self the work invites them to become.
-- Check that the envied self is one Every can deliver, not glamour borrowed from a
+- Check that the envied self is one the brand can deliver, not glamour borrowed from a
   lifestyle the product does not touch.
 - Look at the asset in its real context: a feed, a phone, a stage screen, a newsletter.
 
@@ -108,7 +108,7 @@ meaning? Is any part decoration standing in for an idea?
 
 ## 4. Style as meaning: subculture, distinction, camp, and advertising as art
 
-**Core texts.** George Lois and Glenn O'Brien, Douglas's two closest creative references. Dick Hebdige, *Subculture: The Meaning of Style* (1979). Pierre Bourdieu,
+**Core texts.** George Lois and Glenn O'Brien. Dick Hebdige, *Subculture: The Meaning of Style* (1979). Pierre Bourdieu,
 *Distinction* (1979). Susan Sontag, "Notes on 'Camp'" (1964). Glenn O'Brien's writing,
 especially *Like Art: Glenn O'Brien on Advertising* (Karma, 2017), which collects his
 *Artforum* advertising column, which ran from 1985 to 1990 (dates per the book's
@@ -140,10 +140,10 @@ with the logo covered?
 
 **Tests.**
 - Name the in-group that reads it fully and what it signals about them.
-- Check for borrowed style: if the sign belongs to a subculture Every is not part of, cut
+- Check for borrowed style: if the sign belongs to a subculture the brand is not part of, cut
   it or credit the source.
 - Run the recuperation risk monitor in `marketing-science/brand-equity` for any sign
-  Every depends on.
+  the brand depends on.
 - The "like art" test: would someone keep, frame, or screenshot it with no offer attached?
 - The Lois test: can the idea be carried by one image or one line? If it needs the whole
   deck to land, it isn't a big idea yet.
@@ -155,7 +155,7 @@ Blackmore, *The Meme Machine* (1999). Limor Shifman, "Memes in a Digital World:
 Reconciling with a Conceptual Troublemaker" (2013) and *Memes in Digital Culture* (2014).
 Jonah Berger, *Contagious* (2013), and Berger and Milkman on emotion and sharing. René
 Girard on mimetic desire, from *Deceit, Desire and the Novel* (1961). Seth Godin,
-*Unleashing the Ideavirus* (2000). In-house: Mike
+*Unleashing the Ideavirus* (2000). Mike
 Taylor, *Marketing Memetics* (2023).
 
 **What it teaches.**
@@ -178,14 +178,14 @@ Taylor, *Marketing Memetics* (2023).
 
 **Questions.** What is the template someone else could copy? Which of content, form, and
 stance is ours? Who is the model whose desire this borrows? What survives when someone
-remixes it, and does Every's name survive with it?
+remixes it, and does the brand's name survive with it?
 
 **Tests.**
 - Write the template in one line ("show us your folders": a person opens their working
   files and explains their system).
 - Identify the model the audience admires and what they are shown wanting.
 - Check STEPPS: at least two of the six are strong.
-- Check the payload: after three remixes, the idea still points back to Every.
+- Check the payload: after three remixes, the idea still points back to the brand.
 - Name the sneezers, the hive, and the amplifier (Godin).
 
 ## 6. Owning a place in the mind: positioning and differentiation
@@ -214,13 +214,13 @@ branding (icons resolve tensions their audience lives with) each have a full ref
 `holt.md`). Load the relevant one whenever the work defines or changes what the brand
 stands for, not only for formal equity evaluations.
 
-**How Every reconciles them.** Differentiate in meaning (the word and the myth Every owns)
-and be distinctive in memory (the assets that make it Every's on sight). One without the
+**How to reconcile them.** Differentiate in meaning (the word and the myth the brand owns)
+and be distinctive in memory (the assets that make it the brand's on sight). One without the
 other fails: a sharp position nobody can recognize, or a recognizable look that stands
 for nothing.
 
-**Questions.** What word does Every own in this audience's mind? Who is the leader we're
-positioned against? Which distinctive asset ties this work to Every without the logo?
+**Questions.** What word does the brand own in this audience's mind? Who is the leader we're
+positioned against? Which distinctive asset ties this work to the brand without the logo?
 
 **Tests.**
 - State the owned word or idea in under ten words.
@@ -266,17 +266,17 @@ absorbed back into the thing it mocks?
 ## Where the lenses pull against each other
 
 - **Memetics wants copying; distinction wants scarcity.** Make the template easy to copy
-  and the source hard to fake. The form can spread; the authorship stays Every's.
+  and the source hard to fake. The form can spread; the authorship stays the brand's.
 - **Ries and Trout want difference; Sharp wants distinctiveness.** Use both: meaning for
   difference, assets for memory (section 6).
 - **O'Brien says advertising and art converge, and that there are no ethics in
-  advertising.** Every takes the first half and rejects the second. Trust is the asset;
+  advertising.** Marketing OS takes the first half and rejects the second. Trust is the asset;
   `method.md`'s ethics line holds.
 - **Munari and Rams want less; camp wants more.** Restraint is the default. Excess is a
   deliberate, signed choice for a specific moment, never a habit.
 - **The Swiss grid wants objectivity; Glaser wants a hand.** Grid for information, hand for
   feeling. The two can share a surface.
-- **The spectacle absorbs critique.** Any edgy sign Every adopts needs a plan for when it
+- **The spectacle absorbs critique.** Any edgy sign the brand adopts needs a plan for when it
   is copied by the category.
 
 ## Evals

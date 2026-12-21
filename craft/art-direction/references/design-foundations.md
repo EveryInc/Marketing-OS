@@ -178,8 +178,8 @@ testing too. Use the relevant production specialist for those checks.
 
 ## Sources and evidence boundaries
 
-Research-backed guidance is separate from Every's identity and from measured performance.
-No source below establishes that these defaults improve Every's conversion rate.
+Research-backed guidance is separate from the brand's identity and from measured performance.
+No source below establishes that these defaults improve the brand's conversion rate.
 
 - **S1:** [NN/g, Five Principles of Visual Design](https://www.nngroup.com/articles/principles-visual-design/): hierarchy, scale, balance and grouping; practitioner guidance.
 - **S2:** [IBM Design Language, 2x Grid](https://www.ibm.com/design/language/2x-grid/): coherent grid and spacing implementation; IBM's convention, not a universal rule.

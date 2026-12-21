@@ -21,7 +21,7 @@ An internal plan gets turned into a page the partner will see. Three things go w
 1. **Strip before styling.** List what the internal plan holds that the partner should not
    see, cut it, and tell the owner exactly what was cut. Paid counts and revenue-adjacent
    numbers count as internal unless the owner says otherwise.
-2. **Marks follow `official-company-marks-in-thesis-website-tiles.md`.** Use the owner's
+2. **Marks follow `official-company-marks-in-speaker-tiles.md`.** Use the owner's
    brand file and the partner's official kit. Many press kits limit their logos to
    editorial use, so check the kit's terms before using the mark on a sales or partnership
    page. If the file or the permission is missing, name the partner in plain text and say so.

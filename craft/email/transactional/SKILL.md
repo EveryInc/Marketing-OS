@@ -2,7 +2,7 @@
 
 Transactional emails exist for utility. They confirm an action, deliver a credential, or notify of a system event. They are *not* marketing emails wearing a uniform. The single biggest failure mode in this category is treating transactional sends as a chance to upsell — it tanks deliverability, dilutes the user's trust in your auth flow, and in some jurisdictions creates compliance issues (CAN-SPAM, GDPR-PECR) by mixing transactional and marketing content under the wrong consent basis.
 
-Every's transactional emails should feel like the system itself talking: brief, accurate, and bored.
+Transactional emails should feel like the system itself talking: brief, accurate, and bored.
 
 ## When to invoke
 
@@ -10,7 +10,7 @@ Every's transactional emails should feel like the system itself talking: brief, 
 - When writing email verification, payment confirmations, or receipts
 - When drafting subscription start, cancel, or renewal notices
 - When writing payment failure notifications, plan-change confirmations, or security alerts
-- When writing trial-status notifications for any Every product
+- When writing trial-status notifications for any product
 - When the email is triggered by a specific user action or system event and exists for utility or confirmation rather than marketing
 - When the brief mentions "login link," "magic link," "password reset," "verification email," "receipt," "payment confirmation," "trial ending," "subscription canceled," "transactional," "system email," "noreply," "auth email," or "billing email"
 
@@ -25,7 +25,7 @@ Write to that person. Plain, fast, no fanfare.
 Different from editorial / marketing voice. Tighter, more functional, fewer flourishes.
 
 - **Brutal brevity.** Most transactional emails should be under 50 words. Auth emails should be under 30.
-- **Subject = the thing inside.** Literally describe what the email contains. "Your login link." "Receipt for your Every annual subscription." "Your Sparkle trial ends in 3 days." Never tease.
+- **Subject = the thing inside.** Literally describe what the email contains. "Your login link." "Receipt for your Northwind annual subscription." "Your Ledger trial ends in 3 days." Never tease.
 - **One thing per email.** One action, one credential, one notification. Never two.
 - **No marketing inside auth or billing.** Cross-sells, "while you're here..." links, social-follow CTAs, and product recommendations do not belong in pure transactional sends. (See "Soft transactional" section below for the narrow exception.)
 - **Plain-text version must work standalone.** Many users read transactional emails in plain-text mode (security tools, screen readers, etc.). The body must be intelligible without HTML.
@@ -33,18 +33,20 @@ Different from editorial / marketing voice. Tighter, more functional, fewer flou
 
 ## Sender address conventions
 
+Examples in this skill use Northwind, an invented company, its invented product Ledger, and the reserved domain `northwind.example`.
+
 | Email type | From address |
 |---|---|
-| Authentication (login, password, verification) | `noreply@every.to` |
-| Billing (receipts, subscription state changes) | `billing@every.to` or `noreply@every.to` |
-| Product transactional (trial state, app notifications) | `[product]@every.to` (e.g., `sparkle@every.to`) |
-| Security alerts | `security@every.to` |
+| Authentication (login, password, verification) | `noreply@northwind.example` |
+| Billing (receipts, subscription state changes) | `billing@northwind.example` or `noreply@northwind.example` |
+| Product transactional (trial state, app notifications) | `[product]@northwind.example` (e.g., `ledger@northwind.example`) |
+| Security alerts | `security@northwind.example` |
 
-Reply-to: usually unset for `noreply@`. For product transactional from named team members on activation flows, reply-to should route to a real human (Yash, Naveen, etc., as Every already does for Sparkle).
+Reply-to: usually unset for `noreply@`. For product transactional from named team members on activation flows, reply-to should route to a real human, such as the product's general manager.
 
 ## The auth email (login link / magic link / password reset)
 
-The most common transactional email Every sends. Strict skeleton.
+The most common transactional email a subscription business sends. Strict skeleton.
 
 **Subject:** "Your login link" / "Reset your password" / "Verify your email address"
 
@@ -55,19 +57,19 @@ The most common transactional email Every sends. Strict skeleton.
 - Always include link expiration. Security and trust signal.
 - Never include marketing links or social icons in auth emails.
 - Greeting is "Hey," with no name. Auth emails go out before the user has even confirmed their identity in some flows.
-- Sign-off is omitted or simply "—Every" if needed for branding.
+- Sign-off is omitted or simply the brand name (for example, "—Northwind") if needed for branding.
 
 ## The receipt / payment confirmation
 
-**Subject:** "Receipt for your Every annual subscription" / "Payment received: $200.00 to Every"
+**Subject:** "Receipt for your Northwind annual subscription" / "Payment received: $200.00 to Northwind"
 
 **Body skeleton:**
 
-1. Greeting ("Hi Douglas,")
-2. One-line confirmation of what was paid for. ("Thanks for your annual Every subscription.")
+1. Greeting ("Hi Sam,")
+2. One-line confirmation of what was paid for. ("Thanks for your annual Northwind subscription.")
 3. Itemized receipt block: amount, payment method (last 4 digits), transaction date, invoice number.
 4. One link to manage subscription / view all invoices.
-5. Sign-off ("—The Every team")
+5. Sign-off ("—The Northwind team")
 
 Length: 60-90 words.
 
@@ -79,12 +81,12 @@ Length: 60-90 words.
 
 ## The subscription state change (canceled / paused / plan changed)
 
-**Subject:** "Your Every subscription has been canceled" / "Your plan changed to Annual"
+**Subject:** "Your Northwind subscription has been canceled" / "Your plan changed to Annual"
 
 **Body skeleton:**
 
 1. Greeting.
-2. *State the change factually.* "Your Every annual subscription was canceled on April 25, 2026."
+2. *State the change factually.* "Your Northwind annual subscription was canceled on April 25, 2026."
 3. *State what it means practically.* "You'll continue to have full access until your current period ends on April 25, 2027. After that, your account will move to the free tier."
 4. *State what the user can do.* "If you canceled by mistake or change your mind, you can resubscribe in your account settings at any time."
 5. Sign-off.
@@ -98,12 +100,12 @@ Length: 70-110 words.
 
 ## The payment failure / dunning notification
 
-**Subject:** "We couldn't process your payment for Every"
+**Subject:** "We couldn't process your payment for Northwind"
 
 **Body skeleton:**
 
 1. Greeting.
-2. *State the issue.* "Your payment of $200.00 for Every annual subscription was declined by your card issuer on April 25."
+2. *State the issue.* "Your payment of $200.00 for Northwind annual subscription was declined by your card issuer on April 25."
 3. *State the consequence.* "Your subscription is currently in a grace period. We'll retry the payment in 3 days. If it fails again, your subscription will move to the free tier on May 7."
 4. *State the action.* `--→Update payment method`
 5. Brief sign-off.
@@ -117,14 +119,14 @@ Length: 80-120 words.
 
 ## The trial state notification (3 days remaining / today is the last day / trial ended)
 
-**Subject:** "Your Sparkle trial ends in 3 days" / "Your Sparkle trial ended today"
+**Subject:** "Your Ledger trial ends in 3 days" / "Your Ledger trial ended today"
 
 **Body skeleton:**
 
 1. Greeting.
-2. *State the timing.* "Your 15-day Sparkle trial ends on April 28."
+2. *State the timing.* "Your 15-day Ledger trial ends on April 28."
 3. *State what happens at trial end.* "After that, you'll be charged $10/month unless you cancel. You can cancel anytime in the app."
-4. Optional: one short value reinforcement line ("In the past 15 days, Sparkle organized 1,247 files for you.") — this is the soft-transactional moment described below.
+4. Optional: one short value reinforcement line ("In the past 15 days, Ledger filed 1,247 receipts for you.") — this is the soft-transactional moment described below.
 5. CTA: `--→Manage subscription`
 6. Sign-off.
 
@@ -135,16 +137,16 @@ Length: 80-130 words.
 Some transactional emails sit at the boundary of utility and marketing. Examples:
 - Trial-ending emails (a chance to convert or downgrade)
 - Activation emails ("you just signed up — here's how to get started")
-- Welcome emails immediately post-purchase ("you made it Sparkle ✨")
+- Welcome emails immediately post-purchase ("you're in")
 
 These can include *one* light value reinforcement or one optional cross-link, but the email's primary job is still confirmation/utility. The marketing element should be no more than 15-20% of the body.
 
-Reference: Every's actual "You made it Sparkle ✨" email is a model of soft transactional — Yash welcomes, explains what Sparkle is doing in the background, lists 4 utility points the user needs to know, and offers a reply-to-this-email contact. The sole "marketing" beat is a link to FAQ. The primary job remains *informing the user about the state of their account*.
+A good model of soft transactional: the product's general manager welcomes the user, explains what the product is doing in the background, lists 4 utility points the user needs to know, and offers a reply-to-this-email contact. The sole "marketing" beat is a link to FAQ. The primary job remains *informing the user about the state of their account*.
 
 In those cases:
-- Sender can be a named human (`yash@every.to`) instead of `noreply@`
+- Sender can be a named human (`jordan@northwind.example`) instead of `noreply@`
 - Greeting can include the name
-- One short founder/GM intro is allowed ("I'm Yash, the GM of Sparkle.")
+- One short founder/GM intro is allowed ("I'm Jordan, the GM of Ledger.")
 - Reply-to should route to that human
 
 But the email is still *not a marketing email*. The user just took an action and the email is responding to it.
@@ -162,20 +164,20 @@ But the email is still *not a marketing email*. The user just took an action and
 | Soft transactional (welcome/activation) | 150-250 |
 | Security alert (new device login) | 60-90 |
 
-## Worked example: Login link (Every's actual format)
+## Worked example: Login link
 
 **Subject:** Your login link
 
 > Hey,
 >
-> Here is your link to log in to Every.
+> Here is your link to log in to Northwind.
 >
 > `--→Log in`
 >
 > If you can't click the button, you can copy and paste the following link into your browser:
-> https://every.to/verify?hash=...
+> https://northwind.example/verify?hash=...
 >
-> —Every
+> —Northwind
 
 **Why this works:**
 - Subject names the contents literally.
@@ -185,19 +187,19 @@ But the email is still *not a marketing email*. The user just took an action and
 
 ## Worked example: Subscription canceled
 
-**Subject:** Your Every subscription has been canceled
+**Subject:** Your Northwind subscription has been canceled
 
-> Hi Douglas,
+> Hi Sam,
 >
-> Your Every annual subscription was canceled on April 25, 2026.
+> Your Northwind annual subscription was canceled on April 25, 2026.
 >
-> You'll continue to have full access until April 25, 2027. After that, your account will move to the free tier — you'll still receive our daily editorial newsletter, just without paid features (camps, archive, AI tools, private community).
+> You'll continue to have full access until April 25, 2027. After that, your account will move to the free tier — you'll still receive our daily editorial newsletter, just without paid features (live events, archive, member tools, private community).
 >
 > If this was a mistake or you change your mind, you can resubscribe in your account settings.
 >
 > `--→Manage subscription`
 >
-> —The Every team
+> —The Northwind team
 
 **Why this works:**
 - Factual confirmation in the first sentence.
@@ -208,21 +210,21 @@ But the email is still *not a marketing email*. The user just took an action and
 
 ## Worked example: Payment receipt
 
-**Subject:** Receipt for your Every annual subscription
+**Subject:** Receipt for your Northwind annual subscription
 
-> Hi Douglas,
+> Hi Sam,
 >
-> Thanks — your Every annual subscription has been renewed.
+> Thanks — your Northwind annual subscription has been renewed.
 >
-> Every Annual Subscription
+> Northwind Annual Subscription
 > $200.00
 > Paid via Visa ending in 1234
 > April 25, 2026
-> Invoice #EVR-2026-04-25-7841
+> Invoice #NWD-2026-04-25-7841
 >
 > `--→View all invoices`
 >
-> —The Every team
+> —The Northwind team
 
 **Why this works:**
 - Single confirmation line, then receipt block, then a link to billing history.
@@ -239,7 +241,7 @@ But the email is still *not a marketing email*. The user just took an action and
 
 4. **Manufactured warmth in system emails.** "We're SO excited that you logged in!" — no. Login is a routine action. Treat it routinely.
 
-5. **Branding the noreply.** Putting the full Every logo, footer, social links, and editorial preview in a magic link email. Auth emails should be visually minimal — header, body, fallback URL, sign-off. Nothing else.
+5. **Branding the noreply.** Putting the full brand logo, footer, social links, and editorial preview in a magic link email. Auth emails should be visually minimal — header, body, fallback URL, sign-off. Nothing else.
 
 6. **Hidden important information.** Cancellation date, retry schedule, end-of-grace-period — these must be *stated*, not buried in a footnote or a help link.
 
@@ -247,7 +249,7 @@ But the email is still *not a marketing email*. The user just took an action and
 
 8. **Editorial-marketing creep into receipts.** Receipts are documents. Don't add "P.S. Have you read our latest essay on..." to a receipt.
 
-9. **Inconsistent sender addresses.** Auth from `hello@every.to`, receipts from `noreply@every.to`, trial notes from `support@every.to` — confusing and bad for deliverability. Pick a convention (see sender address table above) and hold to it.
+9. **Inconsistent sender addresses.** Auth from `hello@northwind.example`, receipts from `noreply@northwind.example`, trial notes from `support@northwind.example` — confusing and bad for deliverability. Pick a convention (see sender address table above) and hold to it.
 
 10. **The "exciting news!" subject for a routine notification.** "Exciting changes to your account!" for a passive plan change. No. State the change.
 
@@ -256,7 +258,7 @@ But the email is still *not a marketing email*. The user just took an action and
 - Transactional emails generally fall outside marketing-consent requirements (CAN-SPAM, GDPR-PECR), *but only when their primary purpose is genuinely transactional*. The moment marketing content exceeds incidental volume, the email becomes promotional and requires marketing consent.
 - The 15-20% guideline for soft transactional is a working rule, not a legal threshold. When in doubt, lean transactional.
 - Footer should still include physical mailing address and an unsubscribe link for any email that is not pure auth. Pure auth emails (magic links, password resets) typically don't need unsubscribe.
-- This is general guidance, not legal advice. For specific compliance questions, consult Every's legal counsel.
+- This is general guidance, not legal advice. For specific compliance questions, consult your legal counsel.
 
 ## Dependencies
 

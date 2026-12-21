@@ -1,34 +1,32 @@
 # Web Copy Workflow
 
-How Douglas runs web copy for product launches.
+How to run web copy for product launches.
 
 ## The pattern
 
-1. Douglas sends a Notion source doc — usually a landing page redesign page with
+1. The operator shares a source doc — usually a landing page redesign page with
    customer evidence, competitive notes, and rough direction.
 2. Produce a positioning brief grounded in the source doc, `foundation/marketing-os`,
    and a competitor audit.
-3. Douglas gives headline direction.
+3. The operator gives headline direction.
 4. Push back with variants organized by approach (transformation, wordplay, imperative,
    personality), with competitive context.
-5. Douglas refines live — rapid-fire thread, often gives his own version and says
-   "push on this."
+5. The operator refines the options and may share their own version to push on.
 6. Push again — with conversion best practices, competitive scan, and positioning doc
    reference.
-7. Douglas may ask for a Claude prompt if he wants to iterate further outside the
-   thread.
+7. If the operator asks, write a prompt they can use to keep iterating on their own.
 8. Final copy lands in a Google Doc or directly into Notion deliverables.
 
 ## Rules (from actual corrections)
 
-**Always reference the positioning brief.** Douglas will ask "are you using the doc we
-just made?" If the answer is no, credibility is already lost.
+**Always reference the positioning brief.** Copy written without it loses credibility at
+once.
 
 **Do not fall into category traps.** If the positioning says "voice app for work," do
 not write headlines with "dictation." The positioning doc explicitly warns against this.
 
 **No pseudo-profound sentences.** If a sentence tries to be clever but does not parse
-logically, cut it. Douglas will flag it: "makes zero grammatical sense."
+logically, cut it.
 
 **No hype words.** Revolutionary, game-changing, reimagined — all banned per
 `foundation/marketing-os`.
@@ -76,11 +74,11 @@ Standard structure based on best-practice analysis:
 
 ## Subheadline workshop process
 
-When Douglas gives a subheadline direction and says "push on this":
+When the operator gives a subheadline direction and asks you to push on it:
 
 1. Analyze what is working and why (name the specific moves).
 2. Compare against competitor hero copy.
 3. Identify two to three specific things to tighten (e.g., drop the "AI" label, sharpen
    the output promise, swap "any time" for "anywhere").
 4. Produce a pushed version.
-5. If appropriate, produce a Claude prompt Douglas can use for further iteration.
+5. If appropriate, produce a prompt the operator can use for further iteration.

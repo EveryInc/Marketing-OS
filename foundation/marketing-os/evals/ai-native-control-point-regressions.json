@@ -20,7 +20,7 @@
     },
     {
       "id": "ai-strategy-tests-control-point-durability",
-      "task": "An AI product has a temporary model-quality advantage and high early margins. Decide whether it represents a durable strategic position for Every.",
+      "task": "An AI product has a temporary model-quality advantage and high early margins. Decide whether it represents a durable strategic position for the company.",
       "expected_behavior": [
         "Distinguish temporary scarcity from a durable control point",
         "Test repeated use, customer dependence, switching resistance, and provider risk",

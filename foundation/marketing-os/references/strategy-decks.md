@@ -1,6 +1,6 @@
 # Strategy Decks
 
-Use for Douglas's substantive brand, marketing, and always-on social strategy pitches.
+Use for the operator's substantive brand, marketing, and always-on social strategy pitches.
 These are presentation standards, not a replacement for the governing strategy. A
 one-slide update or narrow repair does not require a new pitch architecture. An explicit
 brief overrides the default sequence.
@@ -50,8 +50,8 @@ a test. These support the strategic argument; they do not replace it.
 
 Do not place assistant commentary, drafting instructions, source-retrieval logs, skill
 names, QA status, editorial caveats about the work process, or production notes on slide
-faces. Do not hide them in smaller footers or speaker notes. Douglas permits no added
-annotations unless explicitly requested. Keep research provenance and private process
+faces. Do not hide them in smaller footers or speaker notes. Add no
+annotations unless the operator explicitly requests them. Keep research provenance and private process
 records in local working files. Apply the preflight and readback checks in
 `native-document-editing.md`, including for narrow edits and newly duplicated slides.
 
@@ -65,8 +65,8 @@ are not editorial notes.
 ## Match the approved brand before delivery
 
 Inspect the current brand files and relevant prior decks. Use the actual fonts, logos,
-color system, imagery, composition, and typographic hierarchy. Where Douglas asks for
-his previous client decks as flow references, borrow the argument architecture, not
+color system, imagery, composition, and typographic hierarchy. Where the operator asks for
+their previous client decks as flow references, borrow the argument architecture, not
 private client claims or their identities. Do not substitute a generic template and
 expect a later brand pass to make it acceptable.
 

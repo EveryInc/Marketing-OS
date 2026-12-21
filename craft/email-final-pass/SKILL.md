@@ -1,6 +1,6 @@
 ---
 name: email-final-pass
-description: Audit an entire Every email campaign before final edits. Review current strategy, Notion and Slack decisions, reviewer comments, Kit performance, copy, cadence, and assets; return no more than 10 recommendations, obtain any missing approval, and apply authorized changes.
+description: Audit an entire email campaign before final edits. Review current strategy, Notion and Slack decisions, reviewer comments, Kit performance, copy, cadence, and assets; return no more than 10 recommendations, obtain any missing approval, and apply authorized changes.
 ---
 
 # Email Final Pass
@@ -27,7 +27,7 @@ change before applying it. Reading a comment is not permission to implement it.
 
 ## 1. Load the working rules
 
-- Use Every Marketing OS to locate the current strategy, brand, product, audience,
+- Use Marketing OS to locate the current strategy, brand, product, audience,
   and campaign sources. Read its required core and task-specific references.
 - Read Compound Copywriting, its `../compound-copywriting/references/email-learning.md`, the applicable
   email voice patterns, and `../compound-copywriting/evals/email-edit-regressions.json`. Load its headline
@@ -35,11 +35,13 @@ change before applying it. Reading a comment is not permission to implement it.
 - Use Compound Engineering's `ce-work` knowledge-work guidance for source checks,
   bounded execution, and verification. The plan here is review-only until approval;
   do not initiate a code pipeline, commit, or publishing workflow.
-- Apply Every Style and AI Check to recommendations and proposed copy. The user's
-  latest instructions and approved language take precedence over general advice.
+- Apply the brand's style guide and an AI-writing check to recommendations and proposed
+  copy. The user's latest instructions and approved language take precedence over general
+  advice.
 
-If standalone Every Style or AI Check is unavailable, use the brand's own editorial gates
-(kept outside this repo) for a manual editorial pass. This is not a remote KateBench or Jev run.
+If the style guide or AI-writing check is unavailable, use the brand's own editorial gates
+(kept outside this repo) for a manual editorial pass. Do not describe it as a run of any
+remote benchmark or review tool.
 
 If another dependency is unavailable, name the gap and use the available rules. Do not
 claim a tool, review, or benchmark ran merely because its instructions were read.
@@ -56,7 +58,7 @@ launch workbacks, product facts, pricing, customer language, and better workflow
 examples. Follow links to the underlying discussion. Favor current owner decisions
 over an older draft; flag unresolved conflicts instead of choosing silently.
 
-Track all reviewer comments, particularly Brandon's when he is a reviewer:
+Track all reviewer comments, particularly the senior email reviewer's:
 already satisfied, proposed change, disagreement requiring a decision, or missing
 information. Do not overlook a comment because it is inconvenient. Keep comments
 intact throughout the work, including after implementation.
@@ -64,7 +66,7 @@ intact throughout the work, including after implementation.
 Keep source links, versions, the campaign inventory, and comment coverage in the
 project's working record. Campaign-specific facts do not belong in this skill.
 
-## 3. Establish what converts for Every
+## 3. Establish what converts for this brand
 
 Read [the review method](references/review-method.md) in full before research.
 Inspect Kit read-only through available tools or the authenticated interface.
@@ -85,7 +87,7 @@ If Kit data is unavailable, request the smallest useful export and continue the
 source and copy review. Mark performance claims as unmeasured. Check current
 primary-source guidance on testing and email design; study competitive emails for
 creative approaches, without treating inclusion in a gallery as conversion data.
-Use Jev if available for comparison or research, never as a substitute for results.
+Use a research or comparison tool if available, never as a substitute for results.
 
 ## 4. Review the campaign as a whole
 
@@ -161,16 +163,16 @@ and cadence, promise and offer, subjects and hooks, examples, or assets. Use onl
 the categories the recommendations need.
 
 For each category, show the relevant recommendation numbers and proposed changes.
-Ask Douglas to approve, adjust, or keep the current version. Wait for his answer.
+Ask the operator to approve, adjust, or keep the current version. Wait for the answer.
 Track approval by recommendation and scope. Approval of one category does not
-approve the others; general praise does not authorize edits. If he requests a new
+approve the others; general praise does not authorize edits. If the operator requests a new
 direction, revise the proposal and confirm it before implementation.
 
 ## 8. Apply and verify approved changes
 
 Once authorized, apply only the agreed changes to the agreed document.
 Re-read the current version first. If intervening edits materially change the
-proposal, bring the difference back to Douglas. Keep a recoverable before-state.
+proposal, bring the difference back to the operator. Keep a recoverable before-state.
 
 Preserve native formatting, reviewer comments, audience metadata, links, and
 unrelated sections. Do not delete or resolve comments. Approval to edit the

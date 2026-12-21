@@ -8,7 +8,7 @@ State the launch date, campaign window, primary action, and secondary action. Ke
 
 ### Goal
 
-Describe the condition the launch should create. Translate it into intended behavior for each relevant audience. Every's common audience groups are Builders, Operators, Seekers, and Executives; use only the segments that matter.
+Describe the condition the launch should create. Translate it into intended behavior for each relevant audience. Use only the audience segments that matter, named in the brand's own audience file.
 
 Include one short success definition. Use exact targets only when the user or an authoritative source supplies them.
 

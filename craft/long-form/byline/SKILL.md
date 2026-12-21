@@ -6,7 +6,7 @@ Writes bylined articles for external publication — op-eds, guest posts, and co
 
 - When placing a bylined article in an external publication
 - When a new-product launch needs thought-leadership coverage in earned media
-- When writing a contributed piece that positions Every or a leader as an authority
+- When writing a contributed piece that positions the brand or a leader as an authority
 
 ## Dependencies
 

@@ -9,7 +9,7 @@ This is a working approval deck, not a keynote. Use minimal section cards to pac
 review, but keep the concrete examples, operating logic, and production detail required
 to make a decision. One decision per slide matters more than an arbitrary word limit.
 
-For Douglas's decks, also apply the brand, clean-slide, and closing standards in
+Also apply the brand, clean-slide, and closing standards in
 `foundation/marketing-os/references/strategy-decks.md` (repository-relative). This
 five-act structure remains authoritative; do not stack a second outline on top of it.
 

@@ -56,14 +56,9 @@ audience's own). Cool brands also invite subcultural interpretation — differen
 segments can complete the brand's meaning in ways that feel authentic to their specific
 context.
 
-Every is structurally a cool brand. The primary native surfaces — long-form essays,
-conversation-format podcasts, software that rewards exploration — are all cool media.
-They require the reader, listener, or user to bring their own engagement, interpretation,
-and synthesis to the work. A cool brand on cool media is the correct alignment.
-
 The cool brand's risk: if the brand becomes too cool — too sparse, too underdetermined —
-it becomes illegible. The audience cannot complete what has no sufficient anchor. Every
-must maintain enough explicitness in its cultural signals to anchor interpretation, while
+it becomes illegible. The audience cannot complete what has no sufficient anchor. A cool
+brand must maintain enough explicitness in its cultural signals to anchor interpretation, while
 leaving enough space for the participation that makes the brand feel personally meaningful.
 
 ---
@@ -90,26 +85,6 @@ The tetrad is applied to media, technologies, and cultural forms. Applied to bra
 can ask what the brand, as a cultural medium, does to the environment it enters. This is
 most useful for brand positioning work — understanding not just what the brand is, but
 what the brand *does* in culture.
-
-### Tetrad applied to Every (illustrative)
-
-**Enhances**: depth of understanding of AI's cultural and intellectual implications.
-The careful, rigorous engagement with what AI means — not just what it can do.
-
-**Obsolesces**: the breathless technology press cycle; the hype-driven AI narrative
-that treats every model release as a revolution without content. Every makes that mode
-of coverage feel inadequate by comparison.
-
-**Retrieves**: the intellectual essay tradition — the form of Montaigne, Hazlitt, the
-New York Review of Books — as the appropriate mode for processing technologically
-consequential moments. Also: the belief that software can be a craft object with a
-point of view, retrieved from the best design culture of the previous century.
-
-**Reverses**: if pushed to its limit — if Every becomes the establishment voice of
-AI culture rather than the independent intelligence making sense of it — it risks
-becoming the thing it was positioned against: institutional legitimation of the hype
-cycle it currently interrogates. The reversal of every authoritative cultural publication
-is eventually becoming an authority that needs to be interrogated.
 
 The tetrad analysis does not prescribe strategy. It maps the cultural logic of the
 brand's position and identifies the reversal risk — the condition to monitor and delay.
@@ -154,9 +129,8 @@ For any new channel or format, the check is:
 2. What is our brand temperature in this execution?
 3. Do they match?
 
-For Every's brands: the primary media are cool (long-form text, conversational podcast,
-exploratory software). The brand temperature is cool. Fit is correct. The risk point is
-when Every's brands are pushed into higher-temperature media — display advertising,
+For a cool brand whose primary media are also cool, fit is correct. The risk point is
+when the brand is pushed into higher-temperature media — display advertising,
 sponsored content in higher-frequency publication formats, social media formats optimized
 for throughput rather than depth. In these contexts, a degree of temperature adjustment
 is required: provide more explicitness, more anchor, more determined meaning, without

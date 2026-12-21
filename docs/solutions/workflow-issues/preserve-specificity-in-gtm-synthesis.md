@@ -185,7 +185,7 @@ Before:
 
 After:
 
-> “You don't need another coworker. You need @Every.” Show employees being bad coworkers
+> “You don't need another coworker. You need @Agent.” Show employees being bad coworkers
 > (microwaving fish, clipping their nails at lunch, etc.).
 
 The parenthetical turns a generic format into a producible idea.
