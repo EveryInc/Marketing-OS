@@ -1,28 +1,23 @@
-# AI Tells
+# Edit formulaic prose
 
-How to detect and strip AI-generated patterns. The goal is not to hide AI use but to
-ensure the output meets human editorial standards.
+Read the draft aloud. Look for a missing fact or a buried point before changing a word.
+These patterns tell you where to look. They cannot identify who wrote a passage.
 
----
+| What you notice | What to do |
+|---|---|
+| The opening praises the topic or announces the analysis | Start with the discovery or decision. |
+| A confident abstraction stands in for an action | Name the person, the action and the consequence. Verify all three. |
+| Several headings, lists or clipped sentences have the same rhythm | Keep parallel wording where it aids comparison. Combine the rest around a complete thought. |
+| A sentence defines something by denying its opposite | Say what happened directly. Keep a distinction only if it affects the choice. |
+| Several hedges soften one claim | State once what remains unknown. Retain uncertainty about forecasts and causation. |
+| A tool, source dispute or editing instruction appears in public copy | Move the process detail into working notes. Keep the consequence in the copy. |
+| Warmth or urgency sounds borrowed | Use a specific reason to act or cut the pressure. Check any deadline against the offer. |
 
-## Structural tells
-<!-- To populate — predictable paragraph structure, list-heavy formatting, symmetric
-constructions -->
+**Before** — “It's worth noting that the pilot could potentially unlock more capacity.”
 
-## Vocabulary tells
-<!-- To populate — words and phrases AI overuses: "delve," "landscape," "it's worth
-noting," "in conclusion" -->
+**After**, if the schedule confirms the change — “The pilot frees two appointment
+slots each Friday.” If the extra slots still depend on staffing, say so.
 
-## Rhythm tells
-<!-- To populate — monotonous sentence length, lack of sentence-level variation,
-absence of fragments or interruptions -->
-
-## Hedging tells
-<!-- To populate — excessive qualification, both-sides-ism, inability to commit to
-a claim -->
-
-## Tone tells
-<!-- To populate — artificial enthusiasm, false warmth, performative empathy -->
-
-## Stripping methodology
-<!-- To populate — the process for identifying and rewriting AI-tell passages -->
+Run the operator's language check when supplied. Review each flag in context. Protect
+quotes and owner edits. Reread the surrounding paragraph after each change and check
+that the revised claim still matches the evidence.

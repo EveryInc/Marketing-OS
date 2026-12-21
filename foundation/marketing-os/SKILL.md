@@ -16,6 +16,11 @@ Anything a person reads to decide or act (a plan, one-pager, brief, deck, calend
 dashboard, or an email sent for approval) follows `references/decision-pages.md` and
 passes `references/handoff-review.md` before the owner sees it.
 
+For executive or marketing prose, including copy inside
+a strategy, apply the final review in [Compound Copywriting](../../craft/compound-copywriting/SKILL.md#final-editorial-review)
+before delivery. Use the same review once across workflows. A narrow edit reviews
+only the changed text in context.
+
 ## Choose the workflow
 
 For a direct Marketing OS request, choose the smallest workflow that produces the requested

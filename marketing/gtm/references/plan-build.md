@@ -6,14 +6,19 @@ dozens of republishes to reach the basics failed this procedure, not the owner's
 
 `../../../foundation/marketing-os/references/decision-pages.md` says what a good page looks like. This file says how to build one.
 
+Apply these steps within the requested scope. For a revision, start from the current
+saved page, comments and overrides. Compare the result with that version using the
+[handoff review](../../../foundation/marketing-os/references/handoff-review.md).
+Keep existing sections, design and navigation unless a requested change affects them.
+
 ## 1. Before the first draft
 
 1. **Write the brief inventory.** List every item the owner asked for, in their words, with
    the date they said it and where. Include later rulings and corrections. Save it next to
    the page as a plain list, one item per line, with the words that must appear on the page
    for that item (see the format in `scripts/check_plan_page.py`).
-2. **Give every item a home.** For each item, name the tab or section, its calendar color,
-   its owner and its dates. An item with no home is the most common failure: the owner reads
+2. **Give every item a home.** For each item, name its location and any requested owner,
+   dates or calendar treatment. An item with no home is the most common failure: the owner reads
    a missing section as a missing part of the campaign.
 3. **Write the fact sheet.** Every number the page will use, with its date and source:
    current customer counts, prices, budgets, decided items. Use the latest count. Check the
@@ -42,9 +47,9 @@ dozens of republishes to reach the basics failed this procedure, not the owner's
   Two places that type the same date by hand will disagree. Compute every date and
   weekday with a script from that schedule, never by hand, and mark each date confirmed
   (with its source) or proposed.
-- **Give every block the same parts:** who it is for, what they get, the line they read, the
+- **For a full campaign brief, check** who it is for, what they get, the line they read, the
   goal, how it is measured with the bar set in advance, the owner and the date.
-- **Write every email, ad and post the calendar names.** A date with no copy is not planned.
+- **When commissioned,** match each email, ad and post to the calendar.
 - **Keep research notes off the page.** "What I did not check," tool names, channel names and
   who said what at a meeting go in a research record linked at the bottom.
 
@@ -59,7 +64,8 @@ moves.
 ## 4. Before every publish
 
 1. Run `python3 scripts/check_plan_page.py <page> --start <first day> --brief <inventory> --terms <private terms>`.
-   Publish only with zero errors.
+   Fix errors and review warnings, including unnamed quantities. Run on the text the
+   reader sees after saved edits. The script cannot verify comprehension or approval.
 2. Run the checklist at the end of `../../../foundation/marketing-os/references/decision-pages.md`.
 3. Read the live page first and build on the owner's latest save. Do not publish while the
    owner is editing.
@@ -68,6 +74,6 @@ moves.
 ## 5. After the owner edits, or finds a gap
 
 Follow `../../../craft/editing/references/compound-from-edits.md`. A gap the owner finds
-means a check was missing: fix the page now, then propose the check or rule as a
+calls for a check. Correct the page when authorized, then propose the check or rule as a
 learning candidate. Promote it only through
 `../../../foundation/marketing-os/references/learning-loop.md`.

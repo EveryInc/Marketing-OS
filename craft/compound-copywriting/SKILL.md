@@ -60,7 +60,7 @@ For a small, fully briefed source-to-destination copy request, use this default 
 
 1. Read the supplied source and the narrow brand or channel rule already governing it.
 2. Inspect only the requested destination and nearby formatting.
-3. Draft the requested copy, write it, and verify the edited area once.
+3. Draft the copy, run the final editorial review, then verify the authorized result.
 4. Deliver the result before doing any optional compounding work.
 
 Skip interviews, concept development, broad workspace searches, benchmark research,
@@ -69,6 +69,15 @@ the requested copy. Do not delay a usable draft to validate context the user alr
 provided. Expand the workflow only for a missing fact or decision that would materially
 change the copy, a write or permission failure, or a request that changes document
 structure. If the workflow expands, state the reason in one sentence and continue.
+
+## Final editorial review
+
+Before handing over marketing or executive copy, run [Editing](../editing/SKILL.md)
+on the final wording. Apply the operator's required style and language checks. For a
+narrow change, review the edited passage with the surrounding text visible. Preserve
+the brief, protected wording and approved design. Do not restart intake or rewrite
+untouched sections. Record the takeaway and any failed checks in working notes.
+If a required resource is missing, say which review was possible and which was not.
 
 ## Explicit constraints and existing approval
 

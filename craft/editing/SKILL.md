@@ -11,7 +11,8 @@ wrote it with intention.
 
 ## System
 
-Editing is composed of four reference files, each representing a filter or methodology:
+For a final review, apply the four filters, the language pass and the reader test
+to the actual deliverable. Use the other references only when relevant.
 
 ### references/filters.md
 The four editorial filters: blind spot (what's missing?), thesis (does this have a
@@ -50,7 +51,7 @@ version as canonical, and update the relevant durable rule without overwriting t
 
 | Task type | Load |
 |---|---|
-| Full editorial pass on a draft | `references/filters.md` |
+| Full editorial pass on a draft | `references/filters.md`, `references/ai-tells.md`, `references/effectiveness-check.md` |
 | Detecting or removing AI-generated patterns | `references/ai-tells.md` |
 | Structural editing decisions (cut, rewrite, reorder) | `references/surgery.md` |
 | Evaluating commercial effectiveness of copy | `references/effectiveness-check.md` |

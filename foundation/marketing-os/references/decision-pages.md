@@ -21,7 +21,7 @@ campaign and franchise names, stay exactly as ruled (see
 
 1. **Use short, common words.** Say "use" not "leverage", "buy" not "convert", "people
    who pay" not "paid subs" the first time.
-2. **Keep sentences short.** Aim for under 15 words. Put one idea in each sentence.
+2. **Keep one thought together.** Cut padding. Keep the words that explain the result.
 3. **Write every line as a full sentence.** It needs a subject and a verb. Short labels
    are allowed only on pills, dates, buttons and table headers.
 4. **Explain everything.** Assume the reader knows nothing about the project. If they
@@ -47,8 +47,12 @@ campaign and franchise names, stay exactly as ruled (see
    unit, for example "3 sales for every 1,000 emails". Explain any colors or outlines.
 2. **Every pill names a customer, an offer or a goal in words.** Write "Goal: X paying
    customers by [date], up from Y today", not "Y to X paid". A pill is never a source.
-3. **Every number is current and tells the reader what to do.** Use the latest count.
-   Cut a number that leads to no action.
+3. **Explain the comparison.** Give the metric, period, baseline or target, and
+   implication. Say what a rate divides by what. Distinguish people, views and actions.
+   Separate gross additions, losses, net change and ending total. Reconcile the math.
+4. **Label the evidence.** Separate observed results from goals, forecasts and
+   commitments. Give the expected result and the gap without requiring arithmetic.
+   Name the assumption that matters most and whether it has been tested or secured.
 
 ## 4. Get the facts right before writing them
 
@@ -65,11 +69,11 @@ campaign and franchise names, stay exactly as ruled (see
 
 ## 5. Cover the whole brief
 
-1. **List every item in the owner's brief before you build.** Give each one a visible
-   home: a tab or section, calendar entries in its own color, an owner and dates.
+1. **List every item in the owner's brief before you build.** Check each item in the requested
+   location. Preserve the agreed format and exclusions.
 2. **Keep one schedule.** Every date on the page and the calendar comes from it, so two
    tabs cannot disagree.
-3. **Write every email and ad the calendar names.** A date with no copy is not planned.
+3. **When the brief includes campaign copy,** match each asset to its calendar entry.
 
 ## 6. Respect the owner's edits
 
@@ -77,7 +81,7 @@ campaign and franchise names, stay exactly as ruled (see
 2. **Never change a line the owner wrote or edited** unless the request is about it.
 3. **Don't publish while the owner is editing.** A publish wipes unsaved edits. Wait for
    the owner to say the page is saved.
-4. **Make a requested visual swap in one pass,** publish it once and report it in one line.
+4. **Keep a visual swap local.** Publish only if authorized. Verify the saved result.
 
 ## 7. Keep every part visible
 
@@ -93,8 +97,8 @@ Read the page as someone who has never heard of the project.
 - [ ] Nothing is explained by a tool, doc, channel, codename or person the reader doesn't know
 - [ ] No shorthand or made-up terms remain
 - [ ] Every chart and pill says in plain words what it means
-- [ ] Every number is the latest count and leads to an action
-- [ ] Every item in the brief has a tab, a calendar color, an owner and dates
-- [ ] Every date matches the one schedule, and every calendar email has written copy
+- [ ] Results, targets and forecasts are distinct. A reader can state the gap and its consequence
+- [ ] Every requested item appears in its intended location without unrequested changes
+- [ ] Every date matches the one schedule, and all commissioned copy matches its entry
 - [ ] For a plan page, `marketing/gtm/scripts/check_plan_page.py` passes with zero errors
 - [ ] None of the owner's lines changed
