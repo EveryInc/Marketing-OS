@@ -1,9 +1,6 @@
----
-name: genai-video
-description: Make an ad or short film from generated footage, from brief to posted cut, covering plates, takes, voice, lip sync, a code edit, measured checks, notes rounds and cost. Use for any video whose pictures come from an image or video model.
----
-
 # GenAI Video
+
+*A MarketingOS workflow loads this file; it is not called on its own. Make an ad or short film from generated footage, from brief to posted cut, covering plates, takes, voice, lip sync, a code edit, measured checks, notes rounds and cost. Use for any video whose pictures come from an image or video model.*
 
 How to make a video ad or short film whose footage is generated, and carry it through
 rounds of notes to a cut that posts. It covers what to settle before any model runs, how

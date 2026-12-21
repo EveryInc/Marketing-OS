@@ -1,9 +1,6 @@
----
-name: copywriting-concept
-description: Develop and compare distinct creative concepts from an approved copy brief before substantial brand, campaign, launch, or product copy is drafted.
----
-
 # Copywriting Concept
+
+*A MarketingOS workflow loads this file; it is not called on its own. Develop and compare distinct creative concepts from an approved copy brief before substantial brand, campaign, launch, or product copy is drafted.*
 
 Turn a verified proposition into a creative approach worth writing. Use this between the
 brief and the draft when expression is still an open strategic choice.

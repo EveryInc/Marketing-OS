@@ -1,9 +1,6 @@
----
-name: copywriting-ogilvy
-description: Review positioning, product, web, launch, and explanatory copy for one persuasive promise, researched product truth, useful specificity, credibility, and selling force.
----
-
 # Ogilvy Review
+
+*A MarketingOS workflow loads this file; it is not called on its own. Review positioning, product, web, launch, and explanatory copy for one persuasive promise, researched product truth, useful specificity, credibility, and selling force.*
 
 Use the Ogilvy lens when the copy's primary job is to establish product belief. This is a
 critical review based on documented practitioner principles, not an imitation of David

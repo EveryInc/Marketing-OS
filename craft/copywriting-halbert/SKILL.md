@@ -1,9 +1,6 @@
----
-name: copywriting-halbert
-description: Review direct-response, conversion, performance, and transactional lifecycle copy for lead strength, offer quality, reader desire, objection handling, friction, and a clear next action.
----
-
 # Halbert Review
+
+*A MarketingOS workflow loads this file; it is not called on its own. Review direct-response, conversion, performance, and transactional lifecycle copy for lead strength, offer quality, reader desire, objection handling, friction, and a clear next action.*
 
 Use the Halbert lens when the copy's primary job is to produce an immediate action. Apply
 direct-response discipline without copying Gary Halbert's cadence, hype, formatting, or

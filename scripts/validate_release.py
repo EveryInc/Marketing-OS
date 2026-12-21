@@ -20,6 +20,9 @@ PRIVATE = {'.git', '.claude', '.private', '.env', '__pycache__', 'dist'}
 # Repo-only tooling config: tracked so Claude Code loads the team's plugins here, never released.
 REPO_ONLY = {Path('.claude/settings.json')}
 SENSITIVE = re.compile(r'https://[^\s)]+\.slack\.com/archives/|/Users/[^\s/]+/|(?:xox[baprs]-)[A-Za-z0-9-]{10,}|github_pat_[A-Za-z0-9_]{20,}')
+# The only files a host should list as skills: the front door and the four workflows.
+PUBLIC_ENTRIES = {Path('SKILL.md')} | {Path(f'workflows/{w}/SKILL.md') for w in (
+    'compound-strategy', 'compound-gtm', 'compound-copywriting', 'compound-art-direction')}
 LINK = re.compile(r'\[[^\]]*\]\(([^)]+)\)')
 INLINE = re.compile(r'`([^`\n]+\.(?:md|json|yaml|yml|py))`')
 
@@ -70,7 +73,9 @@ def validate(root, paths):
                 json.loads(value)
             except ValueError as exc:
                 errors.append(f'{rel}: invalid JSON: {exc}')
-        if path.name == 'SKILL.md' and (value.startswith('---\n') or rel == Path('SKILL.md') or rel.parts[0] == 'workflows'):
+        if path.name == 'SKILL.md' and rel not in PUBLIC_ENTRIES and re.match(r'\A---\n(?:.*\n)*?name:', value):
+            errors.append(f'{rel}: only the five public entries may declare a skill name')
+        if path.name == 'SKILL.md' and rel in PUBLIC_ENTRIES:
             front = re.match(r'\A---\n(.*?)\n---(?:\n|$)', value, re.S)
             if not front or not re.search(r'^name: [a-z0-9-]+\s*$', front[1], re.M) or not re.search(r'^description:\s*\S', front[1], re.M):
                 errors.append(f'{rel}: missing or invalid skill name/description')

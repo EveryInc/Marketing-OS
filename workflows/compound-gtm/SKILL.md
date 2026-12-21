@@ -21,6 +21,10 @@ partnership activation, lifecycle, dates, owners, and measurement. Request copy 
 `../compound-art-direction/SKILL.md` when those deliverables are in scope. For a recurring
 program, inherit its approved program brief rather than forcing a launch template.
 
+For launch email sequences, read `../../launches/launch-email-flows/SKILL.md`. For the
+full launch deliverable sequence, web copy steps, and approvals, read
+`../../launches/marketing-launch-workflow/SKILL.md`.
+
 Use the existing decision record across handoffs. Writing a plan never authorizes sending,
 scheduling, publishing, spending, or changing a live campaign.
 

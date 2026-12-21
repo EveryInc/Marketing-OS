@@ -1,9 +1,6 @@
----
-name: marketing-os
-description: Coordinate brand and marketing work through Compound Strategy, Compound GTM, Compound Copywriting, or Compound Art Direction, using shared theory, source standards, brand context, and evidence-based learning.
----
-
 # Marketing OS
+
+*A MarketingOS workflow loads this file; it is not called on its own. Coordinate brand and marketing work through Compound Strategy, Compound GTM, Compound Copywriting, or Compound Art Direction, using shared theory, source standards, brand context, and evidence-based learning.*
 
 ## Start
 

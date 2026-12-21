@@ -1,9 +1,6 @@
----
-name: prospect-email
-description: Draft cold or warm prospect email around relevant audience motivation, verified proof, and one appropriate next action.
----
-
 # Email — Prospect
+
+*A MarketingOS workflow loads this file; it is not called on its own. Draft cold or warm prospect email around relevant audience motivation, verified proof, and one appropriate next action.*
 
 Writes emails to prospects who haven't yet subscribed — cold outreach, partnership pitches, and acquisition communications.
 

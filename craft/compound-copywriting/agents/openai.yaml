@@ -1,4 +1,0 @@
-interface:
-  display_name: "Compound Copywriting"
-  short_description: "Brief, route, write, review, and compound copy"
-  default_prompt: "Use $compound-copywriting to establish any missing brief decisions, identify the copy job, develop the concept, draft the copy, choose one useful reviewer, and compound only when meaningful edits create evidence."

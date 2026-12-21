@@ -1,9 +1,6 @@
----
-name: copywriting
-description: Draft original brand and marketing copy using a clear audience desire, distinctive creative idea, verified proof, and channel-specific persuasion.
----
-
 # Copywriting
+
+*A MarketingOS workflow loads this file; it is not called on its own. Draft original brand and marketing copy using a clear audience desire, distinctive creative idea, verified proof, and channel-specific persuasion.*
 
 The general copywriting skill. Writes original marketing copy grounded in whichever
 brand-voice and positioning are loaded dynamically at invocation. This is the workhorse

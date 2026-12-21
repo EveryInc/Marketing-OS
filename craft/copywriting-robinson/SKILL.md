@@ -1,9 +1,6 @@
----
-name: copywriting-robinson
-description: Review outreach, partnerships, editorial marketing, and customer communication for intelligent human voice, wit, warmth, appropriateness, and relationship movement.
----
-
 # Phyllis Robinson Review
+
+*A MarketingOS workflow loads this file; it is not called on its own. Review outreach, partnerships, editorial marketing, and customer communication for intelligent human voice, wit, warmth, appropriateness, and relationship movement.*
 
 Use the Robinson lens when the copy's primary job is to move a relationship forward. Test
 whether the work sounds like one intelligent person speaking to another and still does the
